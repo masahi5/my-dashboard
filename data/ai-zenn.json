@@ -6,6 +6,62 @@
   "category": "ai",
   "items": [
     {
+      "id": "3e10d3edcbf7",
+      "title": "Playwright MCPのトークン消費を55%〜95%削減する軽量ブラウザMCPサーバー「Agent First Browse」",
+      "url": "https://zenn.dev/sandeepai369/articles/1f765c8175cc9d",
+      "publishedAt": "2026-11-28T23:33:29.000Z",
+      "publisher": "いつでも変更できます",
+      "summary": "Claude Code や Cursor で標準の Playwright MCP を使っていると、1ページ読み込むだけでアクセシビリティツリーやDOMが数万トークンに達し、コンテキスト制限やAPIコストが一気に膨らむ問題があります。 この…"
+    },
+    {
+      "id": "bcde94a376ab",
+      "title": "Claude Codeで業務ツールを作る進め方：設計→テスト→実行と、AIの安全確認で止まった3つの操作",
+      "url": "https://zenn.dev/andyailab/articles/8dd03d9410102f",
+      "publishedAt": "2026-11-28T22:44:35.000Z",
+      "publisher": "アンディ",
+      "summary": "テストは通るのに、本番で外部APIを呼んでしまう。やり直しが増えるのは、この場面から。 AIに「このファイルを消してもいいですか」と聞かれて、手が止まった。この記事は、Claude Codeを使って実務用の小さなツール群（note原稿の生…"
+    },
+    {
+      "id": "d54225776429",
+      "title": "HNSWベクトル検索: 20,000本のうち96%をスキップする仕組み",
+      "url": "https://zenn.dev/systemdesignsim/articles/how-search-skips-96-percent-of-vectors",
+      "publishedAt": "2026-11-28T22:25:45.000Z",
+      "publisher": "System Design Simple",
+      "summary": "本記事は System Design Simple の英語記事の日本語版です。原文: HNSWベクトル検索は、「このクエリにいちばん近いベクトルはどれか」に、クエリとすべてのベクトルを比べることなく答えます。近いベクトル同士を結んだ層状の…"
+    },
+    {
+      "id": "9bc46aff0a62",
+      "title": "生成文章の類似性評価するROUGE-L",
+      "url": "https://zenn.dev/yoshinn/articles/recall_oriented_understudy",
+      "publishedAt": "2026-11-28T22:02:26.000Z",
+      "publisher": "yoshishinnze",
+      "summary": "LLMが生成した文章をお手本に、正確にお手本通りの文章を生成したいケースがあります。 これは間に余分な語があっても、私、読む、図書館で、のように文章の重要な語が思ったように並んでいてというケースで、語順の影響を受けやすい言語で特に重要です…"
+    },
+    {
+      "id": "abb75bf03814",
+      "title": "YAPC に触発されて、一晩でプログラミング言語「Yuzu」を作った",
+      "url": "https://zenn.dev/kosei28/articles/yapc-tokyo-2026-yuzu",
+      "publishedAt": "2026-11-28T22:00:06.000Z",
+      "publisher": "kosei28",
+      "summary": "YAPC::Tokyo 2026 の Day 1 に参加した夜、プログラミング言語を作りました。名前は Yuzu です。 気づけば Day 2 の朝になっていますが、ひとまず言語仕様のコア機能が一通り動くところまでたどり着きました。せっか…"
+    },
+    {
+      "id": "54f1276a7642",
+      "title": "Museを1週間使ってみた — 便利だったこと、微妙だったこと",
+      "url": "https://zenn.dev/soranote/articles/a5b30d0aeddd12",
+      "publishedAt": "2026-11-28T21:32:48.000Z",
+      "publisher": "よる",
+      "summary": "最近、Museを使い始めました。1週間ほど経ったので、実際にやってみて便利だったことと、ちょっと微妙だったことをまとめてみます。 最初は正直、「また新しいAIか」くらいに思ってました。でも、使ってみるとチャットで話すだけのAIとはちょっと…"
+    },
+    {
+      "id": "014b4f9c7c6c",
+      "title": "「まだ人間が分析してるの？」の背景: AIの傾きと、分析する仕事のゆくえ",
+      "url": "https://zenn.dev/laiken/articles/20261129-still-human-analysis",
+      "publishedAt": "2026-11-28T21:20:56.000Z",
+      "publisher": "らいけん",
+      "summary": "この記事は、LTの準備でAIと交わした議論の記録をもとに、AIがまとめたものです。数値は2026年11月21日時点の調査に基づきます。 2026年11月28日、Tableau巣鴨会というイベントで「まだ人間が分析してるの？」というLTをし…"
+    },
+    {
       "id": "5afdc48b6fd8",
       "title": "Kotlinでは型で縛られたのに、Swiftではどうなる。Optionalとguardにベテランが戸惑った話",
       "url": "https://zenn.dev/shinchi007/articles/456bd47b183fb5",
@@ -44,65 +100,9 @@
       "publishedAt": "2026-11-28T16:26:58.000Z",
       "publisher": "Yukito Ohira",
       "summary": "Claude Code に最初から入っているスラッシュコマンドを、公式ドキュメントのコマンド表をもとに一覧にしました。対象は v2.1.332（2026年11月28日時点）です。 コマンドは2種類に分かれます。 組み込みコマンド：CLI …"
-    },
-    {
-      "id": "99a62cf376a0",
-      "title": "M4 Mac mini (16GB) で 27B ローカルLLMを +57.4% 高速化・メモリ -90.1% 化したハイブリッド運用",
-      "url": "https://zenn.dev/auto_tool_lab/articles/m4-mac-mini-16gb-27b-llm-hybrid-tuning",
-      "publishedAt": "2026-11-28T15:53:26.000Z",
-      "publisher": "AutoToolLab",
-      "summary": "本記事は SiliconBench の実測ベンチマークをもとに作成した Zenn ダイジェスト版です。詳細な測定環境・比較表・周辺設計を含む完全版は末尾のリンクから参照できます。 コーディングエージェントや日次収集パイプラインをすべてクラ…"
-    },
-    {
-      "id": "d99265952ef0",
-      "title": "Claude Code・OpenCode の API 費用を半減する実践構成（90% キャッシュ試算＆5時間制限の回避）",
-      "url": "https://zenn.dev/proxystacks/articles/e37b09a305606c",
-      "publishedAt": "2026-11-28T15:25:17.000Z",
-      "publisher": "proxystacks",
-      "summary": "Claude Code や OpenCode、Codex CLI を実務リポジトリで毎日回していると、次の 2 つの課金の壁にぶつかります。 月額プラン（Pro $20 / Max $100〜$200）の「5 時間制限」と固定費：リファク…"
-    },
-    {
-      "id": "4d19b3c542da",
-      "title": "AIの性能が上がるほど歓喜し、そして絶望する",
-      "url": "https://zenn.dev/ogkj/articles/ai-blackbox-plain-text-and-humanity",
-      "publishedAt": "2026-11-28T15:20:59.000Z",
-      "publisher": "KJ",
-      "summary": "2026 年 11 月の Microsoft Ignite 2026 で、Microsoft は従来の Copilot in Office から Office in Copilot への転換を打ち出しました。Word や Excel、Po…"
-    },
-    {
-      "id": "42bb32197f53",
-      "title": "他人の SKILL.md や MCP 設定を入れる前に見る4つの形と、正規表現では見えないもの",
-      "url": "https://zenn.dev/zeuslab/articles/8fa152e19e3edc",
-      "publishedAt": "2026-11-28T15:19:51.000Z",
-      "publisher": "ZEUS LAB",
-      "summary": "便利そうな SKILL.md を見つけて、フォルダに置く。MCP の設定例を README から写して、自分の設定に足す。すぐに終わる作業ですが、置いたものは「エージェントが従って動く文章」であり、手元で起動する型の MCP 設定なら「自…"
-    },
-    {
-      "id": "03940c58ac4c",
-      "title": "Cloudflare Radar実測データで見る日本のAIボット比率と個人VPS・ブログの無料防御メモ",
-      "url": "https://zenn.dev/auto_tool_lab/articles/cloudflare-radar-jp-ai-bot-defense-2026",
-      "publishedAt": "2026-11-28T15:01:46.000Z",
-      "publisher": "AutoToolLab",
-      "summary": "本記事は SiliconBench で検証した Cloudflare Radar API v4（対象期間: 2026-10-31T14:00:00Z 〜 2026-11-28T14:00:00Z、直近 28 日間）の公開実測データをもとに…"
-    },
-    {
-      "id": "e2682cffbc8b",
-      "title": "grepの代わりに1クエリでコードを返す「codegraph」をalias解決と重複コードで検証した",
-      "url": "https://zenn.dev/matsushima_a/articles/day-060-codegraph-call-graph-for-agents",
-      "publishedAt": "2026-11-28T14:50:51.000Z",
-      "publisher": "matsu",
-      "summary": "colbymchenry/codegraph(MIT License)は、コーディングエージェント(Claude Code・Cursor・Codex CLIなど)向けに、ローカルのSQLiteに関数・クラスなどのシンボルと呼び出し/参照関…"
-    },
-    {
-      "id": "13b9840a0863",
-      "title": "Windows で Claude Code・Codex CLI が黙って壊れる40か所の地図と、PC を調べる1行",
-      "url": "https://zenn.dev/kamijo_aoto/articles/windows-claude-code-silent-map",
-      "publishedAt": "2026-11-28T14:16:31.000Z",
-      "publisher": "上条碧斗",
-      "summary": "Windows で Claude Code や Codex CLI を使っていると、エラーを出さずに、結果だけがおかしくなる場所があります。その下で動く PowerShell や Python でも同じです。たとえば、次のようなことが起き…"
     }
   ],
-  "fetchedAt": "2026-11-29T01:09:45.767Z",
+  "fetchedAt": "2026-11-29T08:44:43.222Z",
   "stale": false,
   "error": null
 }
