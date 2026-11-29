@@ -6,6 +6,14 @@
   "category": "ai",
   "items": [
     {
+      "id": "5afdc48b6fd8",
+      "title": "Kotlinでは型で縛られたのに、Swiftではどうなる。Optionalとguardにベテランが戸惑った話",
+      "url": "https://zenn.dev/shinchi007/articles/456bd47b183fb5",
+      "publishedAt": "2026-11-28T20:04:48.000Z",
+      "publisher": "Shinchi",
+      "summary": "連載『C言語育ちのベテランが、AI片手にKotlinとSwiftを学んだ記録』第5回 第2回で書いたKotlinのnull安全に続いて、今回はSwiftのOptionalです。結論を先に書くと、こういうことです。 Swiftにも「値がある…"
+    },
+    {
       "id": "d283483d081b",
       "title": "Inkling 2 Miniの仕組み：中間層3周のループ型TransformerとローカルAI",
       "url": "https://zenn.dev/sponge841841/articles/2026-11-21-inkling-2-mini-looped-transformer",
@@ -92,17 +100,9 @@
       "publishedAt": "2026-11-28T14:16:31.000Z",
       "publisher": "上条碧斗",
       "summary": "Windows で Claude Code や Codex CLI を使っていると、エラーを出さずに、結果だけがおかしくなる場所があります。その下で動く PowerShell や Python でも同じです。たとえば、次のようなことが起き…"
-    },
-    {
-      "id": "3398c8156ac5",
-      "title": "AIコーディングにコード解析ツールは本当に必要か？ — 約20万行のOSSでGraphify・Serenaを実践検証",
-      "url": "https://zenn.dev/techu_jp/articles/2bb2c62077eac7",
-      "publishedAt": "2026-11-28T14:12:24.000Z",
-      "publisher": "techu",
-      "summary": "Claude Code に、コード解析ツールを組み合わせる使い方が増えています。コードをナレッジグラフにする Graphify や、LSP でシンボル単位にコードを探せる Serena などです。 実際に入れる価値はあるのでしょうか。約2…"
     }
   ],
-  "fetchedAt": "2026-11-28T19:59:57.334Z",
+  "fetchedAt": "2026-11-29T01:09:45.767Z",
   "stale": false,
   "error": null
 }
