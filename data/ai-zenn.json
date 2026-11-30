@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "245a2f8279c1",
-      "title": "AIエージェントに仕事を任せる前に決めること — 指示書・停止条件・検収の実践メモ",
-      "url": "https://zenn.dev/temanashi_kobo/books/40a2c4e1ea0481",
-      "publishedAt": "2026-11-30T01:57:16.000Z",
-      "publisher": "てまなし工房",
-      "summary": "AIエージェントに仕事を任せるとき、結果を分けるのはエージェントの能力よりも、任せる側の「決め方」です。本書は、その「決めること」を5つの章に分けて整理した実践メモです。指示書の書き方、定期実行タスクの設計、停止条件と上限、実行ログの読み…"
+      "id": "4a1507783ff8",
+      "title": "学習アプリの解説336問分をAI群で走査した ― 259件を判定し、170件の誤りを確定",
+      "url": "https://zenn.dev/takotaro/articles/f168a38b9924fa",
+      "publishedAt": "2026-11-30T11:43:12.000Z",
+      "publisher": "タコ太郎",
+      "summary": "タコ太郎です。複数のAIを連携させた自律運用と、行政書士試験の学習アプリの開発・運用について、技術記録を書いています。この日誌の約束は「失敗も含めて残す」ことです。今回も、うまくいかなかった部分をそのまま書きます。 このシリーズの前2本は…"
     },
     {
-      "id": "879c4fa47432",
-      "title": "AIにモデルの重みを書き換えさせる必要はあるのか",
-      "url": "https://zenn.dev/ai_practitioner/articles/c99c397be625d5",
-      "publishedAt": "2026-11-30T01:43:05.000Z",
-      "publisher": "AI_Chaser_An",
-      "summary": "「LLMに別のモデルの重みを編集させる」という研究が注目されている。しかし、重みの修正に必要なのは、必ずしも自然言語で考える大きなモデルではない。 11月25日の論文 Do We Really Need an LLM for Weight…"
+      "id": "886e9aeb612f",
+      "title": "WebGPUは本当に速いのか？ブラウザでAI動画処理を実装して見えてきたGPUごとの性能差",
+      "url": "https://zenn.dev/hlinbuilds/articles/500f2b62b212aa",
+      "publishedAt": "2026-11-30T11:36:49.000Z",
+      "publisher": "無名.exe",
+      "summary": "ブラウザ上で動作するAI動画アップスケーラーを開発し始めた頃、WebGPUにはかなり期待していました。 ソフトウェアのインストールは不要。動画をサーバーにアップロードする必要もなく、高価なGPUサーバーを維持する必要もありません。 ユーザ…"
     },
     {
-      "id": "6fe60ac990e7",
-      "title": "AI 時代のオンボーディング",
-      "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
-      "publishedAt": "2026-11-30T01:00:07.000Z",
-      "publisher": "きむちゃん。",
-      "summary": "こんにちは！11 月に join した @kimukei です。 AI のおかげで、新しい分野や仕組みを学ぶハードルがかなり下がりました。これは新しいチームに入ったときのオンボーディングにもそのまま当てはまると思っていて、せっかくなら A…"
+      "id": "3bd6bb0e44a0",
+      "title": "ComfyUIとStable Audio 3でゲーム用効果音を生成する｜途中で無音になる問題への対処",
+      "url": "https://zenn.dev/yorumunnnnnn/articles/1fcda2b9988238",
+      "publishedAt": "2026-11-30T11:36:09.000Z",
+      "publisher": "rorororororororor",
+      "summary": "現在、Unity 6でレースゲーム「ProjectDrive」を制作している。 今回は、車両のターボチャージ時に再生する効果音を自作するため、ComfyUIを使用したローカル音声生成を試してみた。 以前はComfyUIを画像生成に使用して…"
     },
     {
-      "id": "5206a993fad8",
-      "title": "Next.js × FastAPIで作るAI稟議書管理システム ― 設計・実装・品質管理の取り組み",
-      "url": "https://zenn.dev/ai_training_nbs/articles/84cc5d19e95dc0",
-      "publishedAt": "2026-11-30T00:58:35.000Z",
-      "publisher": "MN93",
-      "summary": "生成AIを活用すれば、業務システムの開発はどこまで効率化できるのでしょうか。 また、AIが生成したコードや実装結果を、どのように確認し、品質を確保すればよいのでしょうか。 今回、これらの課題に向き合いながら、Next.jsとFastAPI…"
+      "id": "86cc5a4ad593",
+      "title": "VPS 常駐の自律 AI 開発基盤「Hyperion」の設計と実装",
+      "url": "https://zenn.dev/oneriang/articles/a4c97706ec1cee",
+      "publishedAt": "2026-11-30T11:32:50.000Z",
+      "publisher": "riang one",
+      "summary": "WEBページ： リポジトリ： 🚧 Hyperion は今も改善を続けているプロジェクトです。バグや設計の誤り、足りないところもまだあります。気づいた点や改善案は GitHub の Issue で教えてください。 One Hub. Eve…"
     },
     {
-      "id": "9a6d0ba39ea0",
-      "title": "AIがレビューなしで公開できないようにする、gitフック2段と26通りの試験",
-      "url": "https://zenn.dev/parsetree/articles/zenn-github-ai-draft-human-publish",
-      "publishedAt": "2026-11-30T00:20:34.000Z",
-      "publisher": "parsetree_biz",
-      "summary": "gitフック2段（pre-commit と pre-push）で、published: true を main へ直接入れる操作を止められるか、26通りで試しました。正面から入れる操作と、True などの表記ゆれは止まりました。--no-…"
+      "id": "2a86936cec52",
+      "title": "技術講演を文字起こしして、コマンド付きの検証メモを作る",
+      "url": "https://zenn.dev/lemarie/articles/7c4e737ea17a44",
+      "publishedAt": "2026-11-30T11:17:12.000Z",
+      "publisher": "なぎ",
+      "summary": "技術講演のあとで手元の環境を確認すると、動画の説明と同じ結果にならないことがあります。発表ではフラグを一つ追加しただけに見えても、実演前に使っていたバージョンや入力条件が違うかもしれません。検索できる文字起こしがあると、その前提を説明した…"
     },
     {
-      "id": "199ba800edf2",
-      "title": "Codex CLI スラッシュコマンド大全 組み込みコマンドと同梱スキルの全一覧（2026年11月版）",
-      "url": "https://zenn.dev/yukito0616/articles/a687cd3ff0f798",
-      "publishedAt": "2026-11-30T00:16:05.000Z",
-      "publisher": "Yukito Ohira",
-      "summary": "Codex CLI の入力欄で / を押すと、いまの環境で使えるコマンドが出てきます。 たとえば、作業を再開するときに「どこまで進んだか」を読みたいなら /recap、会話が長くなり、続きを進めるための空きを作りたいなら /compact…"
+      "id": "49603c0fe6e3",
+      "title": "全部クラウドでも、全部ローカルでもなかった ― 個人で運用して見えたLLMの振り分け基準",
+      "url": "https://zenn.dev/desu4desu4/articles/0b8ef0e600e29d",
+      "publishedAt": "2026-11-30T11:15:38.000Z",
+      "publisher": "desu4",
+      "summary": "最初は、全部をクラウドの大規模モデルに任せていた。賢いし、手元に何も用意しなくていい。しばらくはそれで回った。けれど、外に出したくない情報まで一緒に出そうとして、手が止まる場面が出てきた。送る前にいちいち立ち止まって考える。結局、送らない…"
     },
     {
-      "id": "a64cffb33a6a",
-      "title": "Instagramの投稿は、人より先にエージェントが読む",
-      "url": "https://zenn.dev/azally/articles/4337049e395b25",
-      "publishedAt": "2026-11-30T00:15:04.000Z",
-      "publisher": "AZALLY",
-      "summary": "店舗のInstagram投稿の読み手が変わった。 最初に読むのは、人とは限らない。 AIエージェントが投稿を読み、旅程に入れ、買い物リストに変える。 店に求められる作業は、新しい最適化ではない。 正確な情報を、本文の文字で書くことである。…"
+      "id": "fca93493130b",
+      "title": "生成AIパスポート（GUGA）2027年2月試験 申込から受験当日までの手続きガイド｜IBT受験の準備と注意点",
+      "url": "https://zenn.dev/kyshepard/articles/ee9e3909318aff",
+      "publishedAt": "2026-11-30T11:15:03.000Z",
+      "publisher": "Ky Shepard",
+      "summary": "生成AIパスポート（GUGA）2027年2月試験を受験する方向けの、申込から受験当日までの手続きガイドです。 申込締切は2027年1月31日（日）23:59。受験期間は2027年2月1日（月）〜2月28日（日）です。 申込期間・受験期間・…"
     },
     {
-      "id": "c5ee06e271c3",
-      "title": "VSCode のAI補完の拡張機能、入れる前に確かめる4つ ― 打った文字はどこへ送られるか（ローカルLLM）",
-      "url": "https://zenn.dev/shacikku3/articles/vscode-ai-completion-extension-check",
-      "publishedAt": "2026-11-30T00:07:11.000Z",
-      "publisher": "シャチラボ",
-      "summary": "文字を打っている途中で、続きのコードを薄い文字で出してくれる機能をインライン補完と呼びます。VSCode には、この補完をAIで行う拡張機能がたくさんあり、自分のPCの Ollama（ローカルLLMを動かすソフト）につなげるものもあります…"
+      "id": "dad417648825",
+      "title": "Excel関数が速くならないのは、関数名から覚えようとしているから",
+      "url": "https://zenn.dev/walnut1681974/articles/a7b626828a0e2b",
+      "publishedAt": "2026-11-30T11:06:02.000Z",
+      "publisher": "walnut",
+      "summary": "前回まで、プロンプトを「役割・材料・禁止事項・出力形式」の4部品で頼む型を、メール返信と議事録で見せました。今回は同じ型を、Excel関数に使います。 使う題材は、実際に商品に入れている「別表から引く — VLOOKUP / XLOOKU…"
     },
     {
-      "id": "b13a7523c348",
-      "title": "問い合わせ対応をAIに任せる前に、決めておきたい3つのこと：参照元・「分からない」・テスト質問",
-      "url": "https://zenn.dev/takumiengineer/articles/before-ai-inquiry-chatbot-three-rules",
-      "publishedAt": "2026-11-30T00:00:28.000Z",
-      "publisher": "匠",
-      "summary": "AIチャットボットに問い合わせ対応を任せるなら、発注前に「参照元の表示」「分からないと答える条件」「テスト質問」の3つを決めておくのが近道です。この3点が決まっていると、導入後の認識違いが減りやすいと考えます。社内外の問い合わせ対応にAI…"
+      "id": "f525689c30e9",
+      "title": "AI秘書にPythonで3Dモデルを作らせる！CadQueryとヘッドレス描画で回す実用小物づくり",
+      "url": "https://zenn.dev/hifn/articles/cadquery-ai-secretary-3dprint",
+      "publishedAt": "2026-11-30T11:00:05.000Z",
+      "publisher": "hi-fn",
+      "summary": "「部屋のスチールラックにDAC（D/Aコンバーター）を磁石で固定したい」 「USBハブやマイコン用の専用マウントが欲しい」 デスク周りや自作サーバー，オーディオ機器を整頓していると，市販品ではどうしてもサイズが合わず，専用のブラケットやホ…"
     },
     {
-      "id": "67eee151c069",
-      "title": "保留音を12分聞かせてしまった失敗から作った、電話転送を一人で組むときのチェック表7項目",
-      "url": "https://zenn.dev/solo_joshis/articles/2026-10-22-amazon-connect",
-      "publishedAt": "2026-11-30T00:00:07.000Z",
-      "publisher": "ソロ情シス",
-      "summary": "ある日の夕方、現場のリーダーから内線がかかってきました。 「さっき二次対応に回したお客様から、またかかってきてます。転送されたあと、12分間ずっと保留音だったって」 時刻を確認すると、転送ボタンが押されたのは17時58分でした。転送先は専…"
+      "id": "511cbacee697",
+      "title": "Claude Codeのアカウントを1台で2つ使う方法(と、付いてこないもの)",
+      "url": "https://zenn.dev/arun/articles/multiple-claude-code-accounts",
+      "publishedAt": "2026-11-30T10:48:58.000Z",
+      "publisher": "Arun",
+      "summary": "筆者はデスクトップアプリ「Offrun」を開発していて、この記事のフォルダ管理をアプリが代わりにやってくれます。ただ、以下の手順はCLIだけでそのまま再現できます。Offrunの紹介は末尾に短く書きました。 CLAUDE_CONFIG_D…"
     },
     {
-      "id": "14619af41620",
-      "title": "リーマン予想とAI――数学と科学の未来を考えた、人類にとって大きな一週間",
-      "url": "https://zenn.dev/dantarg/articles/rh-lean4-community-week-one-retrospective",
-      "publishedAt": "2026-11-29T23:33:57.000Z",
-      "publisher": "小野 昭久(PN:古明地ゆとり/ID:dantarg)",
-      "summary": "週末ヒロインならぬ、週末リーマン予想。 平日は仕事があるので、数学の研究もオープンソースへの参加も、どうしても空いた時間が中心になる。ところが2026年11月、週末に世界の数学証明プロジェクトへ少し顔を出したら、次の週末には景色がまるで変…"
+      "id": "b80f15eb5bc7",
+      "title": "Claude Forge vs OMC — 『2026 standard』は本当か、比較と選択基準",
+      "url": "https://zenn.dev/miyan/articles/claude-code-forge-vs-omc-design-2026",
+      "publishedAt": "2026-11-30T10:40:08.000Z",
+      "publisher": "dtakamiya",
+      "summary": "本記事は Claude Forge v3.0.1 / 2026-05-03 時点 の検証です。バージョン進化が速い領域なので、引用は plugin.json CHANGELOG.md をソースとして都度確認してください。 Claude C…"
     },
     {
-      "id": "bdae6fce938e",
-      "title": "AIがもっともらしく間違える理由と、Claude API で根拠を確かめられる作りにする手順",
-      "url": "https://zenn.dev/aikyoju_lab/articles/aikyoju-2026-11-001",
-      "publishedAt": "2026-11-29T23:31:32.000Z",
-      "publisher": "アイ教授とまなぶのAI教室",
-      "summary": "Claude API を組み込んだ仕組みを作っていて、もっともらしい間違いを減らす手をコードの形で知りたいエンジニア向けです。 RAG や評価の設計に慣れている方は、後半の「取り消しにくいことはAIに確定させない」から読んでも足ります。 …"
+      "id": "9aaaf4deaa2b",
+      "title": "公開ボタンは人が押す。スマホ運用のコンテストチームを、Surface Laptop Ultraの手元に戻す構想",
+      "url": "https://zenn.dev/inunanba/articles/smartphone-contest-hybrid-llm",
+      "publishedAt": "2026-11-30T10:34:49.000Z",
+      "publisher": "Inunanba One",
+      "summary": "本記事は、Zennfes Autumn 2026 日本マイクロソフト協賛テーマ『私の考えるハイブリッドLLM～実践と構想～』の構想部門への応募原稿です。処理場所の分け方と、Surface Laptop Ultra を入手したあとに同じ手順…"
     }
   ],
-  "fetchedAt": "2026-11-30T04:14:26.501Z",
+  "fetchedAt": "2026-11-30T15:31:52.475Z",
   "stale": false,
   "error": null
 }

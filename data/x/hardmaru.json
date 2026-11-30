@@ -2,6 +2,24 @@
   "handle": "hardmaru",
   "tweets": [
     {
+      "id": "2127383746383130663",
+      "url": "https://x.com/SakanaAILabs/status/2127383746383130663",
+      "text": "From Continuous Thought to Continuous Memory\n\nNew Blog: pub.sakana.ai/cmm\n\nMemory is central to how humans learn. Last year, we introduced the CTM, an architecture that leverages neuron synchronization for computation. Here we push these ideas further, improving the CTM’s memory and ability to learn from experience.\n\nThe Continuous Memory Machine (CMM) maintains two memory stores. Short-term memory feeds Neuron-Level Models, small networks that learn how to activate based on recent activity. Long-term memory stores information needed for later. A Transformer updates both, acting as an expressive read-write and self-organization mechanism.\n\nThe CMM excels on tasks that require memory and adaptation, outperforming a suite of baselines from the Gated DeltaNet to the Differentiable Neural Computer, while maintaining the emergent reasoning patterns of the CTM.\n\nThe CMM emits interpretable memory strategies. Observing the CMM’s attention reveals when the model is storing to or pulling from long-term memory.\n\nAlongside the CMM, we introduce the Plastic CTM, a CTM variant that uses neural synchronization to drive fast weight changes. The Plastic CTM demonstrates strong performance on in-context learning tasks and displays fundamentally different adaptation strategies when compared to existing fast weight architectures.\n\nMore broadly, we conduct the most comprehensive study of plastic RNNs to date, comparing 15 models across 5 different benchmarks. Analysis reveals that commonly used benchmarks are saturated and that some models fail to utilize plasticity.\n\nAcross both projects, we want to better understand how recurrent networks use memory and develop new ways for them to retain and draw on past experience. We’re releasing the code and benchmarks from both studies so others can build on this work.\n\nCMM Paper: arxiv.org/abs/2610.07907\nPlastic CTM Paper: openreview.net/forum?id=8z0t… 🐟",
+      "publishedAt": "2026-11-30T12:46:24.000Z",
+      "authorHandle": "SakanaAILabs",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2127197104619794654",
+      "url": "https://x.com/_yutaroyamada/status/2127197104619794654",
+      "text": "Great to see this out! This was the last project I worked on at Sakana—incredible to see how far we’ve come toward the vision of self-improving AI scientists that continuously make new scientific discoveries.",
+      "publishedAt": "2026-11-30T00:24:45.000Z",
+      "authorHandle": "_yutaroyamada",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
       "id": "2126943177323970778",
       "url": "https://x.com/Conor_D_Dart/status/2126943177323970778",
       "text": "if anyone's Google account gets banned while using Neon, bookmark this so that you can email Logan directly to get it fixed.\n\nI know I will, as I don't want to loose my Gmail account i've had all my life.",
@@ -72,27 +90,9 @@
       "authorHandle": "iwiwi",
       "likeCount": 0,
       "repost": true
-    },
-    {
-      "id": "2125387934203560416",
-      "url": "https://x.com/SakanaAILabs/status/2125387934203560416",
-      "text": "「Sakana Namazu Small」（30Bモデル）を発表\n\nsakana.ai/namazu-small/\n\nNVIDIA Nemotron 3 Nanoをベースに継続事前学習・事後学習を行い、25ベンチマーク平均で約4倍規模の120Bモデルを上回りました。\n\n長文読解やWeb検索での調査に強く、オンプレミス提供の詳細は12月前半にお知らせします。",
-      "publishedAt": "2026-11-25T00:35:45.000Z",
-      "authorHandle": "SakanaAILabs",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2124848940164263944",
-      "url": "https://x.com/hardmaru/status/2124848940164263944",
-      "text": "This is when they start taking over the world",
-      "publishedAt": "2026-11-23T12:53:59.000Z",
-      "authorHandle": "hardmaru",
-      "likeCount": 0,
-      "repost": false
     }
   ],
-  "fetchedAt": "2026-11-29T17:12:55.171Z",
-  "stale": true,
-  "error": "Nitter から取得できませんでした（https://nitter.jaydenha.uk: HTTP 429 Too Many Requests / https://twiiit.com: HTTP 403 Forbidden / https://nitter.tiekoetter.com: HTTP 403 Forbidden）"
+  "fetchedAt": "2026-11-30T15:32:20.680Z",
+  "stale": false,
+  "error": null
 }
