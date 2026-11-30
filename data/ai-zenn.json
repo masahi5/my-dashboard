@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "5f8a86581f92",
-      "title": "リーマン予想のLean形式検証とは？Claudeと独立証明チェッカーの仕組み",
-      "url": "https://zenn.dev/sponge841841/articles/2026-11-22-lean-riemann-hypothesis-verification",
-      "publishedAt": "2026-11-29T18:46:44.000Z",
-      "publisher": "ちっち",
-      "summary": "日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。 これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス Just…"
+      "id": "245a2f8279c1",
+      "title": "AIエージェントに仕事を任せる前に決めること — 指示書・停止条件・検収の実践メモ",
+      "url": "https://zenn.dev/temanashi_kobo/books/40a2c4e1ea0481",
+      "publishedAt": "2026-11-30T01:57:16.000Z",
+      "publisher": "てまなし工房",
+      "summary": "AIエージェントに仕事を任せるとき、結果を分けるのはエージェントの能力よりも、任せる側の「決め方」です。本書は、その「決めること」を5つの章に分けて整理した実践メモです。指示書の書き方、定期実行タスクの設計、停止条件と上限、実行ログの読み…"
     },
     {
-      "id": "8d31775c69f6",
-      "title": "Claude Codeのクラウド定期実行・13回の実行記録：「成功なのに成果0件」など5つの学び",
-      "url": "https://zenn.dev/sometools_lab/articles/claude-code-cloud-routine-13-runs",
-      "publishedAt": "2026-11-29T18:14:07.000Z",
-      "publisher": "SomeTools Lab",
-      "summary": "試したこと：契約済みの AI サービスだけ（追加課金なし）で、Claude Code に日次の事業作業をどこまで任せられるか。クラウドの定期実行を13回分の実行記録として残しました（初回は手動起動）。 分かったこと：「正常終了」は成果を意…"
+      "id": "879c4fa47432",
+      "title": "AIにモデルの重みを書き換えさせる必要はあるのか",
+      "url": "https://zenn.dev/ai_practitioner/articles/c99c397be625d5",
+      "publishedAt": "2026-11-30T01:43:05.000Z",
+      "publisher": "AI_Chaser_An",
+      "summary": "「LLMに別のモデルの重みを編集させる」という研究が注目されている。しかし、重みの修正に必要なのは、必ずしも自然言語で考える大きなモデルではない。 11月25日の論文 Do We Really Need an LLM for Weight…"
     },
     {
-      "id": "d81e98bec555",
-      "title": "ダンステンプレートから始めるか、自分で撮った参考クリップから始めるか",
-      "url": "https://zenn.dev/harrisgu_mt/articles/ce399c01cd6225",
-      "publishedAt": "2026-11-29T17:40:14.000Z",
-      "publisher": "Harris GU",
-      "summary": "ダンスのように順番と間が重要な動きは、テキストプロンプトだけで指定しにくい典型例です。「この振りを再現したい」と思ったとき、必要なのは長い説明文よりも、動きそのものを見せる手段です。 その手段は、大きく二つあります。すでに用意されているテ…"
+      "id": "6fe60ac990e7",
+      "title": "AI 時代のオンボーディング",
+      "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
+      "publishedAt": "2026-11-30T01:00:07.000Z",
+      "publisher": "きむちゃん。",
+      "summary": "こんにちは！11 月に join した @kimukei です。 AI のおかげで、新しい分野や仕組みを学ぶハードルがかなり下がりました。これは新しいチームに入ったときのオンボーディングにもそのまま当てはまると思っていて、せっかくなら A…"
     },
     {
-      "id": "ba25ca2fce53",
-      "title": "深夜のサブスク更改でツール依存に絶望し、10社のAIを束ねる農園ハーネス『agent-trunk』を1週間で作った（54 PR実測つき）",
-      "url": "https://zenn.dev/cityth/articles/2026-11-agent-trunk-product-intro",
-      "publishedAt": "2026-11-29T16:49:19.000Z",
-      "publisher": "TY",
-      "summary": "きっかけは 11 月 19 日の深夜2時 でした。別のプロダクトを開発している最中、クレジットカードの更新とサブスク更改が重なり、内容をちゃんと理解していなかった自分はそれまでメインで使っていた IDE で他社モデルが自由に使いづらくなる…"
+      "id": "5206a993fad8",
+      "title": "Next.js × FastAPIで作るAI稟議書管理システム ― 設計・実装・品質管理の取り組み",
+      "url": "https://zenn.dev/ai_training_nbs/articles/84cc5d19e95dc0",
+      "publishedAt": "2026-11-30T00:58:35.000Z",
+      "publisher": "MN93",
+      "summary": "生成AIを活用すれば、業務システムの開発はどこまで効率化できるのでしょうか。 また、AIが生成したコードや実装結果を、どのように確認し、品質を確保すればよいのでしょうか。 今回、これらの課題に向き合いながら、Next.jsとFastAPI…"
     },
     {
-      "id": "64fe2e2069c3",
-      "title": "プロンプトで書けない「動き」を参考動画で指定する：AI動画ツール3つの比較メモ",
-      "url": "https://zenn.dev/harrisgu_ai/articles/afe90091c7d88d",
-      "publishedAt": "2026-11-29T16:31:22.000Z",
-      "publisher": "Harris GU",
-      "summary": "テキストから動画を生成するとき、カメラの回り込みや細かいダンスの振り付けは、プロンプトだけではなかなか再現できません。そこで「参考動画で動きを渡し、写真で被写体を差し替える」タイプのツールを3つ試し、ワークフローの違いを整理しました。 モ…"
+      "id": "9a6d0ba39ea0",
+      "title": "AIがレビューなしで公開できないようにする、gitフック2段と26通りの試験",
+      "url": "https://zenn.dev/parsetree/articles/zenn-github-ai-draft-human-publish",
+      "publishedAt": "2026-11-30T00:20:34.000Z",
+      "publisher": "parsetree_biz",
+      "summary": "gitフック2段（pre-commit と pre-push）で、published: true を main へ直接入れる操作を止められるか、26通りで試しました。正面から入れる操作と、True などの表記ゆれは止まりました。--no-…"
     },
     {
-      "id": "1d543cb59e4a",
-      "title": "AI時代、技術的負債の先送りはいつまで許されるのか？ — 脆弱性対応とレガシーシステムの課題",
-      "url": "https://zenn.dev/techu_jp/articles/22e8a9c5cab8f9",
-      "publishedAt": "2026-11-29T15:49:00.000Z",
-      "publisher": "techu",
-      "summary": "「今のシステムは問題なく動いているので、バージョンアップは次の機会にしましょう」 長く運用されている業務システムでは、よく聞く判断です。安定稼働を優先すること自体には、もちろん合理性があります。 ただ、AIで脆弱性の発見が加速するなかで、…"
+      "id": "199ba800edf2",
+      "title": "Codex CLI スラッシュコマンド大全 組み込みコマンドと同梱スキルの全一覧（2026年11月版）",
+      "url": "https://zenn.dev/yukito0616/articles/a687cd3ff0f798",
+      "publishedAt": "2026-11-30T00:16:05.000Z",
+      "publisher": "Yukito Ohira",
+      "summary": "Codex CLI の入力欄で / を押すと、いまの環境で使えるコマンドが出てきます。 たとえば、作業を再開するときに「どこまで進んだか」を読みたいなら /recap、会話が長くなり、続きを進めるための空きを作りたいなら /compact…"
     },
     {
-      "id": "d546cb6b893f",
-      "title": "AIの「実装してテストしました！」を、別のAIがOKを出すまでしつこく検証する方法(プロンプト貼るだけ)",
-      "url": "https://zenn.dev/llmonmac/articles/test-review-subagent",
-      "publishedAt": "2026-11-29T15:48:25.000Z",
-      "publisher": "Mac で AI はどれくらい動く？",
-      "summary": "この記事の流れ プロンプトはこれです いつはる 何が始まる 私の運営しているこのサイトでも使っています。 実装AIが「できました。テストも通りました」と報告した直後に、実装を頼んだチャットにそのまま貼ってください。 別のAIがテスト役にな…"
+      "id": "a64cffb33a6a",
+      "title": "Instagramの投稿は、人より先にエージェントが読む",
+      "url": "https://zenn.dev/azally/articles/4337049e395b25",
+      "publishedAt": "2026-11-30T00:15:04.000Z",
+      "publisher": "AZALLY",
+      "summary": "店舗のInstagram投稿の読み手が変わった。 最初に読むのは、人とは限らない。 AIエージェントが投稿を読み、旅程に入れ、買い物リストに変える。 店に求められる作業は、新しい最適化ではない。 正確な情報を、本文の文字で書くことである。…"
     },
     {
-      "id": "65868e0dd68f",
-      "title": "近似を接合しても真理は生まれない",
-      "url": "https://zenn.dev/sugamamasayuki/articles/f65b40c3b7eefc",
-      "publishedAt": "2026-11-29T15:33:04.000Z",
-      "publisher": "SugamaMasayuki",
-      "summary": "テクノロジーメディアビジネス＋ITは、スタンフォード大学の理論物理学者ヴェンカテサ・チャンドラセカラン氏が発表した論文について、以下のように伝えています。 これは実に興味深い話です。ただし、興味深いのは「AIが物理学百年の難問を解いたかど…"
+      "id": "c5ee06e271c3",
+      "title": "VSCode のAI補完の拡張機能、入れる前に確かめる4つ ― 打った文字はどこへ送られるか（ローカルLLM）",
+      "url": "https://zenn.dev/shacikku3/articles/vscode-ai-completion-extension-check",
+      "publishedAt": "2026-11-30T00:07:11.000Z",
+      "publisher": "シャチラボ",
+      "summary": "文字を打っている途中で、続きのコードを薄い文字で出してくれる機能をインライン補完と呼びます。VSCode には、この補完をAIで行う拡張機能がたくさんあり、自分のPCの Ollama（ローカルLLMを動かすソフト）につなげるものもあります…"
     },
     {
-      "id": "348239656394",
-      "title": "CLAUDE.mdは本当に守られるのか。「ルールファイルは盾ではない」を自分の運用で検証した",
-      "url": "https://zenn.dev/matsushima_a/articles/day-061-markdown-is-not-a-firewall",
-      "publishedAt": "2026-11-29T14:50:53.000Z",
-      "publisher": "matsu",
-      "summary": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries(Sandeep Dhuri, 2026-11, arXiv:2611.2711…"
+      "id": "b13a7523c348",
+      "title": "問い合わせ対応をAIに任せる前に、決めておきたい3つのこと：参照元・「分からない」・テスト質問",
+      "url": "https://zenn.dev/takumiengineer/articles/before-ai-inquiry-chatbot-three-rules",
+      "publishedAt": "2026-11-30T00:00:28.000Z",
+      "publisher": "匠",
+      "summary": "AIチャットボットに問い合わせ対応を任せるなら、発注前に「参照元の表示」「分からないと答える条件」「テスト質問」の3つを決めておくのが近道です。この3点が決まっていると、導入後の認識違いが減りやすいと考えます。社内外の問い合わせ対応にAI…"
     },
     {
-      "id": "43749c8d78cd",
-      "title": "温泉は「成分の数値」で探せる — Ynosisの紹介",
-      "url": "https://zenn.dev/ynosis/articles/2c1425aa9bf1f6",
-      "publishedAt": "2026-11-29T14:47:56.000Z",
-      "publisher": "ynosis｜温泉を成分で探す",
-      "summary": "みなさんは、温泉をどうやって探していますか？ 「硫黄泉に入りたい」「とろとろのお湯がいい」といった泉質名（温泉の分類の名前）や、実際に入った人の感想をもとに選ぶことが多いと思います。 Ynosis（ユノシス）は、そうした温泉探しを、成分の…"
+      "id": "67eee151c069",
+      "title": "保留音を12分聞かせてしまった失敗から作った、電話転送を一人で組むときのチェック表7項目",
+      "url": "https://zenn.dev/solo_joshis/articles/2026-10-22-amazon-connect",
+      "publishedAt": "2026-11-30T00:00:07.000Z",
+      "publisher": "ソロ情シス",
+      "summary": "ある日の夕方、現場のリーダーから内線がかかってきました。 「さっき二次対応に回したお客様から、またかかってきてます。転送されたあと、12分間ずっと保留音だったって」 時刻を確認すると、転送ボタンが押されたのは17時58分でした。転送先は専…"
     },
     {
-      "id": "e57d07335be2",
-      "title": "AIエージェントが試せずに書いた手順書の誤りを、チェックリストにためていく",
-      "url": "https://zenn.dev/kaminariume/articles/checklist-for-agent-written-procedures",
-      "publishedAt": "2026-11-29T14:42:25.000Z",
-      "publisher": "kaminariume",
-      "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。…"
+      "id": "14619af41620",
+      "title": "リーマン予想とAI――数学と科学の未来を考えた、人類にとって大きな一週間",
+      "url": "https://zenn.dev/dantarg/articles/rh-lean4-community-week-one-retrospective",
+      "publishedAt": "2026-11-29T23:33:57.000Z",
+      "publisher": "小野 昭久(PN:古明地ゆとり/ID:dantarg)",
+      "summary": "週末ヒロインならぬ、週末リーマン予想。 平日は仕事があるので、数学の研究もオープンソースへの参加も、どうしても空いた時間が中心になる。ところが2026年11月、週末に世界の数学証明プロジェクトへ少し顔を出したら、次の週末には景色がまるで変…"
     },
     {
-      "id": "aa09ee5468bd",
-      "title": "動画アップスケールのWebサイトを作っている話",
-      "url": "https://zenn.dev/hlinbuilds/articles/bd99d27a3751d8",
-      "publishedAt": "2026-11-29T14:37:35.000Z",
-      "publisher": "無名.exe",
-      "summary": "最近、動画をアップスケールするWebサイトを作っています。名前はTapirUpscaleです。最初は「モデルがあるんだから、Webに組み込めば終わりでしょ」くらいに思っていました。実際は、想像よりずっと大変でした。 無料版はブラウザの中だ…"
+      "id": "bdae6fce938e",
+      "title": "AIがもっともらしく間違える理由と、Claude API で根拠を確かめられる作りにする手順",
+      "url": "https://zenn.dev/aikyoju_lab/articles/aikyoju-2026-11-001",
+      "publishedAt": "2026-11-29T23:31:32.000Z",
+      "publisher": "アイ教授とまなぶのAI教室",
+      "summary": "Claude API を組み込んだ仕組みを作っていて、もっともらしい間違いを減らす手をコードの形で知りたいエンジニア向けです。 RAG や評価の設計に慣れている方は、後半の「取り消しにくいことはAIに確定させない」から読んでも足ります。 …"
     }
   ],
-  "fetchedAt": "2026-11-29T23:08:26.898Z",
+  "fetchedAt": "2026-11-30T04:14:26.501Z",
   "stale": false,
   "error": null
 }
