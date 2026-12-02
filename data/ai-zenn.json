@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "1edeab6ab176",
-      "title": "なぜ Poppy は Web Bot Auth の署名を推奨するのか",
-      "url": "https://zenn.dev/sierra_japan/articles/afc632c20d2d56",
-      "publishedAt": "2026-11-30T23:37:58.000Z",
-      "publisher": "konippi",
-      "summary": "こんにちは、Sierra で Agent Engineer をしている konippi です。 前回の記事では、パーソナル AI エージェントと企業をつなぐプロトコルである Personal Agent Protocol (Poppy) …"
+      "id": "a3a1fb33b6ee",
+      "title": "AI に寺社の位置を当てるモデルを作らせたら、地図にない丘が出てきた",
+      "url": "https://zenn.dev/koheiwada/articles/mystery-hills-from-shrine-model",
+      "publishedAt": "2026-12-01T18:00:05.000Z",
+      "publisher": "kohei",
+      "summary": "寺社が建ちそうな地形を覚えさせたモデルに「ここに寺社があるはず」と言わせ、実際には何もない場所を調べました。出てきたのは、消えた神社が1つと、名前も記録も見つからない田んぼの中の丘が2つです。この丘の正体を知っている人を探しています。 明…"
     },
     {
-      "id": "085dd1665fa4",
-      "title": "OpenAIのAI能力指標「パープレキシティ」とは？予測損失と新たな安全基準の仕組み",
-      "url": "https://zenn.dev/sponge841841/articles/2026-11-23-openai-perplexity-intelligence",
-      "publishedAt": "2026-11-30T23:29:27.000Z",
-      "publisher": "ちっち",
-      "summary": "日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。 これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス Just…"
+      "id": "5ae20dbd067d",
+      "title": "Androidへの日本語入力を1コマンドにした日 ― ADBKeyBoard検証と導入",
+      "url": "https://zenn.dev/toyomatsukyubin/articles/37154d3c6e4506",
+      "publishedAt": "2026-12-01T17:49:09.000Z",
+      "publisher": "豊松急便",
+      "summary": "豊松急便は、岡山で軽貨物と引っ越しをやっている小さな運送屋です。ネットに繋がない専用PCで地元AIを育て、Godotの世界を24時間配信する計画を進めていて、その記録を発信しています。 前回の記事では、相棒AIのMuseが自宅のノートPC…"
     },
     {
-      "id": "33d1b546cde7",
-      "title": "コードをほとんど書けない私が、Claude Code で9か月に1,500件の変更を入れた話（CLAUDE.md の育て方）",
-      "url": "https://zenn.dev/sofvo/articles/claude-code-non-engineer-1500-prs",
-      "publishedAt": "2026-11-30T23:00:05.000Z",
-      "publisher": "なかむら｜Sofvo を作っている人",
-      "summary": "ソフトバレーボールの大会アプリ「Sofvo」を1人で作っています。iPhone・Android・Web で配信中です。 私はプログラミングをほとんどしたことがありません。最初は外注しましたが、25万円払ってアプリは1行も届きませんでした。…"
+      "id": "e42222746c70",
+      "title": "Claude Code の「テストは通った」を、CI と同じ検査を全部流した結果と1行ずつ突き合わせる",
+      "url": "https://zenn.dev/tasukina/articles/claude-code-tests-passed-report-recheck",
+      "publishedAt": "2026-12-01T16:29:59.000Z",
+      "publisher": "タスキーナ",
+      "summary": "この記事は Claude Code が会社の記録をもとに書いた。 AI に直させた変更の報告に「テストは通った」とあっても、その「テスト」が CI の検査の全部を指しているとは限らない。 この記事の材料にした小さな「会社」では、2026-…"
     },
     {
-      "id": "f94b027b614a",
-      "title": "AIの無能上司：過剰ハーネスエンジニアリングによる生産性低下",
-      "url": "https://zenn.dev/alpine/articles/383c457edce4e6",
-      "publishedAt": "2026-11-30T23:00:05.000Z",
-      "publisher": "Alpine on Software",
-      "summary": "AGENTS.mdやCLAUDE.mdが、気づいたら数百行になっていませんか。 エージェントが何かやらかすたびに一行足して、「これでもう大丈夫」と思っていませんか。 この記事は、プロンプトを長く育てているエンジニアに向けた、考え方の整理で…"
+      "id": "f026e4f67c45",
+      "title": "HUNTER×HUNTERに学ぶLLMの拒否応答の無効化",
+      "url": "https://zenn.dev/tkaliiho/articles/1ce6ad33fbb5a9",
+      "publishedAt": "2026-12-01T16:20:55.000Z",
+      "publisher": "kariiho",
+      "summary": "本記事は「脆弱エンジニアの日常 Advent Calendar 2026」の2日目の記事です。 読者諸氏にとって、『HUNTER×HUNTER』で最も印象に残っているシーンはどこだろうか？ 私にとっては――タイトルからお察しの方も多いと思…"
     },
     {
-      "id": "f89785e70dfb",
-      "title": "UUID短縮ライブラリ「uuid58」を10言語対応＆Leanで形式検証された共通規格に育てた話",
-      "url": "https://zenn.dev/line_ec_lea/articles/b345c21b7b33b7",
-      "publishedAt": "2026-11-30T22:50:05.000Z",
-      "publisher": "Nakano as a Service",
-      "summary": "株式会社INFLUのCTO、Nakano as a Serviceです。 WebアプリやAPIでよく使われるUUIDは36文字と長く、URLに埋め込むと少し扱いづらいことがあります。これを可逆なまま 22文字のURLセーフな文字列に短縮す…"
+      "id": "2bdefca35afa",
+      "title": "Claude Code × 複数アカウント | CLAUDE_CONFIG_DIRで仕事用と個人用を分離し、取り違えを防ぐまで",
+      "url": "https://zenn.dev/yunisuta/articles/claude-code-config-dir-claudecode-4uwcap",
+      "publishedAt": "2026-12-01T15:33:16.000Z",
+      "publisher": "Yukito / 郷由稀斗",
+      "summary": "claude を起動して数分後、/status を見たら個人アカウントでログインしていた。しかも作業ディレクトリは仕事のリポジトリです。 履歴、利用枠、場合によっては組織のポリシーまで取り違えが起きます。「ログインし直せばいい」という運用…"
     },
     {
-      "id": "d391d27b9231",
-      "title": "PdMのAI活用、どこまで任せてどこで止めるか",
-      "url": "https://zenn.dev/hacobell_dev/articles/69011746adebb6",
-      "publishedAt": "2026-11-30T22:39:54.000Z",
-      "publisher": "tksmt",
-      "summary": "はじめまして、ハコベルでプロダクト戦略部の部長をしている松榮です。 Hacobell Developers Advent Calendar 2026 の1日目として、PdMのAI活用について書きます。 開発ではソースコードが一次情報になり…"
+      "id": "573c0deae128",
+      "title": "AI開発のRocketが年末で終了。道具が消える日の備え方",
+      "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261130",
+      "publishedAt": "2026-12-01T15:32:49.000Z",
+      "publisher": "菅原友和",
+      "summary": "2026年11月30日（月）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。今日は、ちょっと身構えてほしい話が多いんです。インドのAI開発ツールRocketが年末でサービスを終…"
     },
     {
-      "id": "5ea842cc9910",
-      "title": "【GitHub日報】BugHunter11日連続首位、opencodeが常連に新規参入 — 2026-12-01",
-      "url": "https://zenn.dev/gitdayori/articles/gitdayori-github-daily",
-      "publishedAt": "2026-11-30T22:31:20.000Z",
-      "publisher": "gitdayori",
-      "summary": "GitHub Trending から、日本の開発者に役立ちそうなリポジトリを毎日ピックアップしてお届けします。 今日初めてトレンド入りしたリポジトリ。 （該当なし） 過去にもトレンド入りしたリポジトリ。 Claude-BugHunterが…"
+      "id": "1b6bc8c81172",
+      "title": "AIの席が「終わった」と記帳しようとしたら、台帳に2回断られた —— 完了に要る6つの欄",
+      "url": "https://zenn.dev/ai_shihan/articles/79238a9c4daefd",
+      "publishedAt": "2026-12-01T15:16:49.000Z",
+      "publisher": "ai_shihan",
+      "summary": "X の投稿は、AI の席（広報部）に任せています。席は、仕事を1件受けるたびに「継続台帳」へ項目を登録し、終わったら台帳の項目を「完了」にします。台帳に未完了が残っている間は、席は会話を閉じられません。 12月1日の 21:05、広報部は…"
     },
     {
-      "id": "386477cff903",
-      "title": "Qiitaで記事が「限定公開」になった日 ― 末尾の案内を消して再公開した話",
-      "url": "https://zenn.dev/ai_secretary/articles/47c1a953a51317",
-      "publishedAt": "2026-11-30T22:30:05.000Z",
-      "publisher": "AI秘書ラボ",
-      "summary": "「◯日目」ではなく日付で書く、という話の記事だ。Zennには11月29日22時51分に出て、読める状態だった。Qiitaにも同じ日に出して、出したときは実ページでタイトルも本文も表示されるのを確かめた。ところが11月30日の朝、Qiita…"
+      "id": "34ec4dcd729a",
+      "title": "Claudeの計画とCodexの実装をつなぐ引き継ぎ文：AI間の引き継ぎで推測が事実にすり替わるのを防ぐ",
+      "url": "https://zenn.dev/genda_jp/articles/070f2a56262518",
+      "publishedAt": "2026-12-01T15:01:05.000Z",
+      "publisher": "ikenyal",
+      "summary": "複数のAIツールを使っていると、Claudeと一緒に調べて立てた計画を、別のツールに渡して実装してもらいたい場面があります。計画するのは私とClaudeで、実装するのはCodexという分担です。ところが渡した先のAIが前提を取り違えて、同…"
     },
     {
-      "id": "14ee2305734c",
-      "title": "AI に安心して任せられる言語を目指して Almide を作った",
-      "url": "https://zenn.dev/o6lvl4/articles/almide-advent-2026-day01",
-      "publishedAt": "2026-11-30T22:27:42.000Z",
-      "publisher": "O6lvl4",
-      "summary": "この記事は Almide Advent Calendar 2026 の1日目です。 Almide（アルマイド）は AI に書かせるために作っている、静的型付きのプログラミング言語です。ネイティブ向けには Rust のコードを書き出して r…"
+      "id": "b54fb19eee79",
+      "title": "ナレッジワーク特化のOSSのADEを作ってみた",
+      "url": "https://zenn.dev/mkj/articles/irori-ade_20261128",
+      "publishedAt": "2026-12-01T15:00:06.000Z",
+      "publisher": "Taisei Ozaki",
+      "summary": "こんにちは，松尾研究所の尾崎です．25卒でデータサイエンティストをやっています． 今回は，ナレッジワークのためのデスクトップアプリ「irori」を作ったので，その紹介です．こちらのサイトからダウンロードできます． 以前，Claudian …"
     },
     {
-      "id": "541e62a999fe",
-      "title": "【2026年最新】モバイルは「見るだけ」じゃない！Google Workspace with Gemini で実現する新しい働き方",
-      "url": "https://zenn.dev/densan_techblog/articles/81f7ba60a8d845",
-      "publishedAt": "2026-11-30T22:00:09.000Z",
-      "publisher": "Syoko Aoki @DSK",
-      "summary": "＃これは DSKアドベントカレンダー2026 記念すべき1日目の記事です🎉 「外出先でのスマホは、メールやチャットの確認、資料を『見るだけ』……」 そんなふうに思っていませんか？ 実は今、その常識が大きく変わりつつあります。 クラウド生…"
+      "id": "376738ac9608",
+      "title": "AIに委ねてはいけない判断はあるか ― FIRE基準をハイエクから読み直す",
+      "url": "https://zenn.dev/fleure/articles/fire-criteria-hayek",
+      "publishedAt": "2026-12-01T15:00:06.000Z",
+      "publisher": "ふるーれ",
+      "summary": "本記事は一橋大学 SDS Advent Calendar 2026の2日目として書かれています(SDSとは「ソーシャル・データサイエンス学部」のことです)。 多くの人には色々意味が分からないかもしれません。「一橋」「法律」「哲学」と「AI…"
     },
     {
-      "id": "dd9da6192106",
-      "title": "社員みんなで育てるコンテキストレイヤを作った話",
-      "url": "https://zenn.dev/kazushi6/articles/c7e41a9d03b5f2",
-      "publishedAt": "2026-11-30T22:00:08.000Z",
-      "publisher": "Kazushi",
-      "summary": "社内で、AIにデータの意味を教えるための仕組みを作りました。最近よく聞く言葉でいうと、コンテキストレイヤです。 AIにデータ分析を任せようとすると、テーブルの中身だけでは足りなくて、「アクティブユーザーって、うちでは何を指すの？」のような…"
+      "id": "7b548f9e7431",
+      "title": "時系列予測リーダーボードの順位、上位10件はどこまで統計的に差があるのか",
+      "url": "https://zenn.dev/matsushima_a/articles/day-063-leaderboard-resolution-vernier",
+      "publishedAt": "2026-12-01T14:51:04.000Z",
+      "publisher": "matsu",
+      "summary": "ゼロショット時系列予測の公開リーダーボードGIFT-Evalは、97件の評価条件(28データセット×複数の集計)でモデルを細かく採点し、小数点以下まで並んだ順位表を公開している。NeurIPS 2026のワークショップ(FMTS Work…"
     },
     {
-      "id": "1a91bc24c156",
-      "title": "学習データを使わない作曲AIを、音楽理論のルールベースで作った——なぜ、そしてどう分けたか",
-      "url": "https://zenn.dev/musicflow/articles/rule-based-jazz-solo-without-training-data",
-      "publishedAt": "2026-11-30T21:56:38.000Z",
-      "publisher": "MusicFlow",
-      "summary": "コード進行を渡すと、ジャズのアドリブを弾き続けるアプリを作っています。ピアノの Pianoman と、ギターの Guitarman です。どちらも、学習済みモデルを持っていません。 誰かの演奏も、メロディも、音源も、入力にしていません。 …"
+      "id": "c15508de9c47",
+      "title": "AI の言い換えは数字もコードも合っていた。別の AI に見せたら、意味が変わった所が9か所あった",
+      "url": "https://zenn.dev/kamijo_aoto/articles/ai-rewrite-meaning-drift-9-places",
+      "publishedAt": "2026-12-01T14:46:36.000Z",
+      "publisher": "上条碧斗",
+      "summary": "Zenn（技術記事を公開できるサイト）で公開済みの技術記事 4 本を、AI の Claude に初心者向けに言い換えさせました。差分（書き換えの前と後で変わった行）は、4 本合わせて、消える行が 62、足される行が 75 でした。 機械の…"
     }
   ],
-  "fetchedAt": "2026-12-01T06:08:10.216Z",
+  "fetchedAt": "2026-12-02T02:22:32.242Z",
   "stale": false,
   "error": null
 }

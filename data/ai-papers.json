@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "4a723c30360f",
-      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
-      "url": "https://huggingface.co/papers/2611.38800",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed fo…",
-      "score": 19
-    },
-    {
-      "id": "ebf8afe9b5a5",
-      "title": "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
-      "url": "https://huggingface.co/papers/2611.38268",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "summary": "Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounde…",
+      "id": "f10a4219cd4e",
+      "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+      "url": "https://huggingface.co/papers/2611.38050",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "summary": "Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently…",
       "score": 15
     },
     {
-      "id": "1e233adb39ab",
-      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-      "url": "https://huggingface.co/papers/2611.36464",
+      "id": "2f901e97432d",
+      "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
+      "url": "https://huggingface.co/papers/2611.35456",
       "publishedAt": "2026-11-26T00:00:00.000Z",
-      "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over ex…",
+      "summary": "Existing streaming VLM memory systems manage limited storage by selecting, merging, or discarding visual evidence, ofte…",
+      "score": 13
+    },
+    {
+      "id": "036c8e6d2d4d",
+      "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+      "url": "https://huggingface.co/papers/2611.41862",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) pe…",
+      "score": 13
+    },
+    {
+      "id": "f0e9bfbd44cf",
+      "title": "Omni-modal Compression can be Surprisingly Simple",
+      "url": "https://huggingface.co/papers/2611.39519",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "summary": "Omni-modal large language models (OLLMs) convert audio-visual clips into thousands of tokens, inducing substantial infe…",
       "score": 10
     },
     {
-      "id": "ec690f18084f",
-      "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
-      "url": "https://huggingface.co/papers/2611.39988",
-      "publishedAt": "2026-11-29T00:00:00.000Z",
-      "summary": "Coding agents are extending digital artifact creation from documents and websites to video. Professional video producti…",
-      "score": 5
-    },
-    {
-      "id": "fe5213e24351",
-      "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
-      "url": "https://huggingface.co/papers/2611.40408",
+      "id": "191397ee9ea0",
+      "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
+      "url": "https://huggingface.co/papers/2611.41781",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "LLM-based agents can now handle longer tasks, such as web shopping and browser navigation. They often do well in the ea…",
-      "score": 4
-    },
-    {
-      "id": "3632d6b225ee",
-      "title": "IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion",
-      "url": "https://huggingface.co/papers/2611.35956",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "summary": "Makeup design involves combining references, refining individual parts, and revisiting earlier choices. Diffusion-based…",
-      "score": 4
-    },
-    {
-      "id": "2773aa89c406",
-      "title": "Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies",
-      "url": "https://huggingface.co/papers/2611.38517",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "summary": "Action-editing methods refine frozen robot policies via online reinforcement learning, typically one task at a time. We…",
+      "summary": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only…",
       "score": 3
     },
     {
-      "id": "f713242ff850",
-      "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
-      "url": "https://huggingface.co/papers/2611.33757",
+      "id": "6287de1de228",
+      "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+      "url": "https://huggingface.co/papers/2611.41420",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-ba…",
+      "score": 3
+    },
+    {
+      "id": "1b88bbc28abd",
+      "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+      "url": "https://huggingface.co/papers/2611.34785",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "summary": "Harness evolution offers a path to improving coding agents without updating model weights. However, existing methods ca…",
+      "summary": "Large language models increasingly replace real people in the AI development pipeline, as they are used to generate tra…",
       "score": 2
     },
     {
-      "id": "665d83264234",
-      "title": "LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture",
-      "url": "https://huggingface.co/papers/2611.38945",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "summary": "Joint video-LiDAR generation is essential for multimodal driving world models to simulate dynamic scenes with consisten…",
-      "score": 1
-    },
-    {
-      "id": "489b974f23cf",
-      "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
-      "url": "https://huggingface.co/papers/2611.39858",
+      "id": "71ed6c32bfca",
+      "title": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
+      "url": "https://huggingface.co/papers/2611.40161",
       "publishedAt": "2026-11-29T00:00:00.000Z",
-      "summary": "Weight-space programming (WSP) asks a frontier language model to improve another network by editing its weights directl…",
+      "summary": "Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do…",
+      "score": 2
+    },
+    {
+      "id": "e615e04309e4",
+      "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
+      "url": "https://huggingface.co/papers/2611.03617",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "summary": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enabl…",
+      "score": 2
+    },
+    {
+      "id": "ca553492d900",
+      "title": "Searching Ultra-Long Videos with Decision Models",
+      "url": "https://huggingface.co/papers/2611.33368",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "summary": "Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Exi…",
       "score": 1
     },
     {
-      "id": "2b79fe7839b9",
-      "title": "Metacognitive Unison Self-Evolution",
-      "url": "https://huggingface.co/papers/2611.38731",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "summary": "While artificial agents can resolve complex, real-world tasks, they remain largely fixed after deployment, limiting the…",
-      "score": 1
+      "id": "cb6fbd61e36c",
+      "title": "Beyond Random Starts: Amortized Initialization for Adversarial Attacks on Vision-Language Models",
+      "url": "https://huggingface.co/papers/2611.33414",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "summary": "Gradient-based transferable adversarial attacks achieve state-of-the-art attack success rates against black-box vision-…",
+      "score": 0
     },
     {
-      "id": "176a59f3b984",
-      "title": "Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning",
-      "url": "https://huggingface.co/papers/2611.33749",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "summary": "Fine-grained few-shot class-incremental learning (FG-FSCIL) aims to incrementally learn visually similar new classes fr…",
+      "id": "537852935357",
+      "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+      "url": "https://huggingface.co/papers/2611.41771",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to cal…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-01T06:08:10.124Z",
+  "fetchedAt": "2026-12-02T02:22:32.141Z",
   "stale": false,
   "error": null
 }

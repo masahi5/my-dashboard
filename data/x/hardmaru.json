@@ -2,6 +2,60 @@
   "handle": "hardmaru",
   "tweets": [
     {
+      "id": "2127943706343039073",
+      "url": "https://x.com/hardmaru/status/2127943706343039073",
+      "text": "We just shipped Sakana AI’s first mobile app on iOS & Android! Live in Japan, the US + 6 other regions, featured at Tokyo's Azabudai Hills ⛩️\n\nApp: sakana.go.link/5CVE4\nBlog: sakana.ai/sakana-ai-app/#Eng…\n\nThis is just v1, with Fugu, Namazu, new models, features landing over time 🐟",
+      "publishedAt": "2026-12-02T01:51:29.000Z",
+      "authorHandle": "hardmaru",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2127938360073199765",
+      "url": "https://x.com/nikkei/status/2127938360073199765",
+      "text": "サカナAI、チャットアプリを公開　調べ物や考え事の伴走に\nnikkei.com/article/DGXZQOUC0…",
+      "publishedAt": "2026-12-02T01:30:14.000Z",
+      "authorHandle": "nikkei",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2127932063760458202",
+      "url": "https://x.com/itm_aiplus/status/2127932063760458202",
+      "text": "Sakana AIがモバイルアプリを配信　現行機能は無料　有料プランの提供も予定\nitmedia.co.jp/aiplus/article…",
+      "publishedAt": "2026-12-02T01:05:13.000Z",
+      "authorHandle": "itm_aiplus",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2127928209354445249",
+      "url": "https://x.com/SakanaAILabs/status/2127928209354445249",
+      "text": "🐟 Sakana AIアプリ、公開 🐟\n\n当社初のモバイルアプリ（iOS・Android）の配信を開始しました。日本・米国を含む複数の国や地域で、無料でご利用いただけます。\n\nダウンロード：sakana.go.link/5CVE4\n詳細ブログ：sakana.ai/sakana-ai-app/",
+      "publishedAt": "2026-12-02T00:49:54.000Z",
+      "authorHandle": "SakanaAILabs",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2127681828522017022",
+      "url": "https://x.com/SakanaAILabs/status/2127681828522017022",
+      "text": "Our Co-Founder and CEO, David Ha (@hardmaru), will be at #NeurIPS2026 in Sydney. He will be discussing RSI for Science with @ChrManning and @EkinDogus at the “alphaXiv x Canva” event below:",
+      "publishedAt": "2026-12-01T08:30:52.000Z",
+      "authorHandle": "SakanaAILabs",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2127656937882001746",
+      "url": "https://x.com/sota_omusan/status/2127656937882001746",
+      "text": "エンタープライズ向けAPIプラットフォームがGAしました！\n\nこれまでConsumer向けに提供していたFuguやNamazuですが、今回ガバナンスやセキュリティの要件をブラッシュアップし、殆どのエンタープライズ環境でご利用いただけるようになりました！\n\nご関心ある方はぜひお問合せください🐡🐟！",
+      "publishedAt": "2026-12-01T06:51:58.000Z",
+      "authorHandle": "sota_omusan",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
       "id": "2127586887108092168",
       "url": "https://x.com/hardmaru/status/2127586887108092168",
       "text": "Excited to launch the Sakana API Platform for enterprises today!\n\nHuge thanks to our early partners like Hitachi and FujiSoft, who are already using Fugu and Namazu APIs to power their AI agents and software development teams.\n\nTake a look: sakana.ai/api-platform/ 🐟",
@@ -20,79 +74,25 @@
       "repost": true
     },
     {
-      "id": "2127499899629347103",
-      "url": "https://x.com/ylecun/status/2127499899629347103",
-      "text": "You may think I'm out of touch.\nYou may think it's because I'm 10 years behind.\nBut it's actually because I'm 5 years ahead.",
-      "publishedAt": "2026-11-30T20:27:57.000Z",
-      "authorHandle": "ylecun",
+      "id": "2127581131306684738",
+      "url": "https://x.com/tylerpalmer/status/2127581131306684738",
+      "text": "Anthropic getting regulated",
+      "publishedAt": "2026-12-01T01:50:44.000Z",
+      "authorHandle": "tylerpalmer",
       "likeCount": 0,
       "repost": true
     },
     {
-      "id": "2127383746383130663",
-      "url": "https://x.com/SakanaAILabs/status/2127383746383130663",
-      "text": "From Continuous Thought to Continuous Memory\n\nNew Blog: pub.sakana.ai/cmm\n\nMemory is central to how humans learn. Last year, we introduced the CTM, an architecture that leverages neuron synchronization for computation. Here we push these ideas further, improving the CTM’s memory and ability to learn from experience.\n\nThe Continuous Memory Machine (CMM) maintains two memory stores. Short-term memory feeds Neuron-Level Models, small networks that learn how to activate based on recent activity. Long-term memory stores information needed for later. A Transformer updates both, acting as an expressive read-write and self-organization mechanism.\n\nThe CMM excels on tasks that require memory and adaptation, outperforming a suite of baselines from the Gated DeltaNet to the Differentiable Neural Computer, while maintaining the emergent reasoning patterns of the CTM.\n\nThe CMM emits interpretable memory strategies. Observing the CMM’s attention reveals when the model is storing to or pulling from long-term memory.\n\nAlongside the CMM, we introduce the Plastic CTM, a CTM variant that uses neural synchronization to drive fast weight changes. The Plastic CTM demonstrates strong performance on in-context learning tasks and displays fundamentally different adaptation strategies when compared to existing fast weight architectures.\n\nMore broadly, we conduct the most comprehensive study of plastic RNNs to date, comparing 15 models across 5 different benchmarks. Analysis reveals that commonly used benchmarks are saturated and that some models fail to utilize plasticity.\n\nAcross both projects, we want to better understand how recurrent networks use memory and develop new ways for them to retain and draw on past experience. We’re releasing the code and benchmarks from both studies so others can build on this work.\n\nCMM Paper: arxiv.org/abs/2610.07907\nPlastic CTM Paper: openreview.net/forum?id=8z0t… 🐟",
-      "publishedAt": "2026-11-30T12:46:24.000Z",
-      "authorHandle": "SakanaAILabs",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2127197104619794654",
-      "url": "https://x.com/_yutaroyamada/status/2127197104619794654",
-      "text": "Great to see this out! This was the last project I worked on at Sakana—incredible to see how far we’ve come toward the vision of self-improving AI scientists that continuously make new scientific discoveries.",
-      "publishedAt": "2026-11-30T00:24:45.000Z",
-      "authorHandle": "_yutaroyamada",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2127187799862595951",
-      "url": "https://x.com/kenneth0stanley/status/2127187799862595951",
-      "text": "This is why Open-Endedness is an important field, and also Why Greatness Cannot Be Planned. The objective paradox is stalking the field of AI.",
-      "publishedAt": "2026-11-29T23:47:47.000Z",
-      "authorHandle": "kenneth0stanley",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2126943177323970778",
-      "url": "https://x.com/Conor_D_Dart/status/2126943177323970778",
-      "text": "if anyone's Google account gets banned while using Neon, bookmark this so that you can email Logan directly to get it fixed.\n\nI know I will, as I don't want to loose my Gmail account i've had all my life.",
-      "publishedAt": "2026-11-29T07:35:44.000Z",
-      "authorHandle": "Conor_D_Dart",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2126880865867501939",
-      "url": "https://x.com/OfficialLoganK/status/2126880865867501939",
-      "text": "my email is Lkilpatrick@google.com if you ever run into any issues, but will make sure we root cause this and fix",
-      "publishedAt": "2026-11-29T03:28:08.000Z",
-      "authorHandle": "OfficialLoganK",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2126678770287288445",
-      "url": "https://x.com/TechCrunch/status/2126678770287288445",
-      "text": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.\nspr.ly/6013ByIADP",
-      "publishedAt": "2026-11-28T14:05:05.000Z",
-      "authorHandle": "TechCrunch",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2125942923485446380",
-      "url": "https://x.com/m4h0/status/2125942923485446380",
-      "text": "こちらの記事でSakana AIの選考についてお話ししました！\nApplied Research Engineer（Enterprise, Defense, Productなど）積極募集中です。ご応募お待ちしています！\n​sakana.ai/careers/",
-      "publishedAt": "2026-11-26T13:21:05.000Z",
-      "authorHandle": "m4h0",
+      "id": "2127519790822731998",
+      "url": "https://x.com/lostnlatency/status/2127519790822731998",
+      "text": "the best places are small enough to miss when you leave",
+      "publishedAt": "2026-11-30T21:47:00.000Z",
+      "authorHandle": "lostnlatency",
       "likeCount": 0,
       "repost": true
     }
   ],
-  "fetchedAt": "2026-12-01T06:08:35.342Z",
+  "fetchedAt": "2026-12-02T02:23:01.169Z",
   "stale": false,
   "error": null
 }
