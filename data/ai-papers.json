@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "f10a4219cd4e",
-      "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
-      "url": "https://huggingface.co/papers/2611.38050",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "summary": "Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently…",
-      "score": 15
+      "id": "8852023df0b7",
+      "title": "On Evaluating User Simulators for Interactive Agents",
+      "url": "https://huggingface.co/papers/2611.24892",
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "summary": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplo…",
+      "score": 8
     },
     {
-      "id": "2f901e97432d",
-      "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
-      "url": "https://huggingface.co/papers/2611.35456",
+      "id": "0e7b63fe414b",
+      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+      "url": "https://huggingface.co/papers/2612.00565",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charg…",
+      "score": 7
+    },
+    {
+      "id": "b20207812d03",
+      "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
+      "url": "https://huggingface.co/papers/2611.36109",
       "publishedAt": "2026-11-26T00:00:00.000Z",
-      "summary": "Existing streaming VLM memory systems manage limited storage by selecting, merging, or discarding visual evidence, ofte…",
-      "score": 13
+      "summary": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitori…",
+      "score": 5
     },
     {
-      "id": "036c8e6d2d4d",
-      "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-      "url": "https://huggingface.co/papers/2611.41862",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) pe…",
-      "score": 13
-    },
-    {
-      "id": "f0e9bfbd44cf",
-      "title": "Omni-modal Compression can be Surprisingly Simple",
-      "url": "https://huggingface.co/papers/2611.39519",
-      "publishedAt": "2026-11-29T00:00:00.000Z",
-      "summary": "Omni-modal large language models (OLLMs) convert audio-visual clips into thousands of tokens, inducing substantial infe…",
-      "score": 10
-    },
-    {
-      "id": "191397ee9ea0",
-      "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
-      "url": "https://huggingface.co/papers/2611.41781",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only…",
+      "id": "0b55006a5ea8",
+      "title": "Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations",
+      "url": "https://huggingface.co/papers/2611.31621",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "summary": "Reasoning models degrade as their context grows, so longer reasoning traces do not by themselves give longer effective …",
       "score": 3
     },
     {
-      "id": "6287de1de228",
-      "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
-      "url": "https://huggingface.co/papers/2611.41420",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-ba…",
-      "score": 3
-    },
-    {
-      "id": "1b88bbc28abd",
-      "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
-      "url": "https://huggingface.co/papers/2611.34785",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "summary": "Large language models increasingly replace real people in the AI development pipeline, as they are used to generate tra…",
-      "score": 2
-    },
-    {
-      "id": "71ed6c32bfca",
-      "title": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
-      "url": "https://huggingface.co/papers/2611.40161",
+      "id": "7275f32a5092",
+      "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+      "url": "https://huggingface.co/papers/2611.39870",
       "publishedAt": "2026-11-29T00:00:00.000Z",
-      "summary": "Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do…",
+      "summary": "Recent advances in agentic models are expanding the role of language models from reasoning and responding to interactin…",
       "score": 2
     },
     {
-      "id": "e615e04309e4",
-      "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
-      "url": "https://huggingface.co/papers/2611.03617",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "summary": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enabl…",
-      "score": 2
-    },
-    {
-      "id": "ca553492d900",
-      "title": "Searching Ultra-Long Videos with Decision Models",
-      "url": "https://huggingface.co/papers/2611.33368",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "summary": "Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Exi…",
+      "id": "9e311b14b054",
+      "title": "Representation-Augmented Diffusions",
+      "url": "https://huggingface.co/papers/2611.38485",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "summary": "Diffusion models achieve state-of-the-art sample quality but lack an inherent mechanism to learn explicit semantic repr…",
       "score": 1
     },
     {
-      "id": "cb6fbd61e36c",
-      "title": "Beyond Random Starts: Amortized Initialization for Adversarial Attacks on Vision-Language Models",
-      "url": "https://huggingface.co/papers/2611.33414",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "summary": "Gradient-based transferable adversarial attacks achieve state-of-the-art attack success rates against black-box vision-…",
-      "score": 0
+      "id": "37cb7509fa92",
+      "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+      "url": "https://huggingface.co/papers/2612.01086",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "World action models learn how the world responds to a robot's motion by generating future observations together with ac…",
+      "score": 1
     },
     {
-      "id": "537852935357",
-      "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
-      "url": "https://huggingface.co/papers/2611.41771",
+      "id": "74890e3e3f91",
+      "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
+      "url": "https://huggingface.co/papers/2611.38546",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "summary": "cosmicjellyfish is a Python package for Fisher-matrix and Monte Carlo forecasts of cosmological surveys. It is the curr…",
+      "score": 1
+    },
+    {
+      "id": "e887f9340f43",
+      "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+      "url": "https://huggingface.co/papers/2612.00485",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to cal…",
+      "summary": "Repository-level instructions act as persistent configuration for coding agents, yet projects increasingly maintain par…",
+      "score": 1
+    },
+    {
+      "id": "7a1751199923",
+      "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+      "url": "https://huggingface.co/papers/2611.40556",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. H…",
+      "score": 1
+    },
+    {
+      "id": "0c310c928e0f",
+      "title": "Mighty Models, Terrible Teammates",
+      "url": "https://huggingface.co/papers/2612.01514",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Today's leading AI models excel at solo problem-solving, yet collaborative work still breaks down over poor communicati…",
+      "score": 1
+    },
+    {
+      "id": "27998f973c66",
+      "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+      "url": "https://huggingface.co/papers/2611.36290",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "summary": "Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the nex…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-02T02:22:32.141Z",
+  "fetchedAt": "2026-12-03T00:50:43.134Z",
   "stale": false,
   "error": null
 }
