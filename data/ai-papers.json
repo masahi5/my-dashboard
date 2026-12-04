@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "23b4452c4efa",
-      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
-      "url": "https://huggingface.co/papers/2612.03329",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and th…",
-      "score": 16
+      "id": "42b27e8ae063",
+      "title": "Probabilistic Transformers for Generative Models",
+      "url": "https://huggingface.co/papers/2612.05810",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty impl…",
+      "score": 8
     },
     {
-      "id": "e231080b386f",
-      "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
-      "url": "https://huggingface.co/papers/2611.36547",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "summary": "Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular …",
-      "score": 13
+      "id": "5f1b9d74d7e1",
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "url": "https://huggingface.co/papers/2611.38866",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens …",
+      "score": 7
     },
     {
-      "id": "52d2f98f2a37",
-      "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
-      "url": "https://huggingface.co/papers/2611.33257",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "Linear attention compresses historical context into a fixed-size recurrent state, reducing the computational and memory…",
-      "score": 3
+      "id": "81ac72329976",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "url": "https://huggingface.co/papers/2612.06318",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, …",
+      "score": 5
     },
     {
-      "id": "4b8d65512d81",
-      "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
-      "url": "https://huggingface.co/papers/2612.02878",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to col…",
-      "score": 3
-    },
-    {
-      "id": "89ebec6a0d01",
-      "title": "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models",
-      "url": "https://huggingface.co/papers/2609.30719",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "Decentralized finance (DeFi) protocols face a severe storage and latency barrier when embedding adaptive risk scoring d…",
+      "id": "1e83b5856537",
+      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+      "url": "https://huggingface.co/papers/2612.06254",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evalu…",
       "score": 2
     },
     {
-      "id": "b10a1d3404c0",
-      "title": "Fast and Adaptive Visual Memory for Video and World Models",
-      "url": "https://huggingface.co/papers/2612.04174",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "We present CodecMem, a fast (100+ fps) and adaptive codec for long-context video and world models. We introduce the fir…",
-      "score": 2
-    },
-    {
-      "id": "8d879da199d8",
-      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
-      "url": "https://huggingface.co/papers/2612.04274",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An or…",
-      "score": 2
-    },
-    {
-      "id": "0fe4a824919f",
-      "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
-      "url": "https://huggingface.co/papers/2612.01612",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "When poor lighting or blur hides camera detail, LiDAR and radar can still give driving vision-language models (VLMs) di…",
-      "score": 2
-    },
-    {
-      "id": "19c7989bab31",
-      "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
-      "url": "https://huggingface.co/papers/2612.03183",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "LLM pre-training commonly treats every token in a training sequence as an independent sample of the gradient. Under thi…",
+      "id": "ba2f714cfea7",
+      "title": "Towards Training Your Language Flow Model from Scratch",
+      "url": "https://huggingface.co/papers/2612.06003",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language…",
       "score": 1
     },
     {
-      "id": "bdbcdaf42951",
-      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
-      "url": "https://huggingface.co/papers/2611.41874",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that…",
+      "id": "118c91bfc93a",
+      "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2611.40308",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agre…",
       "score": 1
     },
     {
-      "id": "3ddddb0b4700",
-      "title": "GovernRAG: Governance of Retrieval and Response Generation",
-      "url": "https://huggingface.co/papers/2612.02208",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "Industrial maintenance assistants use Retrieval-Augmented Generation (RAG) to answer questions from equipment manuals, …",
-      "score": 1
+      "id": "c7bf37f0b8a8",
+      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+      "url": "https://huggingface.co/papers/2612.05100",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller mod…",
+      "score": 0
     },
     {
-      "id": "ba75b8aab4cc",
-      "title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
-      "url": "https://huggingface.co/papers/2612.03034",
+      "id": "f47a215dc612",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "url": "https://huggingface.co/papers/2612.04759",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still…",
+      "score": 0
+    },
+    {
+      "id": "c2e5a2cfef07",
+      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+      "url": "https://huggingface.co/papers/2612.04567",
       "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Shown two videos with the same content but different temporal structure, Multimodal LLMs (MLLMs) struggle to tell them …",
+      "summary": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embedding…",
+      "score": 0
+    },
+    {
+      "id": "19d78840e9be",
+      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+      "url": "https://huggingface.co/papers/2612.04520",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creatin…",
+      "score": 0
+    },
+    {
+      "id": "789805f49309",
+      "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
+      "url": "https://huggingface.co/papers/2612.05462",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid o…",
+      "score": 0
+    },
+    {
+      "id": "97e5310a998f",
+      "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+      "url": "https://huggingface.co/papers/2612.05855",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) identify the audiovisual e…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-04T01:42:47.484Z",
+  "fetchedAt": "2026-12-04T13:37:53.873Z",
   "stale": false,
   "error": null
 }

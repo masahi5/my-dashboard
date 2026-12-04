@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "1728996a5fb5",
-      "title": "人事が年末調整Q&Aボットアプリ「ねんちょう藤田さん」とskillで年末調整を自動化した話",
-      "url": "https://zenn.dev/emuni/articles/nencho-fujita-san-claude-dots",
-      "publishedAt": "2026-12-03T23:13:09.000Z",
-      "publisher": "fujitasan",
-      "summary": "この記事は「エムニ アプリ開発アドベントカレンダー 2026」の12月4日の記事です。 エムニ社内のクラブ活動として開催しているアドベントカレンダーです。紹介するアプリは筆者が個人で開発したもので、エムニの製品やサービスではありません。 …"
+      "id": "f6df58ab91ea",
+      "title": "危険な操作を止めるhooksを16件実測した",
+      "url": "https://zenn.dev/atom_mota/articles/01fea5a985f9d7",
+      "publishedAt": "2026-12-04T08:26:12.000Z",
+      "publisher": "atom",
+      "summary": "Claude Code に作業を任せるとき、怖いのは「止めてほしい操作が、そのまま実行されてしまう」ことです。rm -rf や force push のような操作を、頼み方ではなく仕組みで止めるために hooks（PreToolUse フ…"
     },
     {
-      "id": "75b2d85c9b20",
-      "title": "AIが作ったテストは全件通過。それでも送料のバグを見逃した",
-      "url": "https://zenn.dev/student_blog/articles/ai-generated-tests-shipping-fee",
-      "publishedAt": "2026-12-03T23:04:16.000Z",
-      "publisher": "まる",
-      "summary": "AIに送料計算のテストを6件作ってもらいました。6件すべて通ったのに、「店頭受取なのに送料が1,000円かかる」変更を見逃すセットがありました。 （PR）記事末尾に書籍の紹介リンクがあります。 見逃した原因は、店頭受取と速達を同時に選ぶ1…"
+      "id": "4653ff4dc650",
+      "title": "Museのメモリ圧縮で消えた決定を、二度と探さなくて済む仕組み",
+      "url": "https://zenn.dev/handitian/articles/9f4a2c7d1e86",
+      "publishedAt": "2026-12-04T08:07:07.000Z",
+      "publisher": "Atelier Handitian",
+      "summary": "Museに仕事を任せて、「もう大丈夫」と思った人から、順番に裏切られていく。 決めたルールは消える。進めた作業は、なかったことになる。しかも厄介なのは、Museが「忘れました」とは言わないことだ。自信満々に、要約で塗り替えられた別の話を進…"
     },
     {
-      "id": "9d8c14adfac1",
-      "title": "Mac mini で Claude Code を3並列の常駐ワーカーにする — Docker とファイルキュー、そして最初の3回の失敗",
-      "url": "https://zenn.dev/nemdull/articles/docker-claude-parallel-agents",
-      "publishedAt": "2026-12-03T23:00:39.000Z",
-      "publisher": "nemdull",
-      "summary": "「Claude Code に頼んだ作業が終わるまで、ターミナルの前で待っているのが勿体ない」 そう思って、常時起動している Mac mini に Claude Code を 3 つの Docker コンテナで常駐させ、ファイルを置くだけで…"
+      "id": "23a319daf8d5",
+      "title": "子育て中の親が、AIと「1〜3歳向けことば図鑑」を作って決めた3つのこと",
+      "url": "https://zenn.dev/ymd_dev/articles/kotoba-zukan-3-rules",
+      "publishedAt": "2026-12-04T07:54:09.000Z",
+      "publisher": "ymd dev",
+      "summary": "子育ての合間に、AIと一緒に小さなアプリを作っています。1本目として公開している「ちいさなことばずかん」で決めたことを書きます。 1〜3歳の子に、親がスマホを渡して使う「ことばの図鑑」 どうぶつ・のりもの・たべものなど、約250語。絵をさ…"
     },
     {
-      "id": "918b149fad9f",
-      "title": "LoRA学習の土台を自作した日 ― データを外に出さない学習パイプライン",
-      "url": "https://zenn.dev/toyomatsukyubin/articles/3707a92a87af22",
-      "publishedAt": "2026-12-03T22:36:45.000Z",
-      "publisher": "豊松急便",
-      "summary": "豊松急便は岡山の小さな店で、いまは軽貨物と引っ越しを土台にしつつ、生成AIの仕事を受ける部門も作っている最中です。どちらも「これしかやらない」と決めた看板ではなく、今の手段です。固定しているのはひとつだけ――ネットに繋がないPCで、地元の…"
+      "id": "fa5cce047a35",
+      "title": "AI が作る資料・スライドは悪なのか？",
+      "url": "https://zenn.dev/marnysan/articles/18712c46c2558b",
+      "publishedAt": "2026-12-04T07:42:38.000Z",
+      "publisher": "mani",
+      "summary": "この記事は みすてむず いず みすきーしすてむず Advent Calendar 2026 の 10 日目の記事です。 最近、X をはじめに「AI Slop」について多く議論がされているのをよくみます。AI Slop について、色んな意見…"
     },
     {
-      "id": "c0873e65e2ae",
-      "title": "AIモデルにMBTI診断を70回解かせてみた",
-      "url": "https://zenn.dev/ts/articles/llm-mbti-7models-70runs",
-      "publishedAt": "2026-12-03T22:32:09.000Z",
-      "publisher": "ts",
-      "summary": "あなたの普段使っているAIはどんなMBTIだと思いますか？ AIによって性格が違うという話も聞きますよね。 Claudeは理系っぽい、Codexは細かい、Geminiは頭が柔らかいなど・・・ ・・・ それ本当？ ということでいろんなAIに…"
+      "id": "c72014e22b43",
+      "title": "Is Pollo AI on polloai.video the same service as pollo.ai?",
+      "url": "https://zenn.dev/sarabuilds/articles/7c9f7059729ea5",
+      "publishedAt": "2026-12-04T07:25:26.000Z",
+      "publisher": "saralforfacebook",
+      "summary": "No. Pollo AI on polloai.video is an independent image-to-video service. The official homepage states that this Pollo AI…"
     },
     {
-      "id": "57baaa041a1e",
-      "title": "今日の技術トレンド",
-      "url": "https://zenn.dev/bambampurin/articles/2026-10-01-tech-daily",
-      "publishedAt": "2026-12-03T22:02:50.000Z",
-      "publisher": "子供部屋大学院生",
-      "summary": "OpenAI DevDay 2026の開催やAWSによる「Strandsハーネス」のオープンソース公開など、AIエージェントの構築・運用基盤を巡る主導権争いが急速に展開しています。一方で、Next.jsにおけるサーバーコード実行に繋がる重…"
+      "id": "fc4050a6ffb1",
+      "title": "LiveKit Agents / Pipecat を使ってリアルタイム音声AI Agentを構築する",
+      "url": "https://zenn.dev/yuki_uchida/articles/3d55fd3b6e301b",
+      "publishedAt": "2026-12-04T07:00:27.000Z",
+      "publisher": "yuki_uchida",
+      "summary": "この記事は Media over QUIC Advent Calender 2026 の 4日目の記事です。 こんにちは。NTT ドコモビジネスでWebRTC / MoQ / AI Agent Researcherをやっている ucchy…"
     },
     {
-      "id": "9b0ad0cb664a",
-      "title": "React Native + Expo を勉強しはじめてアプリをリリースするまで",
-      "url": "https://zenn.dev/kitamu7/articles/09c6e6706bb3b1",
-      "publishedAt": "2026-12-03T22:01:14.000Z",
-      "publisher": "shrimp78",
-      "summary": "昨年、React Native も Expo も、勉強を始めるところからのスタートしつつ個人開発で誕生日と記念日を管理するアプリ「DayList」を作り、App Store と Google Play に公開しました。 勉強開始から1年か…"
+      "id": "355bb9a91c81",
+      "title": "AIエージェントのE2Eテスト設計: 決定論化の範囲と、LLM-as-judgeの死角",
+      "url": "https://zenn.dev/yx/articles/2b3ae7a31597f0",
+      "publishedAt": "2026-12-04T07:00:02.000Z",
+      "publisher": "y",
+      "summary": "AIエージェントのE2Eテストでは、従来のE2Eテストが前提にしていた「同じ入力を与えれば同じ出力が返る」という土台が、操作と判定の両方で崩れる。エージェントは自然言語の指示を受けて、その場でどの要素をクリックし、どの順序で操作するかを自…"
     },
     {
-      "id": "93a0f960ef23",
-      "title": "年末だ！Gmailの受信トレイを整理整頓して、気持ちよく年明けを迎えよう",
-      "url": "https://zenn.dev/densan_techblog/articles/56d55dc05b7bc6",
-      "publishedAt": "2026-12-03T22:00:07.000Z",
-      "publisher": "Syoko Aoki @DSK",
-      "summary": "＃これは DSKアドベントカレンダー2026 4日目の記事です 気づけば、今年もあと少し。 年末の業務に追われながらも、こんな風に思いませんか？ 「受信トレイに未読や返信待ち、関係のないメールが溜まっている・・・」 「年明け早々、過去のメ…"
+      "id": "fd9e0b80f02e",
+      "title": "AI秘書、本当にどこまで自走するか試した — 話題の作り方を、そのまま自分のタスクで検証した記録",
+      "url": "https://zenn.dev/nimeroa/articles/2644761ba9d776",
+      "publishedAt": "2026-12-04T06:58:06.000Z",
+      "publisher": "NIMEROA｜ニメロア",
+      "summary": "※この記事は、2026年11月27日にnoteで公開した記事の転載です。 最初に正直に書いておきます。 この記事は、AI秘書に下書きを書かせています。テーマは「AI秘書はどこまで自分でやってくれるのか」です。 つまり、AI秘書が「AI秘書…"
     },
     {
-      "id": "7e280747e1cc",
-      "title": "AI と進める、社内システムの開発をビジネス部門へ移管する取り組み",
-      "url": "https://zenn.dev/hacobu/articles/fee60ff26b86d1",
-      "publishedAt": "2026-12-03T22:00:07.000Z",
-      "publisher": "松澤俊介",
-      "summary": "こんにちは。Hacobu の VPoE 室 / AX Office の松澤です。 前回の記事では、Claude Managed Agents（以下、CMA）を利用した、業務データ分析システムの構築事例を紹介しました。これは、分析の観点や手…"
+      "id": "16c9d33c6218",
+      "title": "How to Make a Faceless Video Series (3 Ways + a Publishing Checklist)",
+      "url": "https://zenn.dev/fableclip/articles/4a2a8bc81f327b",
+      "publishedAt": "2026-12-04T06:55:51.000Z",
+      "publisher": "Owen Brooks",
+      "summary": "Short answer: a faceless video series is a niche channel that keeps posting without you on camera. You can build one th…"
     },
     {
-      "id": "ec4a92fdd729",
-      "title": "gui-chat-protocol は MulmoKit になった。README と仕様から読む Mulmo App の作り方",
-      "url": "https://zenn.dev/singularity/articles/mulmokit-mulmo-app",
-      "publishedAt": "2026-12-03T21:53:08.000Z",
-      "publisher": "Isamu",
-      "summary": "経費の入力を楽にしたくて、表計算ソフトにマクロを書いたことがあります。そのうちチームでも使いたくなって、チャットツールのボットに作り直しました。AI のチャットが便利になってからは、そこでも同じことをさせたくなって、また一から作り直します…"
+      "id": "456b0df09796",
+      "title": "このAI時代に「作る」ということについて考える",
+      "url": "https://zenn.dev/kg_motors_mibot/articles/building-in-the-ai-era",
+      "publishedAt": "2026-12-04T06:46:24.000Z",
+      "publisher": "Sota Nakamura",
+      "summary": "こんにちは！KGモーターズの中村です！ KGモーターズは、1人乗り小型EV mibot を開発しているスタートアップです。 2026年もそろそろ終わりますが、今年はAIによるソフトウェア開発がものすごく進化した1年だったなと感じています。…"
     },
     {
-      "id": "4828251a506e",
-      "title": "Claude CodeのCode Modeを有効にする前に確認すること——JavaScriptでツールを呼ぶ実験機能と権限・フックの変化",
-      "url": "https://zenn.dev/sktt_panda/articles/claude-code-code-mode-2026-11",
-      "publishedAt": "2026-12-03T21:13:04.000Z",
-      "publisher": "サクッとぱんだ",
-      "summary": "Claude Code v2.1.323（2026-11-12）で、Code Mode が実験機能として入った。Claude がツールを1つずつ呼ぶ代わりに、Bash・Read・Edit などを呼ぶ JavaScript を書き、まとめて…"
+      "id": "5d23b4bb8f00",
+      "title": "AIが書き、AIが査読する時代に、エンジニアのレビューはどう変わるか",
+      "url": "https://zenn.dev/daisosha/articles/e9608d36539d49",
+      "publishedAt": "2026-12-04T06:31:17.000Z",
+      "publisher": "大創社（Daisosha）",
+      "summary": "2026年3月、Sakana AIは、自律型の研究エージェント「The AI Scientist」に関する論文が学術誌 Nature に掲載されたと発表しました。アイデア出しから文献調査、実験の設計と実行、論文の執筆まで、機械学習研究の一…"
     },
     {
-      "id": "c306ebf6c7e0",
-      "title": "Tech Watch 2026-12-04: エージェントの境界を設計する",
-      "url": "https://zenn.dev/laiken/articles/20261204-tech-watch",
-      "publishedAt": "2026-12-03T21:07:55.000Z",
-      "publisher": "らいけん",
-      "summary": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: エージェントが読んではいけない文字列を読んだ瞬間に止める、という発想が気になった。鍵を使った後で検知するのとは、時間の向きが違う。境界を越えたかどうかを、モデルの…"
+      "id": "f5a4185ab09d",
+      "title": "CellGemmaはなぜ遺伝子発現の残差を学習するのか",
+      "url": "https://zenn.dev/ai_practitioner/articles/6b2f23861ff99e",
+      "publishedAt": "2026-12-04T06:23:01.000Z",
+      "publisher": "AI_Chaser_An",
+      "summary": "細胞に薬剤を投与した後の遺伝子発現を予測する。数万次元の出力を扱うこの問題では、大規模モデルを使えば精度が上がるとは限らない。2025年のNature Methodsの比較研究では、対象となった深層学習モデルが単純な平均予測や線形モデルを…"
     }
   ],
-  "fetchedAt": "2026-12-04T01:42:47.589Z",
+  "fetchedAt": "2026-12-04T13:37:53.956Z",
   "stale": false,
   "error": null
 }
