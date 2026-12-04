@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "8852023df0b7",
-      "title": "On Evaluating User Simulators for Interactive Agents",
-      "url": "https://huggingface.co/papers/2611.24892",
-      "publishedAt": "2026-11-18T00:00:00.000Z",
-      "summary": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplo…",
-      "score": 8
+      "id": "23b4452c4efa",
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "url": "https://huggingface.co/papers/2612.03329",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and th…",
+      "score": 16
     },
     {
-      "id": "0e7b63fe414b",
-      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
-      "url": "https://huggingface.co/papers/2612.00565",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charg…",
-      "score": 7
-    },
-    {
-      "id": "b20207812d03",
-      "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
-      "url": "https://huggingface.co/papers/2611.36109",
+      "id": "e231080b386f",
+      "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+      "url": "https://huggingface.co/papers/2611.36547",
       "publishedAt": "2026-11-26T00:00:00.000Z",
-      "summary": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitori…",
-      "score": 5
+      "summary": "Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular …",
+      "score": 13
     },
     {
-      "id": "0b55006a5ea8",
-      "title": "Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations",
-      "url": "https://huggingface.co/papers/2611.31621",
-      "publishedAt": "2026-11-23T00:00:00.000Z",
-      "summary": "Reasoning models degrade as their context grows, so longer reasoning traces do not by themselves give longer effective …",
+      "id": "52d2f98f2a37",
+      "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
+      "url": "https://huggingface.co/papers/2611.33257",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "Linear attention compresses historical context into a fixed-size recurrent state, reducing the computational and memory…",
       "score": 3
     },
     {
-      "id": "7275f32a5092",
-      "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
-      "url": "https://huggingface.co/papers/2611.39870",
-      "publishedAt": "2026-11-29T00:00:00.000Z",
-      "summary": "Recent advances in agentic models are expanding the role of language models from reasoning and responding to interactin…",
+      "id": "4b8d65512d81",
+      "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+      "url": "https://huggingface.co/papers/2612.02878",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to col…",
+      "score": 3
+    },
+    {
+      "id": "89ebec6a0d01",
+      "title": "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models",
+      "url": "https://huggingface.co/papers/2609.30719",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Decentralized finance (DeFi) protocols face a severe storage and latency barrier when embedding adaptive risk scoring d…",
       "score": 2
     },
     {
-      "id": "9e311b14b054",
-      "title": "Representation-Augmented Diffusions",
-      "url": "https://huggingface.co/papers/2611.38485",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "summary": "Diffusion models achieve state-of-the-art sample quality but lack an inherent mechanism to learn explicit semantic repr…",
-      "score": 1
+      "id": "b10a1d3404c0",
+      "title": "Fast and Adaptive Visual Memory for Video and World Models",
+      "url": "https://huggingface.co/papers/2612.04174",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "We present CodecMem, a fast (100+ fps) and adaptive codec for long-context video and world models. We introduce the fir…",
+      "score": 2
     },
     {
-      "id": "37cb7509fa92",
-      "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
-      "url": "https://huggingface.co/papers/2612.01086",
+      "id": "8d879da199d8",
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "url": "https://huggingface.co/papers/2612.04274",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An or…",
+      "score": 2
+    },
+    {
+      "id": "0fe4a824919f",
+      "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
+      "url": "https://huggingface.co/papers/2612.01612",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "World action models learn how the world responds to a robot's motion by generating future observations together with ac…",
+      "summary": "When poor lighting or blur hides camera detail, LiDAR and radar can still give driving vision-language models (VLMs) di…",
+      "score": 2
+    },
+    {
+      "id": "19c7989bab31",
+      "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
+      "url": "https://huggingface.co/papers/2612.03183",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "LLM pre-training commonly treats every token in a training sequence as an independent sample of the gradient. Under thi…",
       "score": 1
     },
     {
-      "id": "74890e3e3f91",
-      "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
-      "url": "https://huggingface.co/papers/2611.38546",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "summary": "cosmicjellyfish is a Python package for Fisher-matrix and Monte Carlo forecasts of cosmological surveys. It is the curr…",
-      "score": 1
-    },
-    {
-      "id": "e887f9340f43",
-      "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
-      "url": "https://huggingface.co/papers/2612.00485",
+      "id": "bdbcdaf42951",
+      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+      "url": "https://huggingface.co/papers/2611.41874",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "Repository-level instructions act as persistent configuration for coding agents, yet projects increasingly maintain par…",
+      "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that…",
       "score": 1
     },
     {
-      "id": "7a1751199923",
-      "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
-      "url": "https://huggingface.co/papers/2611.40556",
+      "id": "3ddddb0b4700",
+      "title": "GovernRAG: Governance of Retrieval and Response Generation",
+      "url": "https://huggingface.co/papers/2612.02208",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. H…",
+      "summary": "Industrial maintenance assistants use Retrieval-Augmented Generation (RAG) to answer questions from equipment manuals, …",
       "score": 1
     },
     {
-      "id": "0c310c928e0f",
-      "title": "Mighty Models, Terrible Teammates",
-      "url": "https://huggingface.co/papers/2612.01514",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "Today's leading AI models excel at solo problem-solving, yet collaborative work still breaks down over poor communicati…",
-      "score": 1
-    },
-    {
-      "id": "27998f973c66",
-      "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
-      "url": "https://huggingface.co/papers/2611.36290",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "summary": "Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the nex…",
+      "id": "ba75b8aab4cc",
+      "title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
+      "url": "https://huggingface.co/papers/2612.03034",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Shown two videos with the same content but different temporal structure, Multimodal LLMs (MLLMs) struggle to tell them …",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-03T00:50:43.134Z",
+  "fetchedAt": "2026-12-04T01:42:47.484Z",
   "stale": false,
   "error": null
 }
