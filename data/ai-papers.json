@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "42b27e8ae063",
-      "title": "Probabilistic Transformers for Generative Models",
-      "url": "https://huggingface.co/papers/2612.05810",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty impl…",
-      "score": 8
-    },
-    {
-      "id": "5f1b9d74d7e1",
-      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
-      "url": "https://huggingface.co/papers/2611.38866",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens …",
+      "id": "3c1de43a9ab1",
+      "title": "Variable-size Discovery and Representation of Atomic Propositions",
+      "url": "https://huggingface.co/papers/2612.04123",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence…",
       "score": 7
     },
     {
-      "id": "81ac72329976",
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "url": "https://huggingface.co/papers/2612.06318",
+      "id": "9823ccf27d78",
+      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "url": "https://huggingface.co/papers/2612.04874",
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, …",
-      "score": 5
+      "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task comple…",
+      "score": 6
     },
     {
-      "id": "1e83b5856537",
-      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
-      "url": "https://huggingface.co/papers/2612.06254",
+      "id": "4fd47bd1c3b9",
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "url": "https://huggingface.co/papers/2612.06207",
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evalu…",
+      "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either d…",
+      "score": 4
+    },
+    {
+      "id": "f9d7379c2056",
+      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "url": "https://huggingface.co/papers/2612.06161",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforce…",
+      "score": 3
+    },
+    {
+      "id": "23bf8620f811",
+      "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+      "url": "https://huggingface.co/papers/2611.33145",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "summary": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, ye…",
       "score": 2
     },
     {
-      "id": "ba2f714cfea7",
-      "title": "Towards Training Your Language Flow Model from Scratch",
-      "url": "https://huggingface.co/papers/2612.06003",
+      "id": "00e8f410e958",
+      "title": "IPE: Inverse Physics Engine for Video",
+      "url": "https://huggingface.co/papers/2612.06280",
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language…",
+      "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-govern…",
       "score": 1
     },
     {
-      "id": "118c91bfc93a",
-      "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2611.40308",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agre…",
+      "id": "9dc57ab3971b",
+      "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+      "url": "https://huggingface.co/papers/2612.02295",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple speci…",
       "score": 1
     },
     {
-      "id": "c7bf37f0b8a8",
-      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
-      "url": "https://huggingface.co/papers/2612.05100",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller mod…",
-      "score": 0
-    },
-    {
-      "id": "f47a215dc612",
-      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
-      "url": "https://huggingface.co/papers/2612.04759",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still…",
-      "score": 0
-    },
-    {
-      "id": "c2e5a2cfef07",
-      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-      "url": "https://huggingface.co/papers/2612.04567",
+      "id": "3bd511c35ecd",
+      "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
+      "url": "https://huggingface.co/papers/2603.26738",
       "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embedding…",
+      "summary": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging system…",
+      "score": 1
+    },
+    {
+      "id": "e3d9323f64f9",
+      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+      "url": "https://huggingface.co/papers/2610.10703",
+      "publishedAt": "2026-11-21T00:00:00.000Z",
+      "summary": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual a…",
       "score": 0
     },
     {
-      "id": "19d78840e9be",
-      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
-      "url": "https://huggingface.co/papers/2612.04520",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creatin…",
+      "id": "a6404625fc69",
+      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+      "url": "https://huggingface.co/papers/2612.02599",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects …",
       "score": 0
     },
     {
-      "id": "789805f49309",
-      "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
-      "url": "https://huggingface.co/papers/2612.05462",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid o…",
+      "id": "e149dbf942f3",
+      "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+      "url": "https://huggingface.co/papers/2611.36740",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "summary": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified unders…",
       "score": 0
     },
     {
-      "id": "97e5310a998f",
-      "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
-      "url": "https://huggingface.co/papers/2612.05855",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) identify the audiovisual e…",
+      "id": "72f59efed3da",
+      "title": "A possible path towards intelligence",
+      "url": "https://huggingface.co/papers/2612.02533",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains …",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-04T13:37:53.873Z",
+  "fetchedAt": "2026-12-04T21:40:01.504Z",
   "stale": false,
   "error": null
 }
