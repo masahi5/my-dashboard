@@ -2,20 +2,29 @@
   "handle": "hardmaru",
   "tweets": [
     {
-      "id": "2128762789149978830",
-      "url": "https://x.com/SakanaAILabs/status/2128762789149978830",
-      "text": "Exciting results from our research partnership with @rois_codh, deepening our understanding of Japanese culture! Give their ‘miwo’ v2 app a try: codh.rois.ac.jp/miwo/v2/",
-      "publishedAt": "2026-12-04T08:06:14.000Z",
+      "id": "2129364448033001488",
+      "url": "https://x.com/SakanaAILabs/status/2129364448033001488",
+      "text": "\"Dream-Cubed Controllable Generative Modeling in Minecraft by Training on Billions of Cubes\" will be presented as a spotlight at #NeurIPS2026 in Sydney on Dec 9\n\nPaper: arxiv.org/abs/2604.22847\n\nWe introduce Dream-Cubed, a new large-scale dataset and family of generative models for generating Minecraft worlds at block resolution. Our data comprises billions of high-quality and carefully-balanced cubes from procedurally generated Minecraft terrain and human-authored maps, which we use to study discrete and continuous 3D diffusion models for biome-conditioned chunk generation. When trained with our data, we show that both approaches can generate high-fidelity chunks of the game world, and that the discrete masked diffusion formulation gives us inpainting, outpaining, and user-defined block conditioned generation as a free byproduct of the training objective. This enables players and creators to mold the world around them by generating structures, terrain, and maps that are immediately editable and playable.\nshitter.thepixora.com/SakanaAILabs/status/20…",
+      "publishedAt": "2026-12-05T23:57:00.000Z",
       "authorHandle": "SakanaAILabs",
       "likeCount": 0,
       "repost": true
     },
     {
-      "id": "2128755487244247312",
-      "url": "https://x.com/rois_codh/status/2128755487244247312",
-      "text": "🎉AIくずし字認識アプリmiwo「みを」v2公開！\ncodh.rois.ac.jp/miwo/v2/\n\n【主なポイント】\n・AIくずし字認識が約9倍高速化\n・古文書の認識精度が向上\n・AIで20言語に要約\n・現地調査に便利な斜め写真補正\n・無料、ユーザ登録不要\n\n@SakanaAILabs との共同研究成果です。\nぜひご利用下さい！",
-      "publishedAt": "2026-12-04T07:37:13.000Z",
-      "authorHandle": "rois_codh",
+      "id": "2129186225647182108",
+      "url": "https://x.com/SakanaAILabs/status/2129186225647182108",
+      "text": "\"What Breaks Depth Extrapolation in Looped Language Models?\" will be presented as a spotlight at the Workshop on the Linguistic Principles for Foundation Models (LP4FM) at #NeurIPS2026 in Sydney on Dec 12\n\nPaper: openreview.net/pdf?id=IwMfUz…\n\nOne of the promises of Looped models is to solve harder problems just by running more loops at inference, but models trained on language (Huginn, Ouro, Recurrent Llama) don't improve past their training loop counts, unlike their synthetic counterparts. In our ongoing work, we trace this from symbolic tasks to natural language and find two barriers: layout diversity, where more ways of writing the same task make extrapolation harder and a new layout per example makes it unlearnable, and a diluted answer signal, where next-token loss buries the important tokens. Reweighting just 25% of the loss on the answer restores extrapolation. Looped models need reusable structure and guidance on the importance of tokens to loop beyond their training regime.",
+      "publishedAt": "2026-12-05T12:08:49.000Z",
+      "authorHandle": "SakanaAILabs",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2129183345498288637",
+      "url": "https://x.com/SakanaAILabs/status/2129183345498288637",
+      "text": "Sakana AI researchers and collaborators will present 11 papers at #NeurIPS2026 in Sydney, Paris, and Atlanta, at the main conference and workshops.\n\nEach paper is introduced in the thread below, in order of presentation date. 🧵",
+      "publishedAt": "2026-12-05T11:57:22.000Z",
+      "authorHandle": "SakanaAILabs",
       "likeCount": 0,
       "repost": true
     },
@@ -29,56 +38,11 @@
       "repost": false
     },
     {
-      "id": "2128753525178212810",
-      "url": "https://x.com/SakanaAILabs/status/2128753525178212810",
-      "text": "【採用情報】Art Director の募集を開始しました🐟\n\nsakana.ai/careers/art-direct…\n\nSakana AIのプロダクトの世界観をビジュアルで定義し、プロダクトとその届け方の両方をリードするポジションです。役割の一部をご紹介します。\n\n・目に見えないAIのふるまいに形を与えるビジュアルとストーリーの探求\n・ロゴ、キャラクター、モーションなど、各プロダクトのアイデンティティの構築と進化\n・キービジュアルやローンチムービーなどのクリエイティブのリード\n\nAIがどのような姿と手触りであるべきかは、まだ世界的にも答えが定まっていません。研究・技術・事業・デザインが交わるところで、自ら手を動かしながら、その問いに答えをつくっていきたいという方、ぜひご応募ください🚀",
-      "publishedAt": "2026-12-04T07:29:25.000Z",
-      "authorHandle": "SakanaAILabs",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2128690535942828108",
-      "url": "https://x.com/SakanaAILabs/status/2128690535942828108",
-      "text": "App Storeに続き、日本のGoogle Playでも「仕事効率化」カテゴリ4位、無料アプリ総合11位にランクインしました！\n\nAndroidをご利用の皆さまも、たくさんのダウンロードをありがとうございます。\n\nGoogle Playはこちら：\nplay.google.com/store/apps/d… 🐟",
-      "publishedAt": "2026-12-04T03:19:07.000Z",
-      "authorHandle": "SakanaAILabs",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
       "id": "2128408330817147134",
       "url": "https://x.com/BloombergJapan/status/2128408330817147134",
       "text": "サカナAIのデビッド・ハCEOは、米中のAIモデルへの依存を避け、日本独自の大規模言語モデルを開発するには「今が絶好のタイミングだ」と語った。2027年中に国産基盤モデル「Sawara」を開発できるとの自信を示した。ブルームバーグ・インベスト東京で明らかにした。\n📷 Akio Kon/Bloomberg\nbloom.bg/4g8umgu",
       "publishedAt": "2026-12-03T08:37:44.000Z",
       "authorHandle": "BloombergJapan",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2128348254077391092",
-      "url": "https://x.com/SakanaAILabs/status/2128348254077391092",
-      "text": "昨日の公開以来、大変多くの方に「Sakana AIアプリ」をご利用いただきありがとうございます！\n\nおかげさまで日本のApp Storeにて、現在「仕事効率化」カテゴリ4位、無料アプリ総合6位にランクインしています。\n\nまだの方もぜひお試しください：\nsakana.go.link/5CVE4 🐟",
-      "publishedAt": "2026-12-03T04:39:01.000Z",
-      "authorHandle": "SakanaAILabs",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2128262938486309158",
-      "url": "https://x.com/SakanaAILabs/status/2128262938486309158",
-      "text": "スタートアップ向けAPIクレジット提供プログラム開始\n\nsakana.ai/startup-program/\n\nSakana AIは、創業初期のスタートアップが、Sakana AIのモデルを使って開発を始められるよう支援する「Sakana Startup Program」を開始しました。初のエコシステムパートナーとして、グローバルなアーリーステージ投資家 のAntler様（@AntlerJapan）にご参画いただきました。\n\n対象となるAntler様の投資先企業は、Sakana Fugu MaxとSakana Namazuに使えるAPIクレジット（最大1,500米ドル、6ヶ月）を申請できます。",
-      "publishedAt": "2026-12-02T23:00:00.000Z",
-      "authorHandle": "SakanaAILabs",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2128157248237318634",
-      "url": "https://x.com/SakanaAILabs/status/2128157248237318634",
-      "text": "We've launched our first mobile app on iOS & Android!\n\nApp: sakana.go.link/5CVE4\nBlog: sakana.ai/sakana-ai-app/#Eng…\n\nSakana Chat is now on your phone for everyday questions and brainstorming, with Fugu, Namazu & new models coming soon. Free in the US, Japan + 6 other regions.",
-      "publishedAt": "2026-12-02T16:00:01.000Z",
-      "authorHandle": "SakanaAILabs",
       "likeCount": 0,
       "repost": true
     },
@@ -90,9 +54,45 @@
       "authorHandle": "hardmaru",
       "likeCount": 0,
       "repost": false
+    },
+    {
+      "id": "2127943706343039073",
+      "url": "https://x.com/hardmaru/status/2127943706343039073",
+      "text": "We just shipped Sakana AI’s first mobile app on iOS & Android! Live in Japan, the US + 6 other regions, featured at Tokyo's Azabudai Hills ⛩️\n\nApp: sakana.go.link/5CVE4\nBlog: sakana.ai/sakana-ai-app/#Eng…\n\nThis is just v1, with Fugu, Namazu, new models, features landing over time 🐟",
+      "publishedAt": "2026-12-02T01:51:29.000Z",
+      "authorHandle": "hardmaru",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2127938360073199765",
+      "url": "https://x.com/nikkei/status/2127938360073199765",
+      "text": "サカナAI、チャットアプリを公開　調べ物や考え事の伴走に\nnikkei.com/article/DGXZQOUC0…",
+      "publishedAt": "2026-12-02T01:30:14.000Z",
+      "authorHandle": "nikkei",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2127928209354445249",
+      "url": "https://x.com/SakanaAILabs/status/2127928209354445249",
+      "text": "🐟 Sakana AIアプリ、公開 🐟\n\n当社初のモバイルアプリ（iOS・Android）の配信を開始しました。日本・米国を含む複数の国や地域で、無料でご利用いただけます。\n\nダウンロード：sakana.go.link/5CVE4\n詳細ブログ：sakana.ai/sakana-ai-app/",
+      "publishedAt": "2026-12-02T00:49:54.000Z",
+      "authorHandle": "SakanaAILabs",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2127586887108092168",
+      "url": "https://x.com/hardmaru/status/2127586887108092168",
+      "text": "Excited to launch the Sakana API Platform for enterprises today!\n\nHuge thanks to our early partners like Hitachi and FujiSoft, who are already using Fugu and Namazu APIs to power their AI agents and software development teams.\n\nTake a look: sakana.ai/api-platform/ 🐟",
+      "publishedAt": "2026-12-01T02:13:37.000Z",
+      "authorHandle": "hardmaru",
+      "likeCount": 0,
+      "repost": false
     }
   ],
-  "fetchedAt": "2026-12-04T21:40:30.846Z",
-  "stale": true,
-  "error": "Nitter から取得できませんでした（https://nitter.jaydenha.uk: fetch failed / https://twiiit.com: HTTP 403 Forbidden / https://nitter.tiekoetter.com: HTTP 403 Forbidden）"
+  "fetchedAt": "2026-12-06T01:27:40.593Z",
+  "stale": false,
+  "error": null
 }
