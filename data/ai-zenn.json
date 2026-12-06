@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "765ef282b1a3",
-      "title": "Windows の Claude Code の Bash ツールは、作業フォルダの中でも %TEMP% への cd を取り消す",
-      "url": "https://zenn.dev/kamijo_aoto/articles/claude-code-bash-temp-cd-reset",
-      "publishedAt": "2026-12-06T13:33:41.000Z",
-      "publisher": "上条碧斗",
-      "summary": "2026年12月2日の追記: 作者の PC（Windows 11）では、Claude Code 2.1.334 でこの記事の4回の呼び出しをそのまま試すと、4回目も %TEMP%（/tmp）のままで、元のフォルダに戻されませんでした。%T…"
+      "id": "ca4cc3c35eb0",
+      "title": "Tech Watch 2026-12-07: エージェントの境界と測定",
+      "url": "https://zenn.dev/laiken/articles/20261207-tech-watch",
+      "publishedAt": "2026-12-06T21:10:15.000Z",
+      "publisher": "らいけん",
+      "summary": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: ファイル整理のエージェントに、秘密の鍵を見せずに作業だけ任せる。その境界をどう作るかが気になった。モデルが賢くなれば、許可の設計も簡単になるのだろうか。 Clau…"
     },
     {
-      "id": "1dda3405ca8a",
-      "title": "AI時代において、研究者は何を失いうるのか ― 研究成果を生み出すことと、研究者として成長すること",
-      "url": "https://zenn.dev/tetsu_k45h1m4/articles/3a33a2a737ce7b",
-      "publishedAt": "2026-12-06T13:30:09.000Z",
-      "publisher": "Tetsuhiko Kashima",
-      "summary": "生成AIの発展によって、研究活動のあり方は大きく変化している。 論文の読解、プログラミング、データ解析、実験計画の立案、結果の考察、論文の執筆など、従来であれば多くの時間を費やしていた作業が、短時間で行えるようになった。私自身も日々の研究…"
+      "id": "d15bf1e82b5e",
+      "title": "常駐型AIチャットエージェントを別の専門エージェントへ引き継ぐときの設計",
+      "url": "https://zenn.dev/hach/articles/chat-agent-specialist-handoff-design",
+      "publishedAt": "2026-12-06T21:08:28.000Z",
+      "publisher": "HACH",
+      "summary": "チャットに常駐する汎用AIエージェントは、会話が進むうちに「この話題は専門エージェントに任せた方がよい」という場面に出会います。経費精算の細かいルールは経理特化エージェントに、契約文言の確認は法務特化エージェントに、といった具合です。複数…"
     },
     {
-      "id": "6deb914bb1d3",
-      "title": "1マスずらすと勝てる。決定論の戦術ゲームで「最初に分かれた一手」を見る",
-      "url": "https://zenn.dev/kyusuya/articles/first-divergence-battle",
-      "publishedAt": "2026-12-06T13:25:54.000Z",
-      "publisher": "急須屋",
-      "summary": "オートバトルで負けて、リプレイを最後まで見返す。とどめを刺された場面は分かる。でも次も同じ負け方をしないために知りたいのは、「どこを変えれば別の展開になったか」だ。 戦術RPGを作るなかで、この問いを考えている。今回は青の初期位置を1マス…"
+      "id": "d1b0473626c3",
+      "title": "警告10時間遅れで$76K請求？AIの“使いすぎ”と守りの話",
+      "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261205",
+      "publishedAt": "2026-12-06T20:11:25.000Z",
+      "publisher": "菅原友和",
+      "summary": "2026年12月5日（土）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。今日はAIの「お金」と「守り」の話が多めです。警告が10時間遅れて$76Kの請求が来たという投稿があり…"
     },
     {
-      "id": "2580e6f6130c",
-      "title": "AI自動化のすすめ",
-      "url": "https://zenn.dev/sora_log/books/b671308d41fe7d",
-      "publishedAt": "2026-12-06T13:25:30.000Z",
-      "publisher": "sora",
-      "summary": "プログラミングの経験がなくても、AI に「自分の仕事を楽にするツール」を作ってもらえる時代になりました。この本は、Anthropic の AI「Claude」を使って、毎日の作業を自動にしていくための入門書です。 カギになるのは、作業を「…"
+      "id": "c724f0a06a69",
+      "title": "AIエージェントの無限ループを3回で検出する：チェックポイント脱出とPython実装",
+      "url": "https://zenn.dev/gospel/articles/ai-agent-loop-checkpoint-escape",
+      "publishedAt": "2026-12-06T20:08:03.000Z",
+      "publisher": "Gospel",
+      "summary": "AI エージェントが「同じ失敗を延々と繰り返す」問題は、モデルの根気ではなくループの定義をコードが持っていないことが原因です。回数上限やタイムアウトで切ると、進んでいる試行まで一緒に捨てます。 本稿では、失敗の「面（surface）」が縮…"
     },
     {
-      "id": "271c1775cbbb",
-      "title": "君のルールは。〜Claude Codeがcompactで忘れたと思ったルールは、最初から読まれていなかった〜",
-      "url": "https://zenn.dev/murzim/articles/66cdfb591618ef",
-      "publishedAt": "2026-12-06T13:17:51.000Z",
-      "publisher": "FUJISAKI",
-      "summary": "この記事は、2026年12月6日に、macOS・Claude Code 2.1.336で試した結果です。 バージョンが変わると、動きが変わることがあります。 Claude Codeは、会話が長くなると、compact（会話の要約）をします…"
+      "id": "5cb083af9bd2",
+      "title": "どの環境でも同じ人格のAIと話す。ペルソナの指示が、指示どおりに効かなかった記録",
+      "url": "https://zenn.dev/kaminariume/articles/same-persona-across-agent-envs",
+      "publishedAt": "2026-12-06T19:00:13.000Z",
+      "publisher": "kaminariume",
+      "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。…"
     },
     {
-      "id": "aa19e4b86c92",
-      "title": "未経験の介護士が上場企業の社内SEになった ― 入社1週間でわかった開発部の仕事のリアル",
-      "url": "https://zenn.dev/yuki_engineer08/articles/2026-12-06-caregiver-to-in-house-se-first-week",
-      "publishedAt": "2026-12-06T13:15:27.000Z",
-      "publisher": "介護士AIエンジニア",
-      "summary": "こんにちは、Yukiです。 AIで遊びながらいろいろなものを作っているうちに、未経験の介護士だった私が、大手プライム上場企業のシステム開発部、いわゆる社内SEへの転職に成功しました。 正直なところ、私自身まだ現実味がありませんし、右も左も…"
+      "id": "9d45f183ee24",
+      "title": "なぜ、「AIのせいでIT求人が減って新人エンジニアが育たない」という嘘が世間で口にされるのか？",
+      "url": "https://zenn.dev/pdfractal/articles/27f76cba57ec42",
+      "publishedAt": "2026-12-06T16:43:56.000Z",
+      "publisher": "pdfractal",
+      "summary": "2025年以降、生成AIの実用化が急速に進み、IT業界における新人の採用が減少しています。これに伴い、「新人に担当させる仕事がAIに奪われると、将来の優秀なエンジニアが育たなくなる」という主張が頻繁に聞かれるようになりました。しかし、この…"
     },
     {
-      "id": "ffd87446bfd3",
-      "title": "官公需情報ポータルAPI×Pythonで生成AI・DX入札仕様書の「地雷条項」を自動検知する",
-      "url": "https://zenn.dev/hadayalab/articles/gov-ai-dx-kkj-api-risk-scanner-py",
-      "publishedAt": "2026-12-06T12:44:12.000Z",
-      "publisher": "HadayaLab",
-      "summary": "提案書提出の48時間前、特記仕様書PDFの末尾にある3行で手が止まります。 「生成AIへの業務データ送信禁止」「著作権法第27条・第28条の全面譲渡」「損害賠償の上限なし」——質問書締切後に気づけば、赤字応札か2週間の提案工数放棄かの二択…"
+      "id": "c24a4c7e9d12",
+      "title": "プロンプトより先に、キャラクターの「引き継ぎ情報」を作る",
+      "url": "https://zenn.dev/ainewscenter/articles/62fc11f37dbd8a",
+      "publishedAt": "2026-12-06T16:38:27.000Z",
+      "publisher": "CarolLuo",
+      "summary": "画像生成の指示を何度も書き直す前に、キャラクターの何を残すのかを記録しておくと、作業の次の一手が見えやすくなります。大切なのは長い設定資料ではありません。固定する特徴、今回変える要素、完成画像で確認する条件を別々にすることです。 OCMa…"
     },
     {
-      "id": "05c22b4b57d5",
-      "title": "Decision Model『Rune』をGoogle Colabで試す：画面と日本語の依頼から操作先を選ぶ",
-      "url": "https://zenn.dev/nakanishitf/articles/23eca87263db39",
-      "publishedAt": "2026-12-06T12:32:50.000Z",
-      "publisher": "T.N.",
-      "summary": "これまで、Google ColabでいくつかのDecision Modelを試してきました。 Clefで画像の中の猫を判断する実験では、画像と質問から判定を受け取りました。 今回は、画像を業務システムの画面に変えてみます。 例えば、経費精…"
+      "id": "fc9511b4a1a1",
+      "title": "AIメモリの訂正を設計する：SQLiteで「当時の記録」と「訂正後の記録」を分ける",
+      "url": "https://zenn.dev/atopos/articles/ai-memory-temporal-corrections",
+      "publishedAt": "2026-12-06T16:16:46.000Z",
+      "publisher": "AtoposDB",
+      "summary": "AI Memory Engineering — Part 1 / Lateral Thinking Machines この記事で分かること：値の上書きで失われる情報、valid time と system time の違い、過去のエージェ…"
     },
     {
-      "id": "a45a4e7a8b39",
-      "title": "AIエージェントを複数動かすと、何が大変で、どう管理するのか — 進め方の「型」を比べてみた",
-      "url": "https://zenn.dev/bartomo/articles/ai-agent-management-patterns",
-      "publishedAt": "2026-12-06T12:23:25.000Z",
-      "publisher": "bartomo",
-      "summary": "一人でマッチングサービス「OpenH」を作り、2026年12月1日に正式リリースしました。開発はほぼ一人ですが、設計・実装・インフラの作業は、複数の AI エージェントと分担して進めてきました。 複数のエージェントを使うようになって最初に…"
+      "id": "33b2205dbe54",
+      "title": "Microsoft Foundry の閉域構成を図解して、エージェントの通信経路や会話履歴の保存先について理解する",
+      "url": "https://zenn.dev/microsoft/articles/f1e3bca0b567fe",
+      "publishedAt": "2026-12-06T15:52:03.000Z",
+      "publisher": "Yusuke Shimizu",
+      "summary": "Microsoft Foundry の Standard Agent Setup を閉域で構築したお客様から、本番利用に向けた検証でエージェントが動作しない、というご相談をいただきます。実際に構成を調べてみると、エージェントの通信経路に問…"
     },
     {
-      "id": "e5d585b056b1",
-      "title": "Claude APIのコストを13分の1に：公式cookbookの実測チェックリスト",
-      "url": "https://zenn.dev/miyan/articles/claude-api-cost-optimization-cookbook",
-      "publishedAt": "2026-12-06T12:22:57.000Z",
-      "publisher": "dtakamiya",
-      "summary": "Claude APIのコストを下げたいとき、真っ先に思いつくのは「モデルを下げる」ことです。Anthropic公式の見解は逆で、モデル選択は最後に回すべきレバー。先にアーキテクチャ側で削るのが順序だと言います。 この記事は、公式リポジトリ…"
+      "id": "cf22e42fa290",
+      "title": "日本語サイトを AI に読ませる：Context.dev で何もしなくても動く所と、つまずく所の直し方",
+      "url": "https://zenn.dev/st1/articles/4122c549fc172f",
+      "publishedAt": "2026-12-06T15:31:21.000Z",
+      "publisher": "st",
+      "summary": "この記事で使った API クレジットは、Context.dev のアンバサダープログラムから提供されています。 Context.dev で日本語サイトを読むとき、文字コードや PDF の整形はどこまで任せられるのでしょうか。 今回試した範…"
     },
     {
-      "id": "d07de0af36c9",
-      "title": "受託案件でClaude Codeに触らせたくないものを決める ― permissionsとhooksの設定例",
-      "url": "https://zenn.dev/columbus0370/articles/claude-code-permissions-hooks-client-projects",
-      "publishedAt": "2026-12-06T12:20:59.000Z",
-      "publisher": "columbus0370",
-      "summary": "受託のWeb案件でClaude Codeを使うとき、CLAUDE.mdに「wp-config.php や .env を読まない」「本番サーバーに接続しない」といったルールを書いておくのは有効です。ただし、CLAUDE.mdは Claude…"
+      "id": "91daf6d253ec",
+      "title": "ADKのエージェントの会話履歴と記憶の挙動について実行して確認する",
+      "url": "https://zenn.dev/handy/articles/gcp-multi-agent-01-base-and-state",
+      "publishedAt": "2026-12-06T15:08:39.000Z",
+      "publisher": "handy",
+      "summary": "Agent Development Kit（ADK）は Google が提供するエージェント開発のフレームワークです。ADK でエージェントを作って学ぶ中でエージェントが会話の内容をどこに保存し、再起動したあとに何が残るのかを、実際に検証…"
     },
     {
-      "id": "59a7a19937df",
-      "title": "SaaSのセキュリティ設定・リスク調査にAntigravityのブラウザ機能が便利だよという話",
-      "url": "https://zenn.dev/howdy39/articles/antigravity-browser-saas-spec-check",
-      "publishedAt": "2026-12-06T12:01:57.000Z",
-      "publisher": "howdy39",
-      "summary": "【初心者優先枠】情シスSlack #2 Advent Calendar 2026 の6日目です。 最近セキュリティインシデントのニュースが多くて、「うちで使っているSaaSの設定、甘くなってないかな」「見落としているリスクがないかな」と調…"
+      "id": "7ff86049282f",
+      "title": "AIの記憶をリポジトリに残す仕組み：会話が途切れても作業を続けるための記録とコミット",
+      "url": "https://zenn.dev/genda_jp/articles/c216b2e632f38d",
+      "publishedAt": "2026-12-06T15:01:05.000Z",
+      "publisher": "ikenyal",
+      "summary": "AIと長い作業をしていると、前の会話で決めたことをAIが覚えていない場面に出会います。AIツールのメモリー機能や過去の会話の検索を使えば、前の会話の内容をある程度は引き継げます。ただ、何を覚えておくかはAIが決めるので、あとで必要になった…"
     }
   ],
-  "fetchedAt": "2026-12-06T17:57:17.391Z",
+  "fetchedAt": "2026-12-06T23:57:54.819Z",
   "stale": false,
   "error": null
 }
