@@ -2,6 +2,42 @@
   "handle": "iwiwi",
   "tweets": [
     {
+      "id": "2129926371246067772",
+      "url": "https://x.com/iwiwi/status/2129926371246067772",
+      "text": "fukabori.fmに出演させて頂きました！「各社のモデル発表を技術的により楽しめるようになる」を目標に、こういうとこ見るとこういう面白さがある、こういう競争がある、などの話を @iwashi86 さんと色々しました。looped transformerの話題もちょっとあります。よければ是非！",
+      "publishedAt": "2026-12-07T13:09:53.000Z",
+      "authorHandle": "iwiwi",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2129922947192430803",
+      "url": "https://x.com/iwashi86/status/2129922947192430803",
+      "text": "#fukabori.fm のep.143を公開しました！\n\nSakana AIの @iwiwi さんをゲストに迎え、Mixture of Experts、層設計のトレードオフ、リニアアテンションなどについて語っていただきました。\n\nご意見・感想などは #fukabori まで！\nfukabori.fm/episode/143",
+      "publishedAt": "2026-12-07T12:56:17.000Z",
+      "authorHandle": "iwashi86",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2129868940340048012",
+      "url": "https://x.com/iwiwi/status/2129868940340048012",
+      "text": "これはハイタッチをして紙をクシャクシャにするmeretの動画\nyoutube.com/watch?v=iZT9yMiS…",
+      "publishedAt": "2026-12-07T09:21:41.000Z",
+      "authorHandle": "iwiwi",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2129868322292572336",
+      "url": "https://x.com/iwiwi/status/2129868322292572336",
+      "text": "OpenAIのChief Scientistのmeret (Jakub Pachocki氏)、自分の競プロ思い出写真/スクショに登場しがちなんすよね。競プロをガチってた時期が近いので、当時はオンラインの順位表でも大会現地でもよく見かけてました。ACM-ICPC世界大会も同じ年に出てるし (2012年のワルシャワ)。",
+      "publishedAt": "2026-12-07T09:19:13.000Z",
+      "authorHandle": "iwiwi",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
       "id": "2128747992702460303",
       "url": "https://x.com/tkasasagi/status/2128747992702460303",
       "text": "(English below)\n本日、くずし字認識アプリ「みを」v2を公開しました。 @rois_codh と @SakanaAILabs  の共同研究プロジェクトです。古文書の認識精度が上がり、Sakana Namazuによる資料の要約機能も加わりました。要約もコンテンツも20言語に対応しています。江戸料理レシピ1055品のチャット小説、江戸おみくじ、浮世絵帖、変体仮名を学べる古活字合わせゲーム、パズル「歌舞伎ブロック」もあります。\n\nmiwo v2, an AI app for reading kuzushiji (classical cursive Japanese), is out today. A joint research project of @rois_codh  and @SakanaAILabs . Better recognition of handwritten old documents, document summaries by Sakana Namazu, and summaries and content in 20 languages. Plus 1,055 Edo-period recipes as chat novels, Edo omikuji, an ukiyo-e album, a movable-type matching game for learning hentaigana, and the puzzle game \"Kabuki Block\".\ncodh.rois.ac.jp/miwo/v2/",
@@ -54,45 +90,9 @@
       "authorHandle": "iwiwi",
       "likeCount": 0,
       "repost": false
-    },
-    {
-      "id": "2127584963998711869",
-      "url": "https://x.com/SakanaAILabs/status/2127584963998711869",
-      "text": "Sakana API Platform、エンタープライズ向けに正式提供開始\n\nFugu、NamazuのAPIを、チーム・ワークスペース・利用量を一元管理してご利用いただけます。\n\n先行して、株式会社日立製作所様、富士ソフト株式会社様にご採用いただきました。\n\n詳細：sakana.ai/api-platform/ 🐟",
-      "publishedAt": "2026-12-01T02:05:58.000Z",
-      "authorHandle": "SakanaAILabs",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2125503776346042858",
-      "url": "https://x.com/aiwatch_jp/status/2125503776346042858",
-      "text": "Sakana AI、300億パラメータのLLM「Sakana Namazu Small」を発表 ai.watch.impress.co.jp/docs/… #SakanaAI",
-      "publishedAt": "2026-11-25T08:16:04.000Z",
-      "authorHandle": "aiwatch_jp",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2125492412491448663",
-      "url": "https://x.com/nikkei/status/2125492412491448663",
-      "text": "サカナAI、日本語特化のAIモデルに小型版　要約などの日常業務で\nnikkei.com/article/DGXZQOUC2…",
-      "publishedAt": "2026-11-25T07:30:55.000Z",
-      "authorHandle": "nikkei",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2125404851719008345",
-      "url": "https://x.com/iwiwi/status/2125404851719008345",
-      "text": "Sakana Namazu SmallはNemotron 3 Nano Baseに追加の学習をした30B-A3Bのモデルです。今後オンプレミスでの提供などで利用していく予定です。\n\n技術的には、今までのSakana Namazuシリーズと異なり、baseモデルから出発しAgentic CPT, SFT, RLという一連のパイプラインを成功させたことがマイルストーンになります。事前学習直後の、agenticなことが何一つできないbaseモデルをどう育てるか。これは今後、自社で事前学習を行うSakana Sawaraシリーズでも必要になるノウハウで、まずは1つの分野でそれを確立できました。\n\n今回の取り組みではチャット画面での日常的・基礎的なタスクを想定したため、agenticな能力の中では特にweb検索を大きく伸ばしました。学習後のモデルには、900回以上ツールを呼び出した末に難問を正解する例もあり、long-horizonなタスクをこなす力も身についていると感じます。デプロイまで自社でコントロールできる分野なので、特定のハーネスを前提にend-to-endでパイプラインを設計しました。これが、コストを抑えつつ優れた性能を実現できた要因の1つだと考えています。\n\nデータ面では、合成データに加えて、外部パートナーと連携して人間のエキスパートに作成してもらった高品質・高難易度の問題が、RLで重要な役割を果たしました。こうしたデータ構築のアプローチの有効性を確認できたことも大きな収穫です。\n\n本モデルはGENIAC第4期の成果を活用しています。今後はSakana Sawaraシリーズの事後学習に向けて、このノウハウをさらに深めつつ、他のドメインにも広げていきます。",
-      "publishedAt": "2026-11-25T01:42:59.000Z",
-      "authorHandle": "iwiwi",
-      "likeCount": 0,
-      "repost": false
     }
   ],
-  "fetchedAt": "2026-12-06T17:57:29.426Z",
-  "stale": true,
-  "error": "Nitter から取得できませんでした（https://twiiit.com: HTTP 403 Forbidden）"
+  "fetchedAt": "2026-12-07T20:15:16.770Z",
+  "stale": false,
+  "error": null
 }

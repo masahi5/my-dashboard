@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "cdb845ce6d5c",
-      "title": "CodeV: Taming Video Generation via Agentic Coding",
-      "url": "https://huggingface.co/papers/2612.07890",
+      "id": "c5b18f7eba90",
+      "title": "Asynchronous Agentic Poisoning",
+      "url": "https://huggingface.co/papers/2612.06851",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directo…",
-      "score": 30
+      "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for r…",
+      "score": 12
     },
     {
-      "id": "4a5e4752a035",
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "url": "https://huggingface.co/papers/2612.04464",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to …",
-      "score": 29
-    },
-    {
-      "id": "13aeccee94a2",
-      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
-      "url": "https://huggingface.co/papers/2612.07628",
+      "id": "6ccef66b2dfb",
+      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+      "url": "https://huggingface.co/papers/2612.07331",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant…",
-      "score": 20
+      "summary": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it f…",
+      "score": 8
     },
     {
-      "id": "f0e6b15a7dbe",
-      "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
-      "url": "https://huggingface.co/papers/2612.05000",
+      "id": "d13389f9aa14",
+      "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+      "url": "https://huggingface.co/papers/2611.02509",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a p…",
+      "score": 8
+    },
+    {
+      "id": "d38fc5d7f91c",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "url": "https://huggingface.co/papers/2612.06252",
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Although existing streaming avatar methods support continuous audio-visual generation, they still face challenges in ap…",
-      "score": 17
+      "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that…",
+      "score": 2
     },
     {
-      "id": "068f6b1fd25a",
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "url": "https://huggingface.co/papers/2611.35062",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumu…",
-      "score": 17
+      "id": "a9618abe9e23",
+      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+      "url": "https://huggingface.co/papers/2612.07718",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how lin…",
+      "score": 2
     },
     {
-      "id": "f5c9b3440315",
-      "title": "Robots Should Not Start Over",
-      "url": "https://huggingface.co/papers/2612.05284",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Suc…",
-      "score": 11
-    },
-    {
-      "id": "b1011b309bb4",
-      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
-      "url": "https://huggingface.co/papers/2612.03336",
+      "id": "9139fcf6b45b",
+      "title": "Probing Pretrained Image Generators for Universal Vision Tasks",
+      "url": "https://huggingface.co/papers/2612.04585",
       "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-projec…",
-      "score": 8
+      "summary": "Modern image generators are trained to follow text instructions, yet text alone struggles on vision tasks that demand e…",
+      "score": 2
     },
     {
-      "id": "f28cd7f9611c",
-      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
-      "url": "https://huggingface.co/papers/2612.06455",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so…",
-      "score": 8
-    },
-    {
-      "id": "b667994490e2",
-      "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
-      "url": "https://huggingface.co/papers/2612.05783",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Diffusion post-training typically relies on teacher scores or intermediate predictions, which are inaccessible for blac…",
-      "score": 8
-    },
-    {
-      "id": "4bf4d6ca6290",
-      "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
-      "url": "https://huggingface.co/papers/2612.01730",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "Visual diversity is essential for learning robot policies from limited demonstrations, but language-controlled editing …",
-      "score": 4
-    },
-    {
-      "id": "34aef084cdd7",
-      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
-      "url": "https://huggingface.co/papers/2612.06392",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small v…",
+      "id": "fdcf1c3724d1",
+      "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+      "url": "https://huggingface.co/papers/2612.07598",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "Models trained on millions of online chess games can predict which move a human player of a given rating will choose. S…",
       "score": 1
     },
     {
-      "id": "f815913665ca",
-      "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
-      "url": "https://huggingface.co/papers/2612.04093",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Domain-specific models often make repeated prediction errors on certain inputs -- mistakes that are hard to fix when da…",
+      "id": "cf2c86225081",
+      "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+      "url": "https://huggingface.co/papers/2612.06478",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration th…",
       "score": 1
+    },
+    {
+      "id": "09a3a1c34f19",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "url": "https://huggingface.co/papers/2612.06945",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents ca…",
+      "score": 1
+    },
+    {
+      "id": "1cad2a9b6a05",
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "url": "https://huggingface.co/papers/2612.07837",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlockin…",
+      "score": 1
+    },
+    {
+      "id": "62006e1768d5",
+      "title": "InterPlay: Bridging Physical Simulation and Flexible Video Generation",
+      "url": "https://huggingface.co/papers/2612.05419",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Image-to-video (I2V) models generate visually convincing videos, yet the physical interactions they produce often viola…",
+      "score": 1
+    },
+    {
+      "id": "c2c125ef8733",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "url": "https://huggingface.co/papers/2612.07857",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests…",
+      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-07T06:39:10.117Z",
+  "fetchedAt": "2026-12-07T20:15:03.059Z",
   "stale": false,
   "error": null
 }
