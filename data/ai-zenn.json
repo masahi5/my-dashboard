@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "fd8de3d3e336",
-      "title": "Claude Code を terminal の外で使う ── UX エンジニアが自作したセッション管理アプリの 4 か月",
-      "url": "https://zenn.dev/uriuriuriu/articles/claude-code-fleet-session-manager",
-      "publishedAt": "2026-12-07T16:26:44.000Z",
-      "publisher": "uriuriuriu",
-      "summary": "この記事は個人開発の話。Claude Code は個人で契約して使っていて、fleet もこの記事に出てくるアプリも、個人の Mac の上で、個人の repo として作っている。この環境で回しているのは個人開発と副業だけで、勤め先の開発は…"
+      "id": "cb99c9597408",
+      "title": "ブラウザだけで使える無料AI音声合成・文字起こしツール「Voice Cloner」の活用メモ",
+      "url": "https://zenn.dev/voiceclonerorg/articles/e84ffcbe4ee7c8",
+      "publishedAt": "2026-12-08T09:24:42.000Z",
+      "publisher": "Voice Cloner",
+      "summary": "技術解説動画やデモ資料のナレーション作成、さらに会議録音のテキスト化など、日常の開発・ドキュメント作成の現場では音声関連の作業が意外と多く発生します。 今回は、アカウント登録不要・無料でブラウザからすぐに使える音声ツール Voice Cl…"
     },
     {
-      "id": "16e6f764737e",
-      "title": "「自作AI「MIB」製作ログ #1｜ローカルLLMの選定と、自作RNNの初学習」",
-      "url": "https://zenn.dev/satos_creator/articles/9d5188554fca60",
-      "publishedAt": "2026-12-07T15:42:22.000Z",
-      "publisher": "satoscreator",
-      "summary": "今日から、自分でAIを作る記録を始めます。名前は「MIB（ミブ）」。最終的な目標は、ClaudeやChatGPTのように話せるAIです。 もちろん、いきなりそこには届きません。このログでは、決めたこと・試したこと・できなかったことを、その…"
+      "id": "71b576c4bca5",
+      "title": "Oracle APEX の APEXlang を AI に書かせる時の落とし穴と CI の組み方",
+      "url": "https://zenn.dev/tadkud/articles/apexlang-ai-pitfalls",
+      "publishedAt": "2026-12-08T09:00:08.000Z",
+      "publisher": "K.D",
+      "summary": "この記事は個人の見解であり、所属組織の見解ではありません。 APEXlang は、Oracle APEX のアプリを文字のファイルで書く形式です。APEX 26.1 から使えます。 AI の道具（Claude Code など）に書かせて …"
     },
     {
-      "id": "a82edaca0c01",
-      "title": "ElevenLabs Reception対DIY電話AI料金比較",
-      "url": "https://zenn.dev/callagentbench/articles/elevenlabs-reception-vs-diy-voice-agent-cost-2026",
-      "publishedAt": "2026-12-07T15:30:45.000Z",
-      "publisher": "callagentbench",
-      "summary": "この記事は CallAgentBench 公式完全版 の技術要約版です。インタラクティブ料金シミュレーター・全一次出典・最新実測データは完全版ページで無料公開しています。 2026年12月現在、ElevenLabsの料金表を開くと多くの経…"
+      "id": "02506ef22132",
+      "title": "Databricks Data + AI World Tour Tokyo現地参加レポート",
+      "url": "https://zenn.dev/ivry/articles/884ea18f0b840b",
+      "publishedAt": "2026-12-08T08:52:02.000Z",
+      "publisher": "RyoskDara_",
+      "summary": "こんにちは、IVRyのデータグループでアナリティクスエンジニアをしている野秋(@RyoskDara_)です。 今回は2026年11月27日に開催されたDatabricksのData + AI World Tour Tokyo（以下、カンフ…"
     },
     {
-      "id": "594462298bf7",
-      "title": "Claude Projects の指示と skill を1つの GitHub リポジトリでそろえる「projects-core」",
-      "url": "https://zenn.dev/u1/articles/projects-core-config-sync",
-      "publishedAt": "2026-12-07T15:23:23.000Z",
-      "publisher": "Yuichi Uemura",
-      "summary": "この記事はXの元記事をZenn向けに再掲載したものです。 Claude Projectsとprojects-core の紹介記事です｡ 上記ポストの通り､Claude Projectsの導入でコードを書く開発は元より通常業務への効果もとて…"
+      "id": "55c2eb219169",
+      "title": "Figma MCP の generate_figma_design だけがロードされない問題：デバッグ手順と現状の回避策",
+      "url": "https://zenn.dev/correlate_dev/articles/figma-mcp-generate-design-missing-tool",
+      "publishedAt": "2026-12-08T08:49:34.000Z",
+      "publisher": "ヨコタナオヤ｜correlate design",
+      "summary": "Figma MCP をセットアップして Claude Code に接続し、13個のツールが使えるはずなのに generate_figma_design だけがロードされない。 この問題に遭遇した方は、おそらく次のような状況にいるはずです。…"
     },
     {
-      "id": "dfc145fc89a6",
-      "title": "AIに再送信せず会話を発表する――Flutterの履歴にリプレイを追加した",
-      "url": "https://zenn.dev/kanta13jp1/articles/flutter-saved-chat-replay",
-      "publishedAt": "2026-12-07T15:20:34.000Z",
-      "publisher": "kanta13jp1",
-      "summary": "AI（人工知能）による文章生成サービスとの会話を人に見せるとき、履歴をスクロールするだけでは、まだ説明していない回答まで見えてしまいます。かといってプロンプトを送り直すと、回答が変わったり、待ち時間や追加の利用料が発生したりします。 そこ…"
+      "id": "306985cf3e75",
+      "title": "AIに任せるUnityゲーム開発 ― 壊れない土台から全自動まで",
+      "url": "https://zenn.dev/supremeagents/books/unity-ai-game-dev",
+      "publishedAt": "2026-12-08T08:36:36.000Z",
+      "publisher": "Supreme Agents",
+      "summary": "AIにUnityのコードを書かせると、最初は速いのに、だんだんプロジェクトが崩れていく。この本は、そこから始めて、AIが書いても壊れにくい土台を作り、要件・計画・タスクで仕事を渡す型を決め、起票からマージまでを自動で回す仕組みを作り、その…"
     },
     {
-      "id": "c4a3f54c039e",
-      "title": "Claude Code に任せている間、何をしているか分からない問題を、ブラウザの3Dオフィスで見えるようにした",
-      "url": "https://zenn.dev/kon_kon/articles/48490525a04153",
-      "publishedAt": "2026-12-07T15:10:06.000Z",
-      "publisher": "コン",
-      "summary": "Claude Code に作業を任せている間、何が起きているか見えない、という困りごとを、ブラウザの画面で見守るツール「Mimamori」でどう解いたかの記事です。画面で何が見えるか、どう動くか、入れ方とやめ方を順に説明します。何ができて…"
+      "id": "476d32fd46e5",
+      "title": "SAP Cloud × AI コンサル実務の虎の巻 第2巻 ― 構想・Fit・見積",
+      "url": "https://zenn.dev/dantarg/books/sap-public-cloud-ai-v02",
+      "publishedAt": "2026-12-08T08:34:43.000Z",
+      "publisher": "小野 昭久",
+      "summary": "顧客の商売を理解し、Fit-to-Standard、項目マッピング、見積・日程・変更管理から受注判断までAIと実践する。新人・若手SEの企業研修や独学に使える、SAP公式教育を補完する全巻無料の非公式実務教材。"
     },
     {
-      "id": "49696ff1220f",
-      "title": "GitHub Issues・Linear・Jira・Notionに1クリックでAIバグ起票できるChrome拡張 v4.0 を作った（Cla",
-      "url": "https://zenn.dev/cvqprs/articles/a3d4c2316fbc3e",
-      "publishedAt": "2026-12-07T15:08:48.000Z",
-      "publisher": "cvqprs",
-      "summary": "これまで公開していた Chrome 拡張機能 BugAgent AI は、当初 Jira 専用 のバグ起票ツールでした。 しかし、スタートアップのエンジニアや個人開発者の方から次のような声を多くいただきました： 「Jira ではなく Gi…"
+      "id": "e1f34ad148c7",
+      "title": "10 Best AI SEO Backlink Analyzers in 2026",
+      "url": "https://zenn.dev/aijet/articles/fafb324eab3134",
+      "publishedAt": "2026-12-08T08:34:30.000Z",
+      "publisher": "Osek Ma",
+      "summary": "This article was originally published on AI Jet: . Practitioner feedback reveal that many SEO professionals prioritize …"
     },
     {
-      "id": "573794301078",
-      "title": "2027年1月 Google Custom Search JSON API 終了に向けた Python 移行ガイド",
-      "url": "https://zenn.dev/flashdatadev/articles/9a7779a8008564",
-      "publishedAt": "2026-12-07T15:05:44.000Z",
-      "publisher": "FlashData",
-      "summary": "※本記事は FlashData の開発・運用メンバーが執筆しています。2027年1月1日の Google Custom Search JSON API 終了に向けて、Python バックエンドや AI エージェントを安全に移行するための実…"
+      "id": "d1417d282884",
+      "title": "半年ぶりの個人開発、どこで止めたかを思い出す",
+      "url": "https://zenn.dev/kaguraai/articles/resume-old-project-memory",
+      "publishedAt": "2026-12-08T08:07:16.000Z",
+      "publisher": "Kagura AI",
+      "summary": "半年ぶりに開いたリポジトリで git log を読むと、認証画面まで作ったことはわかります。でも、なぜ有効期限のテストだけ残っているのか、何から確かめるつもりだったのかが思い出せません。 再開するときの自分に渡したいのは、全作業の要約より…"
     },
     {
-      "id": "ab5d5183e753",
-      "title": "Agentforce Coworkerの使いどころについて真剣に考えてみた",
-      "url": "https://zenn.dev/hskfwy/articles/b864f807430c88",
-      "publishedAt": "2026-12-07T15:05:36.000Z",
-      "publisher": "葉っぱの葉(Yoh)",
-      "summary": "こんにちは、葉っぱの葉(Yoh)です。 Salesforce Advent Calendar 2026 8日目です。初アドベンドカレンダーへの投稿です。 突然ですが、Agentforce Coworkerの立ち位置って、結構微妙じゃないで…"
+      "id": "e5b450b9dd10",
+      "title": "re:Growth 2026 Sapporo 参加レポート - AIによるセキュリティと運用の自動化",
+      "url": "https://zenn.dev/miz_1123/articles/e8164d43f82357",
+      "publishedAt": "2026-12-08T07:56:11.000Z",
+      "publisher": "Miz",
+      "summary": "昨日、札幌で開催された AWS re:Invent ふりかえり勉強会 クラスメソッド re:Growth 2026 札幌 に参加してきました。 本記事では、聴講したセッションのうち、次の3つについてまとめます。 re:Invent2026…"
     },
     {
-      "id": "449b781ebc80",
-      "title": "AIのモデルに頼らない手順書の設計：機械判定できる確認項目と作業の停止条件",
-      "url": "https://zenn.dev/genda_jp/articles/1bb15ae90b32aa",
-      "publishedAt": "2026-12-07T15:01:05.000Z",
-      "publisher": "ikenyal",
-      "summary": "AIに渡す手順書に「適切に調べる」「必要に応じて確認する」と書いていないでしょうか。賢いモデルなら意図をくみ取って動いてくれますが、モデルを替えたり同じモデルでも会話が変わったりすると、「適切に」の受け取り方が変わります。昨日はうまくいっ…"
+      "id": "c0ba199f586a",
+      "title": "AI開発時代に「モバイルエンジニア」という職種は本当に不要なのか？",
+      "url": "https://zenn.dev/trustdock/articles/625fb31b1cf4df",
+      "publishedAt": "2026-12-08T07:41:28.000Z",
+      "publisher": "furusin",
+      "summary": "こんにちは！ 株式会社TRUSTDOCKにてモバイルチームのリーダーをしている古川（a.k.a. ふるしん）です。 （社名は「とらすとどっく」と読みます） この記事はTRUSTDOCK Advent Calendar 2026の記事です。…"
     },
     {
-      "id": "2a44b2c82023",
-      "title": "PKBにおけるセキュリティの論点",
-      "url": "https://zenn.dev/mkj/articles/pkb-security-issues_20261128",
-      "publishedAt": "2026-12-07T15:00:05.000Z",
-      "publisher": "Taisei Ozaki",
-      "summary": "こんにちは，松尾研究所の尾崎です．25卒でデータサイエンティストをやっています． 以前，Claudian Orchestraという記事で，ObsidianのVaultを人間とAIの共有メモリにして，複数のエージェントで運用するPKB（Pe…"
+      "id": "5f5e9758f8e0",
+      "title": "AI時代のいまだからこそCustom Copを書こう！",
+      "url": "https://zenn.dev/mitene/articles/202612-custom-cop-in-ai-era",
+      "publishedAt": "2026-12-08T07:41:20.000Z",
+      "publisher": "kohbis",
+      "summary": "この記事はMIXI DEVELOPERS Advent Calendar 2026の6日目の記事です。 こんにちは、「家族アルバム みてね」（以下、みてね）でSREを担当している@kohbisです。 AIがコードを書くようになって、数年前…"
     },
     {
-      "id": "dda5def677b4",
-      "title": "失敗もムダじゃない！ 「やらないほうがいいこと」まで学ぶ接客ロボット",
-      "url": "https://zenn.dev/yamasy1549/articles/1c4444400cd75f",
-      "publishedAt": "2026-12-07T15:00:05.000Z",
-      "publisher": "yamasy1549",
-      "summary": "この記事は CyberAgent AI Lab Advent Calendar 2026 の8日目の記事です。 こんにちは！ 今年の4月にサイバーエージェント AI Lab に入った山下です。ロボットや対話AIが、人間とどんなコミュニケー…"
+      "id": "769f7af180ae",
+      "title": "非エンジニアのPMOが、AIを\"自分専用のアシスタント\"に育てた話",
+      "url": "https://zenn.dev/appleworld/articles/9e82312513746f",
+      "publishedAt": "2026-12-08T07:24:21.000Z",
+      "publisher": "はらだ",
+      "summary": "AIに調査を頼んで、途中で「いい感じにまとめて全部やっておいて」と伝えたことがあります。しばらく待って返ってきたのは、調査結果のまとめ……ではなく、AIが独自に考えたサイトのモック（見本）でした（謎）。 こんにちは。株式会社アップルワール…"
     }
   ],
-  "fetchedAt": "2026-12-07T20:15:03.180Z",
-  "stale": true,
-  "error": "HTTP 429 Too Many Requests"
+  "fetchedAt": "2026-12-08T19:17:28.186Z",
+  "stale": false,
+  "error": null
 }

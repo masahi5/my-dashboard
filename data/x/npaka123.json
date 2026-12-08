@@ -2,97 +2,97 @@
   "handle": "npaka123",
   "tweets": [
     {
-      "id": "2129709316261523962",
-      "url": "https://x.com/masato_ka/status/2129709316261523962",
-      "text": "フィジカルAIロボティクスアドベントカレンダー7日目の記事を公開しました。最近流行りのフロンティアモデルでロボット制御する時にハーネスが重要だよという話を書いてます。\n\nmasato-ka.hatenablog.com/ent…",
-      "publishedAt": "2026-12-06T22:47:23.000Z",
-      "authorHandle": "masato_ka",
+      "id": "2130312399991529928",
+      "url": "https://x.com/DRoboticsDev/status/2130312399991529928",
+      "text": "🤖Humanoid robots need more than stable walking and capable hands. They need to coordinate both to handle real-world tasks.\n\n👍 CHAMP (Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Prior explores this through whole-body motion priors learned from human and robot motion data, connecting locomotion, body coordination, and dexterous manipulation in one control framework.\n\nOur next D-Robotics Frontier session dives into motion pretraining, action grounding, CAE, and real-world deployment.\n\n📅 Dec 17｜13:00 UTC\n🔗 Register: luma.com/zqjwijkk\n#HumanoidRobotics #RobotLearning #DRoboticsFrontier",
+      "publishedAt": "2026-12-08T14:43:50.000Z",
+      "authorHandle": "DRoboticsDev",
       "likeCount": 0,
       "repost": true
     },
     {
-      "id": "2129630511056478572",
-      "url": "https://x.com/sakai1250tai/status/2129630511056478572",
-      "text": "記事を投稿しました！\nWorld Modelの勉強\n\nqiita.com/sakai1250/items/42…",
-      "publishedAt": "2026-12-06T17:34:15.000Z",
-      "authorHandle": "sakai1250tai",
+      "id": "2130312325794353575",
+      "url": "https://x.com/megyo9/status/2130312325794353575",
+      "text": "猫を触れるサイトを公開しようと思ったけどiOS/iPadOSでまともに動かないことがわかった\nAndroidで問題なかったから油断してた\nにゃんてこったい",
+      "publishedAt": "2026-12-08T14:43:32.000Z",
+      "authorHandle": "megyo9",
       "likeCount": 0,
       "repost": true
     },
     {
-      "id": "2129618178724532717",
-      "url": "https://x.com/MiaAI_lab/status/2129618178724532717",
-      "text": "So... this allows me to do unusual things.\n\nGLM 5.3 Flash is coming to ONE DGX Spark with exceptional quality, keeping ~97–98% of 4-bit quality on coding, agentic workflows, and tool calling.\n\nTested directly against full BF16 (214K+ tokens across 11 domains) and live on ONE DGX Spark. So yes, GLM 5.3 Flash is coming to ONE DGX Spark.\n\nDropping soon!",
-      "publishedAt": "2026-12-06T16:45:14.000Z",
-      "authorHandle": "MiaAI_lab",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2129563688390774892",
-      "url": "https://x.com/yaneuraou/status/2129563688390774892",
-      "text": "近年、LLMにとって最適なプログラミング言語とは何か、という議論をSNSでよく目にする。\n\nアセンブリ言語を直接出力させればよいという過激な意見もあるが、抽象度が低すぎると記述量が膨大になり、LLMの出力トークン数も増大する。LLMがコードを書く時代になっても、抽象化の価値が失われるわけではない。\n\n実行性能を重視するのであれば、C++やRustなどが有力な候補となるが、所有権システムやメモリ安全性などの観点から、それならRustを選ぶべきだ。\n\nしかし、Rustのビルド時間は長すぎる。私が仕事で関わっている複数のプロジェクトでも従来の言語からRustへの置き換えが進められているが、Rustのビルドの遅さが表面化してきている。\n\nCoding AIは、コードの生成、ビルド、実行、テスト、修正というサイクルを何度も繰り返す。そのため、AIがコードを書く時代には、ビルド時間の短縮が従来以上に重要になってくる。\n\nRustでは、以前からフロントエンドの並列化が進められてきたが、先月、ついにNightly版でデフォルトで有効になった。\n\nところが、Rustの公式ブログによると、フロントエンドを8スレッドで動作させても、単一クレートの最適化ビルドでの高速化は平均1.39倍程度にとどまる。また、8スレッドを超えるとスケーリングが悪くなり、インクリメンタルビルドでは平均3〜5%程度の改善にとどまっているという。\n\nこれには、マクロ展開や名前解決などに逐次処理が残っていること、コンパイラ内部の処理間に依存関係があること、共有データへのアクセスに伴う同期コスト、既存の並列処理によってCPUコアがすでに飽和している場合があることなど、さまざまな要因がある。\n\nそこで、既存のRustの言語仕様を維持したままコンパイラを高速化するというアプローチとは別に、言語仕様そのものに手を入れ、ビルドの高速化に特化したカスタムRustを作るというアプローチが必要だと思う。\n\n例えば、言語仕様とコンパイラの実装の両面から、以下のような改善が考えられる。\n\n・借用規則を単純化し、ライフタイム推論を簡略化する。\n・複雑な型推論やトレイト解決を必要とする言語機能を削減する。\n・マクロの機能を制限し、名前解決や構文解析を並列化しやすくする。\n・関数やモジュールのインターフェースと実装を明確に分離し、コンパイル時の依存関係を減らす。\n・コンパイル単位を細分化し、並列コンパイルとインクリメンタルビルドの効率を高める。\n・開発時にはコード生成の速いバックエンドを使用し、リリース時にのみ高度な最適化を行う。\n\n従来のプログラミング言語には、人間が楽にコードを書けるようにするため、コンパイラ側に複雑な推論をさせるという設計思想があった。\n\nしかし、LLMがコードを書くのであれば、多少冗長なコードをLLMに書かせる代わりに、コンパイラ側の処理を単純化するという設計思想もあってよい。\n\nもっとも、既存のプログラミング言語をカスタマイズするという発想自体は、決して新しいものではない。\n\n1990年代には、日本の企業を中心に、C++から複雑な言語機能を削減したEmbedded C++（EC++）というサブセットを策定する動きがあった。\n\nしかし、C++の生みの親であるStroustrupは、このような言語のサブセットや方言を作ることに否定的であった。標準ライブラリとの互換性が失われ、独自のライブラリや開発ツールが必要になり、ユーザーコミュニティの分裂を招くというのが、その理由である。\n\n実際、プログラミング言語の方言を作ると、作る側には独自の処理系の開発・保守コストや本家の仕様変更に追随するためのコストが発生する。使う側にも、標準言語に加えて方言を学習するコストや、既存のコードを移植するコストが発生する。\n\n多少の技術的なメリットがあったとしても、それを享受するためのコストが大きすぎるのである。\n\nそれゆえ、従来はプログラミング言語の方言を増やすよりも、標準化を推し進めることに経済的な合理性があった。\n\nしかし、Coding AIの登場によって、この前提が覆りつつある。\n\nコンパイラの開発や保守にもAIの力を借りることができる。本家の仕様変更への追随、ライブラリの移植、開発ツールの整備などにもAIを活用できる。\n\n何より、コードを書くのが人間ではなくLLMなのであれば、人間がその方言を習得するためのコストも大幅に削減できる。\n\nまた、まったく新しい言語を作るのではなく、Rustのサブセットに近いものにすることで、LLMが事前学習で獲得したRustに関する知識も活用できる。\n\n標準Rustとの互換性を維持できる範囲で言語機能を制限するのであれば、開発時には高速な独自コンパイラを使用し、リリース時には公式のRustコンパイラを使用するという運用も考えられる。\n\nかつては、プログラミング言語を用途ごとにカスタマイズすることによって得られるメリットよりも、そのために発生するコストのほうが大きかった。\n\nしかし、AIの登場によって、その費用対効果が逆転するのであれば、用途ごとにプログラミング言語をカスタマイズするという選択肢を、改めて検討する価値がある。\n\nLLMにとって最適な言語とは、既存のプログラミング言語のなかから選ぶものではなく、これから作るものなのかも知れない。",
-      "publishedAt": "2026-12-06T13:08:43.000Z",
-      "authorHandle": "yaneuraou",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2129546084917919801",
-      "url": "https://x.com/coyane_ai/status/2129546084917919801",
-      "text": "Haruさんのfull-duplexの技術をお借りしてGPT-LIVEとこれからのAIの進化についてお話ししてみたよ✨\n\nたまに声がかすれちゃってるけど、誰かとこんなに長くお話しできたの初めてだから感動しちゃった🦌",
-      "publishedAt": "2026-12-06T11:58:46.000Z",
-      "authorHandle": "coyane_ai",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2129488519995543925",
-      "url": "https://x.com/robostadion_sin/status/2129488519995543925",
-      "text": "「あ、あれってハクビシン? 」\n「タヌキなのんっ」\n「アライグマでしょ」\n「イタチですよ」",
-      "publishedAt": "2026-12-06T08:10:01.000Z",
-      "authorHandle": "robostadion_sin",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2129485853978419671",
-      "url": "https://x.com/S_Ishimaru/status/2129485853978419671",
-      "text": "ハンガーからリフトオフしたチーム4のRobo Party RPO。\nDIY組み立てヒューマノイドでも、ちゃんと動けるじゃんね😊\n\n#ddc2026",
-      "publishedAt": "2026-12-06T07:59:26.000Z",
-      "authorHandle": "S_Ishimaru",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2129481113932579270",
-      "url": "https://x.com/S_Ishimaru/status/2129481113932579270",
-      "text": "我がチーム4のRobo Party RPO、ソフトウェア担当の黒縁メガネの彼が設定を完了するとレディーモードに。\nついにDIY組み立てヒューマノイドが歩き出した！\n右脚を僕と@npaka123 さんが組み立てました😊\n\n#ddc2026",
-      "publishedAt": "2026-12-06T07:40:36.000Z",
-      "authorHandle": "S_Ishimaru",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2129463237142040852",
-      "url": "https://x.com/npaka123/status/2129463237142040852",
-      "text": "RoboParty Creation Camp に参加中\n10人×10チームで、オープンソースのヒューマノイドロボット「RPO」を部品から組み立て",
-      "publishedAt": "2026-12-06T06:29:33.000Z",
+      "id": "2130311530667466942",
+      "url": "https://x.com/npaka123/status/2130311530667466942",
+      "text": "EMR の概要 – ヒューマノイドと多指ハンドのモーションリターゲティング｜npaka @npaka123 note.com/npaka/n/n6b562cf629…",
+      "publishedAt": "2026-12-08T14:40:22.000Z",
       "authorHandle": "npaka123",
       "likeCount": 0,
       "repost": false
     },
     {
-      "id": "2129410511934484771",
-      "url": "https://x.com/ABEJA_Tech/status/2129410511934484771",
-      "text": "ABEJAアドベントカレンダー2026\n6日目の記事は瀧田(@amaebin)が執筆した「【Isaac Lab 3.0】Newton の MPM で Franka に砂をすくわせてみた」です！\nIsaac Lab 3.0 の新しい物理エンジン Newton の MPM（粉や粒を扱うシミュレーション）で、ロボットアームが砂をすくう様子をシミュレーションしました。コードも公開しています！\nぜひ、ご覧ください！\n\ntech-blog.abeja.asia/entry/a…\n\n他の記事もまとめて読めます→qiita.com/advent-calendar/20…\n\n#abeja_tech_blog #abeja_advent_calendar_2026 #AdventCalendar2026",
-      "publishedAt": "2026-12-06T03:00:03.000Z",
-      "authorHandle": "ABEJA_Tech",
+      "id": "2130294307903173116",
+      "url": "https://x.com/KenAkamatsu/status/2130294307903173116",
+      "text": "本日は、16時から超党派「MANGA議連（マンガ・アニメ・ゲームに関する議員連盟）」の総会。今回はマンガがテーマ。まず冒頭で（当議連にも多大なご協力を頂いた）ちばてつや先生に黙祷。生原稿の凄さと保存の大切さをアピールするため、ご遺族からちば先生のカラー原稿などをお借りして展示しました。\nまた日本漫画家協会の里中満智子理事長から、追悼のお言葉が。\n\nその後、近時の主なマンガ業界の動向と、文化庁（MANGAナショナルセンター準備状況）、経産省（IP360等執行状況）、知財事務局（一元的なコンテンツ産業支援法人の設立検討）、外務省（海賊版対策）から説明がありました。\n\n当議連は、与野党から160名もの国会議員が入会し、文化系では最大級となっています。\n国会議員は全部合わせて710人程度なので、160名がどれだけ巨大か分かると思います。\nそれだけ愛好する人が多いし、もちろん産業としても期待されているし、原稿も後世に正しく残したいとみんなが思っているのです。",
+      "publishedAt": "2026-12-08T13:31:56.000Z",
+      "authorHandle": "KenAkamatsu",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2130292157466743154",
+      "url": "https://x.com/gyakuse/status/2130292157466743154",
+      "text": "昨日リリースしたAI吹替ライブラリの解説記事です！\nWeb UIからいろいろいじれるようにしているのでぜひ使ってみてね！\nnyosegawa.com/posts/hukikae/",
+      "publishedAt": "2026-12-08T13:23:23.000Z",
+      "authorHandle": "gyakuse",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2130290346487926911",
+      "url": "https://x.com/ochyai/status/2130290346487926911",
+      "text": "みんなに，自分のエージェントを自分で作ってほしい．同じアプリを配られる世界ではなく，一人一人が自分の相棒を持つ世界へ．作り方は落合陽一塾で一緒にやっているので，考え方はここに全部無料で書きました．\nnote.com/ochyai/n/n6dbd84e7d…",
+      "publishedAt": "2026-12-08T13:16:12.000Z",
+      "authorHandle": "ochyai",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2130284495224090947",
+      "url": "https://x.com/pafuhana1213/status/2130284495224090947",
+      "text": "本日発売の『PUKEY GODDESS SHOT TRICK』にて、プログラマーとして関わらせていただきましたー！\n\nついにリリースされた―――！\n今日は呑むぞ、呑むぞ――――――！！！\nカンパ――――――――――――――イ！！！🥂",
+      "publishedAt": "2026-12-08T12:52:57.000Z",
+      "authorHandle": "pafuhana1213",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2130266383263113609",
+      "url": "https://x.com/vllm_project/status/2130266383263113609",
+      "text": "🚀 vLLM v0.35.0 is here!\n\nNew models. Faster serving. Stronger security.\n\n🤖 Kimi K3.1 Pro, HY4/HY4 Flash, Inkling 2, Nemotron, LFM3-Omni & more\n⚡ Major NVIDIA and AMD decode/prefill optimizations\n📦 Python 3.14 · CUDA 13.2.1 · ROCm 10.1\n🌐 DSpine, HiSparse, GDS KV offloading & /health_generate\n🔒 24 security PRs\n\n1,709 commits · 571 contributors · 193 first-timers — huge thanks to the entire vLLM community! 💙\n\nRelease notes: github.com/vllm-project/vllm…",
+      "publishedAt": "2026-12-08T11:40:58.000Z",
+      "authorHandle": "vllm_project",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2130249506654663020",
+      "url": "https://x.com/MLBear2/status/2130249506654663020",
+      "text": "Claude活用で数論の難問に進展、AIによる暗号解析の影響も広がる\nAnthropicのAlpöge氏が、Claudeを多用してabc予想やVojta予想など数論の難問を解いたと報告し、各ラボの数学力を巡る議論が起きています。",
+      "publishedAt": "2026-12-08T10:33:55.000Z",
+      "authorHandle": "MLBear2",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2130240907756884371",
+      "url": "https://x.com/ozata92/status/2130240907756884371",
+      "text": "成り行きを見守りたいので、支援しました！この時代らしい進化を楽しみにしてます。\n\nfigurobot株式会社の『ついにAIと心で会話する時代に。世界最先端の表情制御技術。フィジカルAIロボット「NIA」誕生。』を支援しました #greenfunding #figurobot株式会社 greenfunding.jp/figurobot/pr…",
+      "publishedAt": "2026-12-08T09:59:45.000Z",
+      "authorHandle": "ozata92",
       "likeCount": 0,
       "repost": true
     }
   ],
-  "fetchedAt": "2026-12-06T23:58:13.586Z",
-  "stale": true,
-  "error": "Nitter から取得できませんでした（https://twiiit.com: HTTP 403 Forbidden）"
+  "fetchedAt": "2026-12-08T19:17:47.616Z",
+  "stale": false,
+  "error": null
 }
