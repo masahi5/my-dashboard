@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "b2260314ff08",
-      "title": "The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies",
-      "url": "https://huggingface.co/papers/2612.10781",
+      "id": "6e29ff626537",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "url": "https://huggingface.co/papers/2612.11712",
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Task success is the standard filter for keeping robot demonstrations. Yet successful demonstrations can still make stro…",
+      "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code off…",
+      "score": 28
+    },
+    {
+      "id": "10f303e105bb",
+      "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+      "url": "https://huggingface.co/papers/2612.11880",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "summary": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. Ede…",
+      "score": 11
+    },
+    {
+      "id": "09450028a406",
+      "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+      "url": "https://huggingface.co/papers/2612.09708",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "summary": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly c…",
+      "score": 11
+    },
+    {
+      "id": "d7daf4c283c3",
+      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "url": "https://huggingface.co/papers/2612.12517",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anch…",
+      "score": 8
+    },
+    {
+      "id": "a30df85e7ce7",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "url": "https://huggingface.co/papers/2612.11717",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D r…",
+      "score": 8
+    },
+    {
+      "id": "8d9e7c3584b0",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "url": "https://huggingface.co/papers/2612.11333",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "summary": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving…",
+      "score": 6
+    },
+    {
+      "id": "94a0fe3ab51f",
+      "title": "ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement",
+      "url": "https://huggingface.co/papers/2612.01887",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "To adapt pretrained vision-language-action (VLA) policies to new environments, self-improvement methods train on rollou…",
       "score": 5
     },
     {
-      "id": "6f0568f993aa",
-      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-      "url": "https://huggingface.co/papers/2612.11484",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, …",
+      "id": "b1c799d0752c",
+      "title": "Be Precise: Enriching Pretrained Generators with Structured Attribute Control",
+      "url": "https://huggingface.co/papers/2612.08204",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "Modern generative models increasingly emphasize open-ended control through natural language. Yet, many real-world appli…",
       "score": 4
     },
     {
-      "id": "be43b7aaca91",
-      "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
-      "url": "https://huggingface.co/papers/2612.10511",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while stayi…",
-      "score": 2
-    },
-    {
-      "id": "44d5d461f082",
-      "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
-      "url": "https://huggingface.co/papers/2612.11421",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "In large-scale LLM training, distributed synchronization and concurrent streams obscure what truly limits end-to-end pe…",
-      "score": 2
-    },
-    {
-      "id": "c46679dadf8f",
-      "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
-      "url": "https://huggingface.co/papers/2612.08887",
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "summary": "In-context learning (ICL) enables robot policies to perform unseen tasks from a human demonstration video without task-…",
-      "score": 2
-    },
-    {
-      "id": "453f099661ed",
-      "title": "Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing",
-      "url": "https://huggingface.co/papers/2612.11002",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Inspiration is a catalyst for creativity, as novel ideas often originate from existing sources. However, translating in…",
-      "score": 2
-    },
-    {
-      "id": "5e7de49fcda8",
-      "title": "SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions",
-      "url": "https://huggingface.co/papers/2612.10113",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "summary": "An ophthalmic examination records several 2D modalities, an OCT volume and the en-face image registered to it. Clinicia…",
+      "id": "31dc659a6aaa",
+      "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting",
+      "url": "https://huggingface.co/papers/2612.02194",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Dexterous retargeting requires robot hands to reproduce human manipulation despite differences in hand morphology and c…",
       "score": 1
     },
     {
-      "id": "28448f030422",
-      "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
-      "url": "https://huggingface.co/papers/2612.10013",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "summary": "Robotic reward models provide fine-grained feedback for policy learning by estimating task progress from visual observa…",
+      "id": "a05c891b4878",
+      "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+      "url": "https://huggingface.co/papers/2612.10316",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "summary": "Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (…",
       "score": 1
     },
     {
-      "id": "0c2ddd202c7b",
-      "title": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment",
-      "url": "https://huggingface.co/papers/2612.08354",
+      "id": "f91b2d86a2fc",
+      "title": "Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion",
+      "url": "https://huggingface.co/papers/2612.05042",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "The Platonic Representation Hypothesis holds that the representations of models trained on different modalities converg…",
+      "summary": "Modern creative workflows are inherently layered: editors expect to isolate, replace, insert, or remove a single object…",
       "score": 1
     },
     {
-      "id": "644766a57a32",
-      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "url": "https://huggingface.co/papers/2612.11691",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer l…",
-      "score": 1
-    },
-    {
-      "id": "84ce2cbbedc4",
-      "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models",
-      "url": "https://huggingface.co/papers/2611.40749",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "Generative models have shown promise in constructing interactive world. However, these worlds can appear visually plaus…",
-      "score": 0
-    },
-    {
-      "id": "29d3d5da1a16",
-      "title": "Drawing What Multimodal Models See Reveals What They Miss",
-      "url": "https://huggingface.co/papers/2612.09390",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "summary": "What does a multimodal model miss when it looks at an image? We introduce Visual Self-Interpretation, which uses a unif…",
+      "id": "85845e559251",
+      "title": "GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars",
+      "url": "https://huggingface.co/papers/2611.38753",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "summary": "One-shot animatable head avatar reconstruction aims to reconstruct a 3D head from a single image and animate it under n…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-08T19:17:27.934Z",
+  "fetchedAt": "2026-12-09T04:13:54.911Z",
   "stale": false,
   "error": null
 }
