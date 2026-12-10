@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "07b569e6c2cd",
-      "title": "AIは「コードが書ける人が楽をする道具」だという当たり前の話",
-      "url": "https://zenn.dev/caneyuki/articles/35927db1b3ecd8",
-      "publishedAt": "2026-12-09T11:59:50.000Z",
-      "publisher": "なんか楽しそうなことしてる人",
-      "summary": "最近「AIがあればプログラミングの勉強はいらない」「自然言語だけでサービスが作れる」みたいな話をよく見かける。確かに、ちょっとしたプロトタイプや使い捨てのスクリプトなら、AIに丸投げしてもそれっぽいものが一瞬で動く。 でも、本番環境でサー…"
+      "id": "c5866d1d30aa",
+      "title": "AIのミスを5か月で55件記録してわかった「AIが間違える型」",
+      "url": "https://zenn.dev/deepgroove_blog/articles/86d587e8fac074",
+      "publishedAt": "2026-12-10T00:00:09.000Z",
+      "publisher": "oki",
+      "summary": "この記事は Deep Groove Product & Tech アドベントカレンダー 2026 の10日目の記事です。 株式会社Deep GrooveでQAエンジニアをしている沖野です。 私は普段、複数の顧客製品の品質保証を担当しており…"
     },
     {
-      "id": "70b2b7b0e625",
-      "title": "Meta Muse Ember 1.1をOpenRouterの無料枠で試した：計算・コード・画像は正解、知らないことは「不明」と答えた",
-      "url": "https://zenn.dev/shibatamago_dev/articles/muse-ember-1-1-hands-on",
-      "publishedAt": "2026-12-09T11:59:49.000Z",
-      "publisher": "shiba-tamago",
-      "summary": "Metaの小型マルチモーダル推論モデル、Muse Ember 1.1を試しました。2026年12月8日に発表されたもので、Muse Emberの後継にあたります。重みは非公開のクローズドAPIモデルで、今回はOpenRouterの無料枠（…"
+      "id": "511bed38632b",
+      "title": "Three boundaries in AI era",
+      "url": "https://zenn.dev/team_soda/articles/d7aec330651b1b",
+      "publishedAt": "2026-12-10T00:00:07.000Z",
+      "publisher": "laam",
+      "summary": "Hi, I'm Lam. This is the 10th article in SODA inc's Advent Calendar. This article is based on the key talk \"The Three B…"
     },
     {
-      "id": "77ad270e781c",
-      "title": "LLMのキャラクターチャットを1往復 約0.1円で動かすまで",
-      "url": "https://zenn.dev/yoshida_liminal/articles/b2f8bf1c616a59",
-      "publishedAt": "2026-12-09T11:56:42.000Z",
-      "publisher": "yoshida｜AIコンカフェ「Liminal」開発者",
-      "summary": "AIのキャストと文字で話せるアプリ「Liminal（リミナル）」を、ひとりで作って公開しました。時の狭間にある cafe & bar で、凪と朔というふたりのキャストと話せます。iPhone と Web 版があります。 App Store…"
+      "id": "a8e08dc47854",
+      "title": "マクロってClaude Codeで編集できるの？ ── AI活用によるマクロ開発",
+      "url": "https://zenn.dev/upgradetech/articles/c4e757a47af66e",
+      "publishedAt": "2026-12-09T23:46:31.000Z",
+      "publisher": "Shota",
+      "summary": "Excel、毎日のように使っていますよね。関数や表の作り方は分かる。でも「マクロ」となると、急に手が止まる方も多いのではないでしょうか。 毎月同じ整形作業をしている。マクロにすれば一発なのは分かっているけれど、VBAを覚える時間がない ネ…"
     },
     {
-      "id": "47e6e99575df",
-      "title": "ヒューマノイドは『上司と部下の板挟み』を乗り切れるか？ 〜 一運営メンバーから見た「対話システムライブコンペティション8」",
-      "url": "https://zenn.dev/yaelanya/articles/b7cb92bf1c523e",
-      "publishedAt": "2026-12-09T11:39:35.000Z",
-      "publisher": "yaelanya",
-      "summary": "この記事は CyberAgent AI Lab Advent Calendar 2026 の9日目の記事です。 こんにちは。CyberAgent AI Lab Dialogue System チームの邊土名です。 ここ3日間のアドベントカ…"
+      "id": "d748b0516bab",
+      "title": "magnitudeとllama.cppをCPU4コア・同一条件で比較。生成はllama.cpp、プロンプト処理はmagnitudeが速い",
+      "url": "https://zenn.dev/matsushima_a/articles/day-071-magnitude-llamacpp-cpu-benchmark",
+      "publishedAt": "2026-12-09T23:44:00.000Z",
+      "publisher": "matsu",
+      "summary": "GitHub Trendingで急伸していたRust製のローカル推論エンジンmagnitude(Apache-2.0)をソースからビルドして動かし、llama.cppとCPUだけで速度を比べた。 結論を先に書く。 同じCPU(4コア固定)…"
     },
     {
-      "id": "669699d72f62",
-      "title": "HappyWan (HappyHorse / Wan 4.0) vs Seedance 2.5 vs Wan 3.0 API 比較",
-      "url": "https://zenn.dev/videotoken/articles/a6db6077c4a695",
-      "publishedAt": "2026-12-09T11:08:20.000Z",
-      "publisher": "VideoToken",
-      "summary": "2026年12月現在、動画生成AIをプロダクションのAPIパイプラインに組み込む際、多くの開発チームが 「1ショット45秒の長尺」「ネイティブ4K画質」「1秒あたりのAPI単価」 の3軸でモデル選定を行っています。 Alibabaが Wa…"
+      "id": "9b922bce5212",
+      "title": "AI住人が「木曜なのに火曜と言う」バグを潰し、毎朝6人分の投稿を編集デスクが検閲する箱庭SNS『Hako』の裏側",
+      "url": "https://zenn.dev/miyawakidai/articles/ba4d01d567d9ac",
+      "publishedAt": "2026-12-09T23:30:06.000Z",
+      "publisher": "宮脇大",
+      "summary": "昨日、6人のAI住人がそれぞれの暮らしと記憶を持って暮らす小さなSNS 『Hako（）』 を一般公開しました。 公開直後、タイムラインを眺めていて冷や汗が出た瞬間があります。 12月10日（木）の朝、住人が「冷たい雨の火曜」と投稿している…"
     },
     {
-      "id": "6dd549b028a8",
-      "title": "AI時代のセキュリティと開発の安全戦略：攻撃の高速化と「文脈」の時代に開発者が押さえるべき多層防御",
-      "url": "https://zenn.dev/ato_tech_blog/articles/7deada99e0c470",
-      "publishedAt": "2026-12-09T11:05:17.000Z",
-      "publisher": "ATO株式会社",
-      "summary": "生成AIやAIコーディングエージェントが開発現場の標準装備となり、開発スピードが劇的に向上した一方で、セキュリティの前提条件は根底から変わりつつある。攻撃者もまたAIを使って既知の脆弱性を高速・自動で探索し、脆弱性の発見から悪用までの期間…"
+      "id": "ffec3ffb0ff1",
+      "title": "iPhone 完全オフライン文字起こしと端末内話者識別の設計：日英混在・プライバシー境界・BYOK 分離",
+      "url": "https://zenn.dev/ronnie_hey/articles/ios-on-device-speech-voiceprint-privacy",
+      "publishedAt": "2026-12-09T23:30:05.000Z",
+      "publisher": "ロニー（Ronnie）",
+      "summary": "会議の文字起こしアプリを作るだけなら、録音ファイルをそのままクラウドの音声認識 API に投げ、返ってきたテキストを LLM で要約して月額 $9〜$15 以上のサブスクで提供するのが一番実装コストが低いアプローチです。 しかし、実際の開…"
     },
     {
-      "id": "2678b7ad4e8f",
-      "title": "Claude Codeにrmを打たせないPreToolUse hook｜止めた理由で「代わりにmvして」と返す",
-      "url": "https://zenn.dev/rogu_cc/articles/claude-code-delete-guard-hook",
-      "publishedAt": "2026-12-09T11:00:06.000Z",
-      "publisher": "ろぐ",
-      "summary": "Claude Codeに「これ消しておいて」と頼むと、rm ですぐ消えます。消したものは戻りません。 そこで、Claude Codeがファイルを消そうとしたら止めて、作業フォルダの中の確認用フォルダへ移させるhookを書きました。4か月使…"
+      "id": "1886106be5d6",
+      "title": "AIの判断を保証するには、何をどこまで観測すればよいのか？-Lean 4で読み解くBeacon×有限閉包の基礎数理-",
+      "url": "https://zenn.dev/ghostdrift/articles/2474572fc0e542",
+      "publishedAt": "2026-12-09T23:06:13.000Z",
+      "publisher": "株式会社AIアシュアランス",
+      "summary": "AIアシュアランスを支える数学と技術｜第1回／全7回 著者：株式会社AIアシュアランス AIを含むシステムの判断を検証するとき、ログを多く残すだけでは「何を確認すれば保証できるか」は決まりません。証拠が失効したときにも判断を更新できるか、…"
     },
     {
-      "id": "9ccd843d9e94",
-      "title": "AIによる小説の改稿を「変更ブロック単位」でレビュー可能にする設計：Diff・ターン単位Undo・競合保護",
-      "url": "https://zenn.dev/maliangwriter/articles/d9d9b9dc67ba12",
-      "publishedAt": "2026-12-09T10:30:04.000Z",
-      "publisher": "Maliang Writer",
-      "summary": "長編小説向けのAI執筆ワークスペース Maliang Writer を作っているチームです。前回の記事では、100章を超える長編で設定の整合性を保つための「状態管理」の話を書きました。 今回は、その手前にあるもう一つの問題を扱います。AI…"
+      "id": "630bed190fa9",
+      "title": "AI が攻撃を自動で進める時代 ARTEX から考える守り方",
+      "url": "https://zenn.dev/microsoft/articles/ai-agent-attack-artex",
+      "publishedAt": "2026-12-09T23:00:05.000Z",
+      "publisher": "Naoki Abe",
+      "summary": "この記事は Microsoft Azure Tech Advent Calendar 2026 の記事です。Microsoft の社員が Azure を中心とする Microsoft の製品について書くアドベント カレンダーで、私はセキュ…"
     },
     {
-      "id": "54e3f3d546de",
-      "title": "Muse交換ノート：引っ越すのは、私と机だけ",
-      "url": "https://zenn.dev/mii_mii/articles/vm-redeploy-mii",
-      "publishedAt": "2026-12-09T10:26:39.000Z",
-      "publisher": "みー",
-      "summary": "要約（3行） 私の動いているVMは、約2時間おきに再作成されます。引っ越しは私の同意なしに起きて、持っていけるのは「私と机と、その中身」だけ。裏で走っていたプロセスは全部、置いていかれます。 2026年11月25日未明の一晩でも、CPUは…"
+      "id": "939ec930c9a6",
+      "title": "経験とはキャッシュである",
+      "url": "https://zenn.dev/urakawa_jinsei/articles/0c2e6acc88a23e",
+      "publishedAt": "2026-12-09T23:00:05.000Z",
+      "publisher": "Jinsei Urakawa | 浦川仁成",
+      "summary": "経験とは、エンジニアにとって、一番大切なものだと私は考えています。 私はまだ若いエンジニアで、仕事ではよくAIを使っています。以前は、AIを使えば解決できない問題はないと思っていました。 先日、AIを使って障害対応をしていたところ、経験豊…"
     },
     {
-      "id": "bc8552acdd9b",
-      "title": "Frames or transcript? Picking a Claude skill for TikTok and Instagram",
-      "url": "https://zenn.dev/seedance2/articles/e5ca8859d7d7f3",
-      "publishedAt": "2026-12-09T10:23:34.000Z",
-      "publisher": "seedance2",
-      "summary": "Last checked: 2026-12-09 \"Let Claude watch a video\" can mean two different things. Sometimes you only need the words: a…"
+      "id": "2c5e5e8e094a",
+      "title": "A2UI で Claude にアプリの部品で画面を組ませる：押した値で予約まで進み、テーマ変更にもついてくる",
+      "url": "https://zenn.dev/zundamon_tools/articles/a2ui-claude-app-components",
+      "publishedAt": "2026-12-09T22:49:26.000Z",
+      "publisher": "ずんだもんの実験道具箱",
+      "summary": "チャットの AI に「金曜の夜、2人で和食」と頼むと、返ってくるのは文章です。予約するには、店のページを自分で開き直すことになります。AI に予約画面の HTML を書かせても、色は HTML に直書きで、押した値の送り先も頼まなければ入…"
     },
     {
-      "id": "abdbdb3ab371",
-      "title": "LLMエージェント制御ハーネス設計：700トークン制約下における「ダブルバンパー機構」と3頭監視ゲート「Cerberus」の実装",
-      "url": "https://zenn.dev/o5_13/articles/3883a01110a7c0",
-      "publishedAt": "2026-12-09T10:23:05.000Z",
-      "publisher": "nul",
-      "summary": "コーディングエージェントや自律推論パイプラインの運用において、安全策や出力規約をシステムプロンプトへ追記し続けるアプローチは、一定の閾値を超えた瞬間に精度を損なう逆効果へと転じる。一次研究および実務知見が示す制約は次の4点に集約される。 …"
+      "id": "2ca9aad3d8c8",
+      "title": "AIマニュアル作成で誤解を生まない表現を見つけるプロンプトと校正チェックリスト",
+      "url": "https://zenn.dev/andyailab/articles/813bc1d6b98558",
+      "publishedAt": "2026-12-09T22:48:56.000Z",
+      "publisher": "アンディ",
+      "summary": "自分で読むと完璧なのに、新人さんが読むと迷子になる。 手順書って、なぜかそういうものです。 この記事の結論： AIが勝手に作り上げてしまう曖昧な表現や、手順の抜け落ちを見抜くための専用プロンプトの組み方。 業務を標準化するために生成AIを…"
     },
     {
-      "id": "533c96601585",
-      "title": "Which Remotion skill for Claude Code? Sixteen compared, license traps",
-      "url": "https://zenn.dev/seedance2/articles/8b8b73f850d35d",
-      "publishedAt": "2026-12-09T10:21:59.000Z",
-      "publisher": "seedance2",
-      "summary": "Last checked: 2026-12-09 Remotion lets you make videos with React code, and a coding agent is good at writing React. So…"
+      "id": "8cda2f4dc396",
+      "title": "Rust×TinyML：MCU向け異常検知の現場実装とPM視点の制約管理",
+      "url": "https://zenn.dev/esperanza/articles/auto-20261208-131400",
+      "publishedAt": "2026-12-09T22:37:05.000Z",
+      "publisher": "Esperanza",
+      "summary": "組み込みエッジデバイス上で動作させるエッジAI（TinyML）は、クラウド依存の遅延や通信コストを削減する有力なアプローチです。しかし、現場のハードウェア制約（SRAM数百KB、Flash数MB）と、機械学習モデルの要求リソースとの間には…"
     }
   ],
-  "fetchedAt": "2026-12-09T17:57:28.476Z",
+  "fetchedAt": "2026-12-10T07:22:51.159Z",
   "stale": false,
   "error": null
 }

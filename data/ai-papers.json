@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "de44d2903961",
-      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
-      "url": "https://huggingface.co/papers/2612.11416",
+      "id": "a8e0f8762b29",
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "url": "https://huggingface.co/papers/2612.15097",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM…",
+      "score": 38
+    },
+    {
+      "id": "31365bb66c93",
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "url": "https://huggingface.co/papers/2612.11463",
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in …",
+      "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history …",
+      "score": 37
+    },
+    {
+      "id": "baa52018d55c",
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "url": "https://huggingface.co/papers/2612.15486",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challeng…",
+      "score": 21
+    },
+    {
+      "id": "d280ed6230bc",
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "url": "https://huggingface.co/papers/2612.13254",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of …",
+      "score": 19
+    },
+    {
+      "id": "a5d374aeee30",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "url": "https://huggingface.co/papers/2612.15352",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. Howev…",
+      "score": 11
+    },
+    {
+      "id": "52dc8e3042f8",
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "url": "https://huggingface.co/papers/2612.15485",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects,…",
       "score": 10
     },
     {
-      "id": "5ebc2aa1f337",
-      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
-      "url": "https://huggingface.co/papers/2612.11879",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised…",
-      "score": 9
-    },
-    {
-      "id": "007968b2775b",
-      "title": "A Simple World Action Model",
-      "url": "https://huggingface.co/papers/2612.07966",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setti…",
-      "score": 8
-    },
-    {
-      "id": "048d02ae58bc",
-      "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
-      "url": "https://huggingface.co/papers/2612.13496",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-…",
-      "score": 5
-    },
-    {
-      "id": "f39b9282c864",
-      "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
-      "url": "https://huggingface.co/papers/2612.13564",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "Earth observation archives hold decades of imagery, yet finding where and when a described change occurred remains an o…",
-      "score": 4
-    },
-    {
-      "id": "c09afb34dc67",
-      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
-      "url": "https://huggingface.co/papers/2612.12957",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are …",
-      "score": 2
-    },
-    {
-      "id": "83925dc9f14a",
-      "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
-      "url": "https://huggingface.co/papers/2612.13358",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention t…",
-      "score": 2
-    },
-    {
-      "id": "0cde75c56dc5",
-      "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
-      "url": "https://huggingface.co/papers/2612.10395",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that pres…",
-      "score": 2
-    },
-    {
-      "id": "1cc19734f404",
-      "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
-      "url": "https://huggingface.co/papers/2612.13444",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained…",
+      "id": "6e519e017ec9",
+      "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+      "url": "https://huggingface.co/papers/2612.03679",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing…",
       "score": 1
     },
     {
-      "id": "a3ce00c7dc5f",
-      "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
-      "url": "https://huggingface.co/papers/2612.12068",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which…",
+      "id": "776a51bfe7e4",
+      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+      "url": "https://huggingface.co/papers/2612.15482",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily …",
+      "score": 1
+    },
+    {
+      "id": "d0106ff0eb0b",
+      "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+      "url": "https://huggingface.co/papers/2612.08720",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "summary": "Natural Language Autoencoders (NLAs) translate internal activations into fluent English, yet prior audits show that flu…",
       "score": 0
     },
     {
-      "id": "98c2465fba63",
-      "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2612.11873",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed t…",
-      "score": 0
-    },
-    {
-      "id": "1bc38fc9dc46",
-      "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
-      "url": "https://huggingface.co/papers/2610.37599",
+      "id": "e021c678733a",
+      "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
+      "url": "https://huggingface.co/papers/2611.41415",
       "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "Developing on-device image models requires considering practical user needs, task types and device resource constraints…",
+      "summary": "Perceiving 3D motion in live video calls for point tracking that responds to each frame as it arrives, without waiting …",
+      "score": 0
+    },
+    {
+      "id": "aac30f490591",
+      "title": "How Predictable Is Expert Routing in MoE Models?",
+      "url": "https://huggingface.co/papers/2612.13265",
+      "publishedAt": "2026-12-08T14:26:19.000Z",
+      "summary": "Mixture-of-Experts (MoE) models have pushed the frontier of open language models by scaling parameters without scaling …",
+      "score": 0
+    },
+    {
+      "id": "e0d587380dbc",
+      "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+      "url": "https://huggingface.co/papers/2612.14234",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Vision-language-action (VLA) policies follow instructions reliably on training scenes. However, given a new instruction…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-09T17:57:28.295Z",
+  "fetchedAt": "2026-12-10T07:22:51.054Z",
   "stale": false,
   "error": null
 }
