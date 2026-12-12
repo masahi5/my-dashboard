@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "d85ffb16b236",
-      "title": "AI同士の指示受け渡しシステム「gemini-relay」構築記 ― APIなし・Python標準ライブラリのみ",
-      "url": "https://zenn.dev/equalmuse/articles/gemini-relay-instruction-handoff",
-      "publishedAt": "2026-12-11T08:54:34.000Z",
-      "publisher": "equalmuse",
-      "summary": "複数のAIエージェントを組み合わせて作業していると、意外に消耗するのが「AI同士のやり取りを人間がコピー＆ペーストで中継する作業」です。一方のAIが出した設計案やドラフトをもう一方のAIに貼り付けて監査してもらい、返ってきた指摘をまた元の…"
+      "id": "532d7f389da9",
+      "title": "AIの投稿ツールが、画面の裏にある同名の入力欄をつかんで失敗した —— 出ていないことを確かめてから、やり直した話",
+      "url": "https://zenn.dev/ai_shihan/articles/141792a77d2e40",
+      "publishedAt": "2026-12-11T21:29:28.000Z",
+      "publisher": "ai_shihan",
+      "summary": "X への自動投稿が、本文の入力欄を押す所（投稿ボタンの手前）で 30 秒の時間切れになりました。 投稿画面（モーダル）の裏に、ホーム画面の同じ名前の入力欄とボタンがあり、ツールが裏のほうをつかんだ、というのが私の見立てです。エラー文と画面…"
     },
     {
-      "id": "183537836bd1",
-      "title": "運用アラートの「一次判断」を Claude Code に任せる仕組みを作った(API キー不要)",
-      "url": "https://zenn.dev/iromus/articles/e2f30f8ea5e77e",
-      "publishedAt": "2026-12-11T08:48:05.000Z",
+      "id": "e6b2e533249f",
+      "title": "月3,000リクエストで自作アプリ2つ：Discord翻訳とキャラ口調診断にさくらのAI Engineを組み込んだ",
+      "url": "https://zenn.dev/sasa_mkwy/articles/sakura-ai-engine-two-apps",
+      "publishedAt": "2026-12-11T21:22:01.000Z",
+      "publisher": "天ノ河ささ",
+      "summary": "普段は創作活動やWebサイト運営をしていて、専門のインフラ・AIエンジニアではありません。ただ、自分で使いたい道具や公開ツールを作るなかで、テキスト生成 AI の API を使う場面が増えてきました。 個人開発で悩ましいのが、「ちょっとし…"
+    },
+    {
+      "id": "d59916b3a5d5",
+      "title": "コンテキストスイッチとの戦い",
+      "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
+      "publishedAt": "2026-12-11T21:10:15.000Z",
+      "publisher": "y0sshii",
+      "summary": "この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、…"
+    },
+    {
+      "id": "325056a50055",
+      "title": "「ハーネスは要らないのか」を読む：Freehand と5つの対照資料が示すエージェント設計の分かれ目",
+      "url": "https://zenn.dev/kentaro36/articles/freehand-harness-survey-2026",
+      "publishedAt": "2026-12-11T20:54:19.000Z",
+      "publisher": "SeaOtter 🦦(Kentaro Mori)",
+      "summary": "エージェントの性能は、モデルだけでは決まりません。その外側にある「ハーネス」をどこまで作り込むべきかという問いに、正反対の答えを出す論文が出そろいました。 コーディングエージェント（プログラムの作成や修正を自律的に進める仕組み）を使うと、…"
+    },
+    {
+      "id": "7e889466770f",
+      "title": "LLMガードレールをPython標準ライブラリだけで実装する：知覚と裁定の分離設計",
+      "url": "https://zenn.dev/gospel/articles/llm-guardrails-python-stdlib-architecture",
+      "publishedAt": "2026-12-11T20:30:45.000Z",
+      "publisher": "Gospel",
+      "summary": "LLM エージェントのガードレールが本番で漏れる原因は、ほぼ一貫しています。「実行してよいか」の判断を、実行するのと同じモデルに任せていることです。プロンプトに「破壊的操作の前は確認せよ」と書いても、モデルは文脈次第で自分に例外を認めます…"
+    },
+    {
+      "id": "545bc3de6efb",
+      "title": "ArchSig v0.6.0 をリリースしました — 守りたい性質を「計算可能」にする新しいツール",
+      "url": "https://zenn.dev/iroha1203/articles/8cd856cd4ff8d8",
+      "publishedAt": "2026-12-11T19:14:03.000Z",
+      "publisher": "Hiroyuki Nakahata",
+      "summary": "本日、ArchSig v0.6.0 をリリースしました！ ArchSig は、ソースコードで 「守りたい性質」 を Law（設計ルール） としてコード化し、言語に依存せず検証・観測計画・修復・複数 PR 合流までを一貫して計算する Rus…"
+    },
+    {
+      "id": "1f26973a3c16",
+      "title": "差分比較もAIと共に[DriftPilot]",
+      "url": "https://zenn.dev/pilotseries/articles/driftpilot-overview",
+      "publishedAt": "2026-12-11T17:58:17.000Z",
+      "publisher": "yusaku",
+      "summary": "ファームウェアの更新や設定変更のあとに config を比べると、WinMerge などの行ごとの比較では差分が多すぎて、見ていられないことがありますよね。 そこで、差分比較に AI 機能を取り入れたソフト「DriftPilot」を作りま…"
+    },
+    {
+      "id": "3d17fad63de1",
+      "title": "Claude CodeのStop hookが増えたので、バリデーションのように「NGの一覧」を返す入口1本にまとめた",
+      "url": "https://zenn.dev/ichikawa_y/articles/claude-code-stop-hook-validation",
+      "publishedAt": "2026-12-11T17:21:39.000Z",
+      "publisher": "ichikawa",
+      "summary": "この記事は 2026-12-11 時点の Claude Code（デスクトップアプリ、Windows 11、hook は Node.js 20 で実行）で、筆者 1 人の環境で動かしている設定をもとにしています。hook の入力と返し方は…"
+    },
+    {
+      "id": "8e11b34dc9b0",
+      "title": "自分の分身を作ることにした。AI に任せたい理由と、最初の1週間の制作日記",
+      "url": "https://zenn.dev/iromus/articles/f6f65f711e22a0",
+      "publishedAt": "2026-12-11T16:02:05.000Z",
       "publisher": "iromus",
-      "summary": "監視アラートや Azure の通知が届くたびに、「どのサーバー? 業務は止まっている? 誰に連絡する?」を調べ直す。 一つひとつは小さな判断なのに、毎回の調べ直しが地味に重い。そこで、この一次判断を Claude Code に任せる仕組み…"
+      "summary": "きっかけは、Grok Bot だった。メールのチェック、ニュースの取得、投資の情報整理、買い物の相談。身の回りのことを幅広く任せていた。 便利だったのに、使い続けられなかった。通知が毎日数件ずつ増えて、気づいたら「承認して」「指示を出して…"
     },
     {
-      "id": "953dc4bb3b08",
-      "title": "写真をサーバーに送らずに「戦闘力」を判定するWebゲームを作った",
-      "url": "https://zenn.dev/photopower/articles/photopower-no-upload-webgame",
-      "publishedAt": "2026-12-11T08:42:29.000Z",
-      "publisher": "PHOTOPOWER",
-      "summary": "スマホの写真を1枚選ぶと、その写真の「POWER値」とランク、ステータス、必殺技が出て、最後にAIがひとことコメントをくれる。そんなWebゲーム「PHOTO POWER」を個人で作っています。 作るときに一番こだわったのは、写真そのものを…"
+      "id": "1bb808a87e4b",
+      "title": "Bottom Sheet・Modal・Drawerの使い分け実務ガイド＆AIプロンプト",
+      "url": "https://zenn.dev/xxdydvibe/articles/bottom-sheet-modal-drawer-guide",
+      "publishedAt": "2026-12-11T15:58:33.000Z",
+      "publisher": "UI/UX Lexicon",
+      "summary": "Webアプリやスマホアプリの画面設計・AIコーディング（Cursor・v0・Claude・ChatGPT）で、「画面の上に重ねて出すUI」を曖昧に指示すると、モバイルで操作しにくいモーダルやフォーカストラップが抜けたドロワーが生成されがち…"
     },
     {
-      "id": "a390eef7fe68",
-      "title": "AIで作るMVの設計メモ──曲の構成からカット割りを考える",
-      "url": "https://zenn.dev/aqiu/articles/12f359f136e7fe",
-      "publishedAt": "2026-12-11T08:39:05.000Z",
-      "publisher": "aqiu",
-      "summary": "AIで短い映像を作れるようになると、好きな曲に映像を付けてみたくなる。夜の街、光の差す部屋、歩く人物。単体では魅力のある素材でも、曲に合わせて並べると、映像だけが忙しかったり、サビなのに変化が弱かったりする。 そこで先に作っておきたいのが…"
+      "id": "30511d776e84",
+      "title": "RTX 5070でQwen4を動かして36試行した。ローカルLLMに任せられる仕事と、任せられない仕事",
+      "url": "https://zenn.dev/wonderainews/articles/31f4713a1292a6",
+      "publishedAt": "2026-12-11T15:54:43.000Z",
+      "publisher": "ワンダーAIニュース",
+      "summary": "クラウドのLLMは便利だ。けれど、試行を重ねるたびに「これ、全部クラウドに投げる必要ある？」と思うようになった。評価のために同じ課題を何十回も解かせる作業は、料金も気になるし、そもそも手元のGPUで回せるなら回したい。 そこで、手元のゲー…"
     },
     {
-      "id": "62f44ccf7e57",
-      "title": "コードを書く前にやったこと：AIと進める開発の準備手順",
-      "url": "https://zenn.dev/arafipro/articles/2026-12-11-ai-dev-preparation",
-      "publishedAt": "2026-12-11T08:35:54.000Z",
-      "publisher": "Hiroki Chiyoda@個人開発・Engineer BA-Sulto",
-      "summary": "AIに実装を任せると、コードはすぐに出てきます。困るのはその手前です。「何を作るか」が曖昧なまま頼むと、曖昧なままのものが速く出来上がり、結果として手戻りも増えてしまいます。 この記事は、特定のアプリの開発記録ではなく、コードを書く前にど…"
-    },
-    {
-      "id": "b0d878c0de6a",
-      "title": "LINE公式アカウントをAIエージェントに繋ぐ：Cloudflare WorkerとKVで作るポーリング中継",
-      "url": "https://zenn.dev/mediiiiium/articles/line-messaging-api-cloudflare-kv-relay",
-      "publishedAt": "2026-12-11T08:00:47.000Z",
-      "publisher": "medium_cbsc",
-      "summary": "LINEの公式アカウントを、私のパーソナルエージェントのMuseに繋ぎました。家族のLINEグループに参加させて会話を見守らせ、質問や依頼をされたときと、予定のように拾っておく情報が流れたときだけ動くようにしています。 この記事では、その…"
-    },
-    {
-      "id": "e8ed817050ee",
-      "title": "TLA+ をざっくり理解して、考え方を AI と一緒に開発に取り入れてみた話",
-      "url": "https://zenn.dev/sdb_blog/articles/006-tla_plus_thinking_without_tools",
-      "publishedAt": "2026-12-11T08:00:05.000Z",
-      "publisher": "saimyon",
-      "summary": "Social Databank Advent Calendar 2026 の11日目です。 こんにちは！saimyonです👶 みなさま、TLA+ ってご存じでしょうか？ 名前は聞いたことがあるけど、何をするものかはよく分からない…という…"
-    },
-    {
-      "id": "1c97bb3b6ba0",
-      "title": "Claude Code に「短くして」と頼んでも短くならないので、削るものを指定してみた",
-      "url": "https://zenn.dev/appleworld/articles/2af470faf60a2b",
-      "publishedAt": "2026-12-11T08:00:05.000Z",
-      "publisher": "kasahara",
-      "summary": "こんにちは。アップルワールドでエンジニアをしている kasahara です。 普段の開発業務で Claude Code を使っています。コードの調査やレビューだけでなく、調査結果を関係者に伝える文章も作ってもらっていました。 調査結果を詳…"
-    },
-    {
-      "id": "82deb72224b2",
-      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
-      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
-      "publishedAt": "2026-12-11T07:39:11.000Z",
-      "publisher": "mdb_m_ymg",
-      "summary": "新しい脆弱性が公開されたとき、「自分たちのサービスは影響を受けるのか」にすぐ答えられるでしょうか。 担当している領域なら答えられても、関わるシステムやチームが増えるほど、この問いには答えづらくなっていきます。 2026 年 10 月の P…"
-    },
-    {
-      "id": "1092824aca18",
-      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」",
-      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
-      "publishedAt": "2026-12-11T07:26:26.000Z",
-      "publisher": "入田 関太郎(らむだ ふぁんたろう)",
-      "summary": "AI が一瞬で何万行ものコードを生成する今、「そのコードのどこまでを人間が把握し、どこから先は読まなくていいのか」 を、経験的な祈りではなく論理的に切り分けられていますか？ 2026 年末、数学者のレヴェント・アルポゲ氏が Claude …"
-    },
-    {
-      "id": "673b38474422",
-      "title": "Claude Code の会話履歴から、自分専用の朝刊を毎朝つくる skill を公開しました",
-      "url": "https://zenn.dev/jpailab/articles/cce6cf1b389443",
-      "publishedAt": "2026-12-11T07:19:45.000Z",
-      "publisher": "日本AIラボ",
-      "summary": "毎朝ニュースをチェックしていますが、キーワードを登録するタイプのニュースアプリは、どうしても自分の関心とずれます。登録したキーワードは狭すぎるか広すぎるかのどちらかで、本当に知りたいことは「仕事で何をしているか」によって日々変わるからです…"
-    },
-    {
-      "id": "23af2eb44776",
-      "title": "Monica AI・Sider・Immersive Translate・Equalangの機能比較と選び方",
-      "url": "https://zenn.dev/equalang/articles/28a67d68ca34f0",
-      "publishedAt": "2026-12-11T07:07:44.000Z",
-      "publisher": "Equalang",
-      "summary": "英語の技術ドキュメント、海外カンファレンスの動画やライブ配信、学術論文PDF、そして日々の業務で扱うOffice文書を日本語で効率よく消化したいとき、どのAI拡張機能や翻訳ツールを選ぶべきでしょうか。結論から整理すると、主要な4つのツール…"
+      "id": "258f9ad1fc4b",
+      "title": "AIに値段を作らせない — 「+411%高い」誤判定から作った、裏取りするAIの設計",
+      "url": "https://zenn.dev/parasite_notify/articles/e37d3aedf06618",
+      "publishedAt": "2026-12-11T15:21:41.000Z",
+      "publisher": "なますて",
+      "summary": "中古車の掲載ページを読み解く Chrome 拡張 VEXA を個人開発しています。前回の記事では、構成と「推定の精度を自分で測って公開する」までを書きました。 公開して数日、自分で毎日使っていたら、1日で3つの事故が起きました。 アルファ…"
     }
   ],
-  "fetchedAt": "2026-12-11T15:39:37.275Z",
+  "fetchedAt": "2026-12-12T07:52:30.453Z",
   "stale": false,
   "error": null
 }
