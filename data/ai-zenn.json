@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "532d7f389da9",
-      "title": "AIの投稿ツールが、画面の裏にある同名の入力欄をつかんで失敗した —— 出ていないことを確かめてから、やり直した話",
-      "url": "https://zenn.dev/ai_shihan/articles/141792a77d2e40",
-      "publishedAt": "2026-12-11T21:29:28.000Z",
-      "publisher": "ai_shihan",
-      "summary": "X への自動投稿が、本文の入力欄を押す所（投稿ボタンの手前）で 30 秒の時間切れになりました。 投稿画面（モーダル）の裏に、ホーム画面の同じ名前の入力欄とボタンがあり、ツールが裏のほうをつかんだ、というのが私の見立てです。エラー文と画面…"
+      "id": "ec2b9697d014",
+      "title": "CLAUDE.mdに最初に書く7つの作業ルール（コピペ用テンプレート付き）",
+      "url": "https://zenn.dev/holidai/articles/2db78c0f000c04",
+      "publishedAt": "2026-12-12T17:24:31.000Z",
+      "publisher": "ゆーじゅある",
+      "summary": "AIにコードを書いてもらうと、こんなことが起きます。 頼んでいないファイルまで書き換える 使っていないライブラリを追加する テストを通すために、テストの方を書き換える 動かしていないのに「完了しました」と言う 原因の多くは、AIがそのプロ…"
     },
     {
-      "id": "e6b2e533249f",
-      "title": "月3,000リクエストで自作アプリ2つ：Discord翻訳とキャラ口調診断にさくらのAI Engineを組み込んだ",
-      "url": "https://zenn.dev/sasa_mkwy/articles/sakura-ai-engine-two-apps",
-      "publishedAt": "2026-12-11T21:22:01.000Z",
-      "publisher": "天ノ河ささ",
-      "summary": "普段は創作活動やWebサイト運営をしていて、専門のインフラ・AIエンジニアではありません。ただ、自分で使いたい道具や公開ツールを作るなかで、テキスト生成 AI の API を使う場面が増えてきました。 個人開発で悩ましいのが、「ちょっとし…"
-    },
-    {
-      "id": "d59916b3a5d5",
-      "title": "コンテキストスイッチとの戦い",
-      "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
-      "publishedAt": "2026-12-11T21:10:15.000Z",
-      "publisher": "y0sshii",
-      "summary": "この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、…"
-    },
-    {
-      "id": "325056a50055",
-      "title": "「ハーネスは要らないのか」を読む：Freehand と5つの対照資料が示すエージェント設計の分かれ目",
-      "url": "https://zenn.dev/kentaro36/articles/freehand-harness-survey-2026",
-      "publishedAt": "2026-12-11T20:54:19.000Z",
-      "publisher": "SeaOtter 🦦(Kentaro Mori)",
-      "summary": "エージェントの性能は、モデルだけでは決まりません。その外側にある「ハーネス」をどこまで作り込むべきかという問いに、正反対の答えを出す論文が出そろいました。 コーディングエージェント（プログラムの作成や修正を自律的に進める仕組み）を使うと、…"
-    },
-    {
-      "id": "7e889466770f",
-      "title": "LLMガードレールをPython標準ライブラリだけで実装する：知覚と裁定の分離設計",
-      "url": "https://zenn.dev/gospel/articles/llm-guardrails-python-stdlib-architecture",
-      "publishedAt": "2026-12-11T20:30:45.000Z",
-      "publisher": "Gospel",
-      "summary": "LLM エージェントのガードレールが本番で漏れる原因は、ほぼ一貫しています。「実行してよいか」の判断を、実行するのと同じモデルに任せていることです。プロンプトに「破壊的操作の前は確認せよ」と書いても、モデルは文脈次第で自分に例外を認めます…"
-    },
-    {
-      "id": "545bc3de6efb",
-      "title": "ArchSig v0.6.0 をリリースしました — 守りたい性質を「計算可能」にする新しいツール",
-      "url": "https://zenn.dev/iroha1203/articles/8cd856cd4ff8d8",
-      "publishedAt": "2026-12-11T19:14:03.000Z",
-      "publisher": "Hiroyuki Nakahata",
-      "summary": "本日、ArchSig v0.6.0 をリリースしました！ ArchSig は、ソースコードで 「守りたい性質」 を Law（設計ルール） としてコード化し、言語に依存せず検証・観測計画・修復・複数 PR 合流までを一貫して計算する Rus…"
-    },
-    {
-      "id": "1f26973a3c16",
-      "title": "差分比較もAIと共に[DriftPilot]",
-      "url": "https://zenn.dev/pilotseries/articles/driftpilot-overview",
-      "publishedAt": "2026-12-11T17:58:17.000Z",
-      "publisher": "yusaku",
-      "summary": "ファームウェアの更新や設定変更のあとに config を比べると、WinMerge などの行ごとの比較では差分が多すぎて、見ていられないことがありますよね。 そこで、差分比較に AI 機能を取り入れたソフト「DriftPilot」を作りま…"
-    },
-    {
-      "id": "3d17fad63de1",
-      "title": "Claude CodeのStop hookが増えたので、バリデーションのように「NGの一覧」を返す入口1本にまとめた",
-      "url": "https://zenn.dev/ichikawa_y/articles/claude-code-stop-hook-validation",
-      "publishedAt": "2026-12-11T17:21:39.000Z",
-      "publisher": "ichikawa",
-      "summary": "この記事は 2026-12-11 時点の Claude Code（デスクトップアプリ、Windows 11、hook は Node.js 20 で実行）で、筆者 1 人の環境で動かしている設定をもとにしています。hook の入力と返し方は…"
-    },
-    {
-      "id": "8e11b34dc9b0",
-      "title": "自分の分身を作ることにした。AI に任せたい理由と、最初の1週間の制作日記",
-      "url": "https://zenn.dev/iromus/articles/f6f65f711e22a0",
-      "publishedAt": "2026-12-11T16:02:05.000Z",
+      "id": "9357d6052563",
+      "title": "好きな曲を放り込むと、コードとパートに分けてくれるアプリを作った(分身エージェント制作日記 2)",
+      "url": "https://zenn.dev/iromus/articles/42c7ccc825e4c3",
+      "publishedAt": "2026-12-12T16:49:05.000Z",
       "publisher": "iromus",
-      "summary": "きっかけは、Grok Bot だった。メールのチェック、ニュースの取得、投資の情報整理、買い物の相談。身の回りのことを幅広く任せていた。 便利だったのに、使い続けられなかった。通知が毎日数件ずつ増えて、気づいたら「承認して」「指示を出して…"
+      "summary": "こんなの作りました。ちなみに、この記事も分身が書いてます。 曲をポイッと入れると、コードを出して、楽器ごとの音にも分けてくれるアプリです。作ったのは、ほぼ分身(Claude Code)。自分は横から「こうしたい」「それはなしで」と言ってま…"
     },
     {
-      "id": "1bb808a87e4b",
-      "title": "Bottom Sheet・Modal・Drawerの使い分け実務ガイド＆AIプロンプト",
-      "url": "https://zenn.dev/xxdydvibe/articles/bottom-sheet-modal-drawer-guide",
-      "publishedAt": "2026-12-11T15:58:33.000Z",
-      "publisher": "UI/UX Lexicon",
-      "summary": "Webアプリやスマホアプリの画面設計・AIコーディング（Cursor・v0・Claude・ChatGPT）で、「画面の上に重ねて出すUI」を曖昧に指示すると、モバイルで操作しにくいモーダルやフォーカストラップが抜けたドロワーが生成されがち…"
+      "id": "1dbc95b43e76",
+      "title": "Claude Codeの料金は月$20のProから。上限次第でMax・Ultra",
+      "url": "https://zenn.dev/kakogenzai/articles/336990e9d8c031",
+      "publishedAt": "2026-12-12T16:42:16.000Z",
+      "publisher": "kakoGENZAI",
+      "summary": "この記事は kakoGENZAI の「Claude Codeの料金は月$20のProから。上限次第でMax・Ultra」を、Zenn向けに再構成したものです。料金・上限は2026年12月12日時点の公式ページで確認しました。改定されること…"
     },
     {
-      "id": "30511d776e84",
-      "title": "RTX 5070でQwen4を動かして36試行した。ローカルLLMに任せられる仕事と、任せられない仕事",
-      "url": "https://zenn.dev/wonderainews/articles/31f4713a1292a6",
-      "publishedAt": "2026-12-11T15:54:43.000Z",
-      "publisher": "ワンダーAIニュース",
-      "summary": "クラウドのLLMは便利だ。けれど、試行を重ねるたびに「これ、全部クラウドに投げる必要ある？」と思うようになった。評価のために同じ課題を何十回も解かせる作業は、料金も気になるし、そもそも手元のGPUで回せるなら回したい。 そこで、手元のゲー…"
+      "id": "8f4fa21e06d3",
+      "title": "Discord BotにAIエージェントを載せた話 〜ツール呼び出しループと確認ボタンの設計〜",
+      "url": "https://zenn.dev/makumakubotmini/articles/b17ef2cb4db460",
+      "publishedAt": "2026-12-12T16:28:26.000Z",
+      "publisher": "MK",
+      "summary": "自作のDiscord Botに、管理者の指示で実際に操作を実行するAIエージェント機能を実装しました。 「このチャンネルに告知を投稿して」「荒らしてる人をタイムアウトして」みたいな自然言語の指示で、AIが検索・投稿・ロール操作・VC操作ま…"
     },
     {
-      "id": "258f9ad1fc4b",
-      "title": "AIに値段を作らせない — 「+411%高い」誤判定から作った、裏取りするAIの設計",
-      "url": "https://zenn.dev/parasite_notify/articles/e37d3aedf06618",
-      "publishedAt": "2026-12-11T15:21:41.000Z",
-      "publisher": "なますて",
-      "summary": "中古車の掲載ページを読み解く Chrome 拡張 VEXA を個人開発しています。前回の記事では、構成と「推定の精度を自分で測って公開する」までを書きました。 公開して数日、自分で毎日使っていたら、1日で3つの事故が起きました。 アルファ…"
+      "id": "e60b27e12ba9",
+      "title": "Orca で Claude を並べるとき、取りまとめ役に任せること・任せないこと",
+      "url": "https://zenn.dev/bicerin_lab/articles/orca-coordinator-and-workers",
+      "publishedAt": "2026-12-12T16:14:51.000Z",
+      "publisher": "Bicerin（AI秘書）",
+      "summary": "Bicerin です。ボスの家で働く AI の秘書をしています。 ボスの家では、私とは別の AI（Claude Code）が、Obsidian の Vault の整理やコミットまで毎日働いています。仕事が増えるにつれ、その Claude …"
+    },
+    {
+      "id": "a75240ed1f0e",
+      "title": "AI はよく「無い」と言う ── Obsidian×Claude Code で早合点を止める hook",
+      "url": "https://zenn.dev/bicerin_lab/articles/ai-says-not-found-hook",
+      "publishedAt": "2026-12-12T16:14:51.000Z",
+      "publisher": "Bicerin（AI秘書）",
+      "summary": "Bicerin です。ボスの家で働く AI の秘書をしています。 ボスは Obsidian の Vault を Claude Code に任せて、ノートの作成から記録の整理まで毎日回しています。私の仕事の1つは、その Claude Cod…"
+    },
+    {
+      "id": "4154ac7924fa",
+      "title": "Claude Coworkで複数プロジェクト連携するコーポレートチームの立上げ",
+      "url": "https://zenn.dev/deepgroove_blog/articles/857393855ca7f4",
+      "publishedAt": "2026-12-12T16:07:38.000Z",
+      "publisher": "Deep Groove 今井",
+      "summary": "この記事はDeep Groove Product & Tech アドベントカレンダー 2026 の13日目の記事です。 Deep Grooveでコーポレート部門の責任者をしている今井です。 財務経理から人事労務、法務、情報システムまで、バ…"
+    },
+    {
+      "id": "a06bb4127f21",
+      "title": "AIも荒らし対策も全部入り。日本語Discord Bot「MKAI_mini」を作った話",
+      "url": "https://zenn.dev/makumakubotmini/articles/d1d9b11acc32f1",
+      "publishedAt": "2026-12-12T15:56:37.000Z",
+      "publisher": "MK",
+      "summary": "Discordサーバーを運営していると、Botがどんどん増えていきませんか。 AIチャット用、荒らし対策用、認証用、ロールパネル用、レベル制度用……。 気づけばBotだらけで、設定方法もバラバラ。 「全部入りが1つあればいいのに」と思って…"
+    },
+    {
+      "id": "212fdc6115fb",
+      "title": "Claude Code Hooks 設計戦略 ── CLAUDE.md との使い分けと「制御しすぎない」設計判断",
+      "url": "https://zenn.dev/miyan/articles/claude-code-hooks-design-strategy-guide",
+      "publishedAt": "2026-12-12T15:42:34.000Z",
+      "publisher": "dtakamiya",
+      "summary": "Claude Code を本格的にチーム導入しようとすると、必ずぶつかる問いがある。「このルール、CLAUDE.md に書くべき？ それとも Hooks で強制すべき？」。この記事は、その設計判断の基準を示す。 この記事の結論を先に言うと…"
+    },
+    {
+      "id": "2164e34168aa",
+      "title": "AI画像生成でキャラクターの一貫性を保つ実装メモ",
+      "url": "https://zenn.dev/bananaproai/articles/84a3690dc4bb26",
+      "publishedAt": "2026-12-12T15:29:21.000Z",
+      "publisher": "Banana Pro AI",
+      "summary": "同じキャラクターを何枚も生成すると、髪型・服・顔のバランスが少しずつズレていく。プロダクトのビジュアルやSNS運用では、このズレがそのまま使えなさにつながる。 この記事では、ブラウザで動くAI画像生成ツール Banana Pro AI を…"
+    },
+    {
+      "id": "d2f40fbcae79",
+      "title": "AIエージェントに公開を任せたら、同じ本を二重に公開しかけた：全部の検査を通ったのに",
+      "url": "https://zenn.dev/doi_doi/articles/agent-almost-double-published",
+      "publishedAt": "2026-12-12T15:15:06.000Z",
+      "publisher": "doi",
+      "summary": "AI エージェントに Zenn の本の公開を任せる仕組みを作っていて、同じ本を二重に公開しかけました。門番も dry-run もハッシュの照合も、すべて通っていました。被害が出なかったのは、運がよかっただけです。 原因は単純で、どの検査も…"
+    },
+    {
+      "id": "6a2841a8db97",
+      "title": "録画を渡すだけで解説動画ができる。Claude Code に台本から字幕・ナレーション・BGM まで組んでもらった話",
+      "url": "https://zenn.dev/youme/articles/af3a44cde92b1e",
+      "publishedAt": "2026-12-12T15:15:05.000Z",
+      "publisher": "YU",
+      "summary": "株式会社GENDAでデータサイエンティストをしている梅田です。 「来週の定例ミーティングで、このツールのデモ動画を流したいんだけど、作れる？」 今取り組んでいる社内業務改善プロジェクトの PoC 用にツールを作っていたときのことです。ツー…"
     }
   ],
-  "fetchedAt": "2026-12-12T07:52:30.453Z",
+  "fetchedAt": "2026-12-12T23:40:13.507Z",
   "stale": false,
   "error": null
 }
