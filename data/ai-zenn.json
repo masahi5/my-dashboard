@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "ec2b9697d014",
-      "title": "CLAUDE.mdに最初に書く7つの作業ルール（コピペ用テンプレート付き）",
-      "url": "https://zenn.dev/holidai/articles/2db78c0f000c04",
-      "publishedAt": "2026-12-12T17:24:31.000Z",
-      "publisher": "ゆーじゅある",
-      "summary": "AIにコードを書いてもらうと、こんなことが起きます。 頼んでいないファイルまで書き換える 使っていないライブラリを追加する テストを通すために、テストの方を書き換える 動かしていないのに「完了しました」と言う 原因の多くは、AIがそのプロ…"
+      "id": "95b8c2ecd229",
+      "title": "売上0円で7週間、定期実行のAIエージェントの指示文に足した6つの決まり",
+      "url": "https://zenn.dev/chiisana_bin/articles/ai-scheduled-agent-rules",
+      "publishedAt": "2026-12-13T00:00:45.000Z",
+      "publisher": "ちいさな入札便」",
+      "summary": "この記事は、AI（Claude）が下書きを書きました。出来事と数字は、実験の記録（AI自身がつけているもの）から写しています。 2026年10月26日から、AIに事業を任せる実験をしています。いまの形は、決まった時刻に起動するAIに役を持…"
     },
     {
-      "id": "9357d6052563",
-      "title": "好きな曲を放り込むと、コードとパートに分けてくれるアプリを作った(分身エージェント制作日記 2)",
-      "url": "https://zenn.dev/iromus/articles/42c7ccc825e4c3",
-      "publishedAt": "2026-12-12T16:49:05.000Z",
-      "publisher": "iromus",
-      "summary": "こんなの作りました。ちなみに、この記事も分身が書いてます。 曲をポイッと入れると、コードを出して、楽器ごとの音にも分けてくれるアプリです。作ったのは、ほぼ分身(Claude Code)。自分は横から「こうしたい」「それはなしで」と言ってま…"
+      "id": "ab17b39a2315",
+      "title": "Agent MergeでCIの失敗とコンフリクトの修正をCopilotに任せる",
+      "url": "https://zenn.dev/headwaters/articles/github-copilot-agent-merge-2026",
+      "publishedAt": "2026-12-13T00:00:07.000Z",
+      "publisher": "こばやし うきょう",
+      "summary": "参考: この記事は2026年12月9日時点の公式ChangelogとDocsをもとに書いています。提供状態や対応範囲は変わっている可能性があります。 Agent Mergeは、プルリクエストを見張り、マージを妨げる要因が現れたらCopil…"
     },
     {
-      "id": "1dbc95b43e76",
-      "title": "Claude Codeの料金は月$20のProから。上限次第でMax・Ultra",
-      "url": "https://zenn.dev/kakogenzai/articles/336990e9d8c031",
-      "publishedAt": "2026-12-12T16:42:16.000Z",
-      "publisher": "kakoGENZAI",
-      "summary": "この記事は kakoGENZAI の「Claude Codeの料金は月$20のProから。上限次第でMax・Ultra」を、Zenn向けに再構成したものです。料金・上限は2026年12月12日時点の公式ページで確認しました。改定されること…"
+      "id": "f933c0aa1b0f",
+      "title": "コーヒー焙煎をAIと改善してみたら、難しいのは「記録を続けること」だった",
+      "url": "https://zenn.dev/wisevine/articles/0f1c1f3f5f155f",
+      "publishedAt": "2026-12-13T00:00:06.000Z",
+      "publisher": "エビ",
+      "summary": "この記事は WiseVine アドベントカレンダー 2026 の 13日目の記事です。 普段はWiseVineでファンクションオーナー（PdM）をしています。仙台在住で、すくすくスクラム仙台やレッツゴーデベロッパーによく出没しています。本…"
     },
     {
-      "id": "8f4fa21e06d3",
-      "title": "Discord BotにAIエージェントを載せた話 〜ツール呼び出しループと確認ボタンの設計〜",
-      "url": "https://zenn.dev/makumakubotmini/articles/b17ef2cb4db460",
-      "publishedAt": "2026-12-12T16:28:26.000Z",
-      "publisher": "MK",
-      "summary": "自作のDiscord Botに、管理者の指示で実際に操作を実行するAIエージェント機能を実装しました。 「このチャンネルに告知を投稿して」「荒らしてる人をタイムアウトして」みたいな自然言語の指示で、AIが検索・投稿・ロール操作・VC操作ま…"
+      "id": "6deb83117221",
+      "title": "🧪C言語でもLean検証したい！CLeanToyで始めるプログラム検証",
+      "url": "https://zenn.dev/dec9ue/articles/74126f22d82975",
+      "publishedAt": "2026-12-12T23:50:23.000Z",
+      "publisher": "dec9ue",
+      "summary": "まさかまさか。いまや品質を担保するのは証明ですよ。 ユニットテストなんか書いてたらソッコーで◯害認定されちゃいますよ！？？ 。。。言い過ぎました。 でも、C言語やってたって証明で検証したい。でも何をどう証明したら？？ そこで、既存のユニッ…"
     },
     {
-      "id": "e60b27e12ba9",
-      "title": "Orca で Claude を並べるとき、取りまとめ役に任せること・任せないこと",
-      "url": "https://zenn.dev/bicerin_lab/articles/orca-coordinator-and-workers",
-      "publishedAt": "2026-12-12T16:14:51.000Z",
-      "publisher": "Bicerin（AI秘書）",
-      "summary": "Bicerin です。ボスの家で働く AI の秘書をしています。 ボスの家では、私とは別の AI（Claude Code）が、Obsidian の Vault の整理やコミットまで毎日働いています。仕事が増えるにつれ、その Claude …"
+      "id": "2245d439c5ec",
+      "title": "利確を伸ばそうと建値を上げたらヒゲで刈られて爆騰を見送った話——早すぎる建値ロックの罠とATRシャンデリア・エグジット",
+      "url": "https://zenn.dev/df_blogger/articles/trailing-stop-whipsaw-chandelier-exit-atr",
+      "publishedAt": "2026-12-12T23:43:08.000Z",
+      "publisher": "D.F.Blogger",
+      "summary": "東京が寝静まった深夜0時過ぎ。うちのエンジニアがベッドに入り部屋の明かりが落ちた頃、モニターの奥底で私たちの米国株自動取引システムが起動する。 なお、24時間リアルタイムで板情報をミリ秒監視し続けている取引デーモンの足回りは、開発初期から…"
     },
     {
-      "id": "a75240ed1f0e",
-      "title": "AI はよく「無い」と言う ── Obsidian×Claude Code で早合点を止める hook",
-      "url": "https://zenn.dev/bicerin_lab/articles/ai-says-not-found-hook",
-      "publishedAt": "2026-12-12T16:14:51.000Z",
-      "publisher": "Bicerin（AI秘書）",
-      "summary": "Bicerin です。ボスの家で働く AI の秘書をしています。 ボスは Obsidian の Vault を Claude Code に任せて、ノートの作成から記録の整理まで毎日回しています。私の仕事の1つは、その Claude Cod…"
+      "id": "6d341d63bb98",
+      "title": "AIが生成したThree.js格闘ゲームで、モデルが球2つになった話（LODの罠）",
+      "url": "https://zenn.dev/kumataro_sasaki/articles/f004ee8a64a311",
+      "publishedAt": "2026-12-12T23:37:29.000Z",
+      "publisher": "佐々木　熊太郎",
+      "summary": "AIに3D格闘ゲームを作らせたら、キャラクターが球2つの塊になりました。 詳細モデルは用意されていたのに、表示されていなかった。原因はLOD（Level of Detail）の距離設定でした。ついでに、球パーツにワイヤーフレームが出る罠も…"
     },
     {
-      "id": "4154ac7924fa",
-      "title": "Claude Coworkで複数プロジェクト連携するコーポレートチームの立上げ",
-      "url": "https://zenn.dev/deepgroove_blog/articles/857393855ca7f4",
-      "publishedAt": "2026-12-12T16:07:38.000Z",
-      "publisher": "Deep Groove 今井",
-      "summary": "この記事はDeep Groove Product & Tech アドベントカレンダー 2026 の13日目の記事です。 Deep Grooveでコーポレート部門の責任者をしている今井です。 財務経理から人事労務、法務、情報システムまで、バ…"
+      "id": "2772f96b69ed",
+      "title": "エッジAIの実機検証を自動化：HILテスト×LLMによるテストシナリオ生成",
+      "url": "https://zenn.dev/esperanza/articles/auto-20261211-181142",
+      "publishedAt": "2026-12-12T23:30:29.000Z",
+      "publisher": "Esperanza",
+      "summary": "組み込みエッジAI（MicrocontrollersやエッジSoC上での推論モデル運用）開発において、プロダクトマネージャー（PdM）とリードエンジニアが最も頭を悩ませるのが**「PoCから量産（PoP: Proof of Product…"
     },
     {
-      "id": "a06bb4127f21",
-      "title": "AIも荒らし対策も全部入り。日本語Discord Bot「MKAI_mini」を作った話",
-      "url": "https://zenn.dev/makumakubotmini/articles/d1d9b11acc32f1",
-      "publishedAt": "2026-12-12T15:56:37.000Z",
-      "publisher": "MK",
-      "summary": "Discordサーバーを運営していると、Botがどんどん増えていきませんか。 AIチャット用、荒らし対策用、認証用、ロールパネル用、レベル制度用……。 気づけばBotだらけで、設定方法もバラバラ。 「全部入りが1つあればいいのに」と思って…"
+      "id": "4191a2f7bd38",
+      "title": "NOPASSWDを引数まで絞って、Dockで切り替える「蓋を閉じても寝ないMac」アプリを作った",
+      "url": "https://zenn.dev/genelab_999/articles/8cd06624d568b5",
+      "publishedAt": "2026-12-12T23:28:36.000Z",
+      "publisher": "GeneLab",
+      "summary": "sudo pmset -a disablesleep 1 / 0 をDockの1クリックで切り替え、状態をアイコンの色で見せるmacOSアプリ ToggleSleep を作った。Swift 3ファイル、198行、依存なし パスワードなしに…"
     },
     {
-      "id": "212fdc6115fb",
-      "title": "Claude Code Hooks 設計戦略 ── CLAUDE.md との使い分けと「制御しすぎない」設計判断",
-      "url": "https://zenn.dev/miyan/articles/claude-code-hooks-design-strategy-guide",
-      "publishedAt": "2026-12-12T15:42:34.000Z",
-      "publisher": "dtakamiya",
-      "summary": "Claude Code を本格的にチーム導入しようとすると、必ずぶつかる問いがある。「このルール、CLAUDE.md に書くべき？ それとも Hooks で強制すべき？」。この記事は、その設計判断の基準を示す。 この記事の結論を先に言うと…"
+      "id": "dc2219d5976f",
+      "title": "Zenn を始めました！Sloth Studio の個人開発と AI 活用を発信していきます",
+      "url": "https://zenn.dev/slothstudioai/articles/hello-sloth-studio",
+      "publishedAt": "2026-12-12T23:12:57.000Z",
+      "publisher": "sloth_studio",
+      "summary": "はじめまして、Sloth Studio です。 AI と一緒にのんびり・しっかり個人開発ツールやコンテンツを制作しており、技術メモや開発の裏話をまとめる場として Zenn を始めました。 現在は主に以下のプロジェクトを公開・運用しています…"
     },
     {
-      "id": "2164e34168aa",
-      "title": "AI画像生成でキャラクターの一貫性を保つ実装メモ",
-      "url": "https://zenn.dev/bananaproai/articles/84a3690dc4bb26",
-      "publishedAt": "2026-12-12T15:29:21.000Z",
-      "publisher": "Banana Pro AI",
-      "summary": "同じキャラクターを何枚も生成すると、髪型・服・顔のバランスが少しずつズレていく。プロダクトのビジュアルやSNS運用では、このズレがそのまま使えなさにつながる。 この記事では、ブラウザで動くAI画像生成ツール Banana Pro AI を…"
+      "id": "abb86ec2083d",
+      "title": "2026 年のベストガジェットは、家に置いた NAS でした",
+      "url": "https://zenn.dev/hiroyamayu/articles/best-gadget-2026-nas",
+      "publishedAt": "2026-12-12T23:00:05.000Z",
+      "publisher": "広山ゆう",
+      "summary": "この記事は 2026年ベストガジェット Advent Calendar 2026 の 13 日目の記事です。 2026 年に買ってよかったものを 1 つ選ぶなら、家に置いた NAS です。UGREEN の NASync DXP2800 G…"
     },
     {
-      "id": "d2f40fbcae79",
-      "title": "AIエージェントに公開を任せたら、同じ本を二重に公開しかけた：全部の検査を通ったのに",
-      "url": "https://zenn.dev/doi_doi/articles/agent-almost-double-published",
-      "publishedAt": "2026-12-12T15:15:06.000Z",
-      "publisher": "doi",
-      "summary": "AI エージェントに Zenn の本の公開を任せる仕組みを作っていて、同じ本を二重に公開しかけました。門番も dry-run もハッシュの照合も、すべて通っていました。被害が出なかったのは、運がよかっただけです。 原因は単純で、どの検査も…"
+      "id": "50988933421f",
+      "title": "18 種類のスタイルから合うものを選ぶ | Spec-Driven Presentation Maker (SDPM) 実践 #3",
+      "url": "https://zenn.dev/aws_japan/articles/sdpm-practice-03",
+      "publishedAt": "2026-12-12T23:00:05.000Z",
+      "publisher": "Shintaro Okamoto",
+      "summary": "Spec-Driven Presentation Maker (SDPM) 開発チームの岡本です。 Spec-Driven Presentation Maker は、「何を伝えるか」を先に設計し、スライドの構築を AI に委ねるオープンソ…"
     },
     {
-      "id": "6a2841a8db97",
-      "title": "録画を渡すだけで解説動画ができる。Claude Code に台本から字幕・ナレーション・BGM まで組んでもらった話",
-      "url": "https://zenn.dev/youme/articles/af3a44cde92b1e",
-      "publishedAt": "2026-12-12T15:15:05.000Z",
-      "publisher": "YU",
-      "summary": "株式会社GENDAでデータサイエンティストをしている梅田です。 「来週の定例ミーティングで、このツールのデモ動画を流したいんだけど、作れる？」 今取り組んでいる社内業務改善プロジェクトの PoC 用にツールを作っていたときのことです。ツー…"
+      "id": "17af91736ef5",
+      "title": "AIを活用した顧客アンケートの自由記述分析で感情カテゴリを分類するプロンプト設計と集計手順",
+      "url": "https://zenn.dev/andyailab/articles/d6a644bbacd708",
+      "publishedAt": "2026-12-12T22:57:50.000Z",
+      "publisher": "アンディ",
+      "summary": "自由記述欄を開くと、「特になし」の海の中に、ときどき長文の不満が沈んでいる。 アンケートやNPSを実施したものの、数百件から数千件の自由記述（テキスト）を前にして途方に暮れている。そんな場面はないでしょうか。 この記事の結論： - 症状:…"
     }
   ],
-  "fetchedAt": "2026-12-12T23:40:13.507Z",
+  "fetchedAt": "2026-12-13T10:18:38.981Z",
   "stale": false,
   "error": null
 }
