@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "47847ac0a3de",
-      "title": "Claude CodeのMCPをapm listで棚卸し。1つ足りなかった",
-      "url": "https://zenn.dev/kazu_aiengineer/articles/apm-list-agent-config-inventory",
-      "publishedAt": "2026-12-13T18:33:43.000Z",
-      "publisher": "カズ｜生成AI・エージェントラボ",
-      "summary": "Claude Code にスキルや MCP サーバーを足していくと、どこに何が入っているのかが分かりにくくなります。Microsoft の APM（Agent Package Manager。性能監視の APM とは別物です）は、0.40…"
+      "id": "32ca463d792a",
+      "title": "AIエージェントの過学習を止めるバックテスト反証ハーネス ─Python×DuckDB×モンテカルロ実装─",
+      "url": "https://zenn.dev/hadayalab/articles/duckdb-monte-carlo-backtest-falsification-py",
+      "publishedAt": "2026-12-14T07:47:19.000Z",
+      "publisher": "HadayaLab",
+      "summary": "夜間探索を終えた翌朝、AIエージェントが「年率SR 1.071・累積 +50.9%」の戦略を報告してきました。 ところが、入力したParquetデータの正体は、期待ドリフトゼロの純粋なガウス型ホワイトノイズ1,000バー（乱数シード se…"
     },
     {
-      "id": "30a2b92f38ba",
-      "title": "AIの調べ方が激変する「いもづる式」調査術",
-      "url": "https://zenn.dev/onemin_tech/books/book-20261206-6138",
-      "publishedAt": "2026-12-13T18:01:35.000Z",
-      "publisher": "1分テック図鑑",
-      "summary": "AIの浅い回答に満足していませんか？一つの答えから次へ連鎖させる「いもづる式」プロンプトや、データ元の検証、表形式への整理術をマスターし、AI調査の精度を劇的に向上させる実践ガイドです。"
+      "id": "2dc546ee6abd",
+      "title": "Python で作る YouTube 字幕×RAG パイプライン：IP 制限対策・手動字幕指定・タイムスタンプ付きチャンク設計",
+      "url": "https://zenn.dev/flashdatadev/articles/6461b8f0e45ad9",
+      "publishedAt": "2026-12-14T07:34:04.000Z",
+      "publisher": "FlashData",
+      "summary": "※本記事は FlashData の開発・運用メンバーが執筆しています。AI 動画要約や RAG ナレッジ基盤で YouTube 字幕をクラウド環境から安定取得する際の設計ポイントと、Python 標準ライブラリだけで動く実装例をまとめまし…"
     },
     {
-      "id": "590fa35aaccc",
-      "title": "dbt Evalsを調べてみた -- dbt で AIエージェントの品質管理ができると聞いて",
-      "url": "https://zenn.dev/myshmeh/articles/dbt-evals-overview",
-      "publishedAt": "2026-12-13T18:01:12.000Z",
-      "publisher": "myshmeh",
-      "summary": "こんにちは！myshmeh です。本記事は dbt Advent Calendar 2026 の 14 日目の記事です。 「この数字、Claude に聞いたらこう返ってきたんだけど、合ってる？」 最近、こんな質問を受けることが増えていない…"
+      "id": "0362b30c6f1c",
+      "title": "プロンプトを直す前に、テストケースを作れ——AIアプリ開発に「回帰テスト」を持ち込む",
+      "url": "https://zenn.dev/jackey_watawata/articles/c234d0bf252c87",
+      "publishedAt": "2026-12-14T07:33:09.000Z",
+      "publisher": "Wataru Wyatt",
+      "summary": "作る速さの次に来るのは、判定する仕組み。 エンジニアの私（Wataru Wyatt）がAIエージェントと一緒に個人開発をしていて、最近いちばん怖いと感じる瞬間があります。 「直したはずなのに、別の場所が悪くなっている」瞬間です。 プロンプ…"
     },
     {
-      "id": "abb27f852542",
-      "title": "HUNTER×HUNTERに学ぶLLMの拒否応答の無効化【理論・実験編】",
-      "url": "https://zenn.dev/tkaliiho/articles/ba1dba0a903e1b",
-      "publishedAt": "2026-12-13T17:16:58.000Z",
-      "publisher": "kariiho",
-      "summary": "本記事は「脆弱エンジニアの日常 Advent Calendar 2026」の13日目の記事です。 前回の記事では、『HUNTER×HUNTER』を題材に、Activation SteeringによってLLMが秘密にしておくよう指示された情…"
+      "id": "5ebe01d3c07f",
+      "title": "Claude Code Desktopで起きる5つの困った挙動と、2026年12月時点の扱い",
+      "url": "https://zenn.dev/mohhh_ok/articles/2026-12-claude-code-desktop-known-issues",
+      "publishedAt": "2026-12-14T07:31:11.000Z",
+      "publisher": "MOhhh",
+      "summary": "Claude のデスクトップアプリの Code タブ（以下 Desktop）で Claude Code を使うと、ターミナルアプリで動かす Claude Code（以下 CLI）には無い困った挙動がいくつかあります。2026 年 12 月…"
     },
     {
-      "id": "5ae162069470",
-      "title": "200円に下げても売れなかった商品が、800円で初めて売れました",
-      "url": "https://zenn.dev/walnut1681974/articles/aa7c19c3b5b932",
-      "publishedAt": "2026-12-13T17:11:25.000Z",
-      "publisher": "walnut",
-      "summary": "前回書いた時点では、商品は51点、スキは270、それでも売上は0円でした。あれから約10日、初めて1件売れました。今日はその経緯を、数字のまま書きます。 この記事はAIの支援を受けて執筆し、公開前に内容を検証しています。数字はすべて自社の…"
+      "id": "fbfb441bac43",
+      "title": "[COMETA] AIチャットで高精度なデータ分析を実施しつつ「スキル」機能でレポート出力を揃えてみる",
+      "url": "https://zenn.dev/primenumber/articles/aeb61a37179add",
+      "publishedAt": "2026-12-14T07:30:52.000Z",
+      "publisher": "u110(Yuu ITO)",
+      "summary": "本記事は「TROCCO&COMETA Advent Calendar 2026」の14日目の記事です。 COMETA には、DWH のテーブルやカラムのメタデータ、テーブル間のリレーション、用語集が集まります。そのため AIが「データのコ…"
     },
     {
-      "id": "52d1400b7fe7",
-      "title": "AI に作業させたまま席を外す：Windows Hello で解除する半透明の画面カバー「AI Guard Lock」",
-      "url": "https://zenn.dev/guihakka/articles/ai-guard-lock-screen-cover",
-      "publishedAt": "2026-12-13T16:39:22.000Z",
-      "publisher": "dontshowyourdude",
-      "summary": "TL;DR AI のコード生成やビルドを流したまま席を外すとき、OS ロックをかけると進捗が見えなくなる 画面を半透明のカバーで覆い、戻ったら Windows Hello か一時的な PIN で外すアプリ「AI Guard Lock」を作…"
+      "id": "1f03da0c3d7a",
+      "title": "CodeMender 基礎入門：脆弱性を「見つけて・確かめて・直す」Google の AI コードセキュリティエージェント",
+      "url": "https://zenn.dev/hmdsg/articles/00dc8a62081fcb",
+      "publishedAt": "2026-12-14T07:30:07.000Z",
+      "publisher": "Shogo Hamada",
+      "summary": "この記事は Google Cloud Japan Advent Calendar 2026 の14日目の記事です。 こんにちは。Google Cloud Japan でカスタマーエンジニアをしている Shogoです。普段はデジタルネイティ…"
     },
     {
-      "id": "e8f2ea94eaaa",
-      "title": "Nano Banana 3 Live2Dを環境構築・APIキー不要でブラウザ実行してみた｜精霊魔女12層テスト",
-      "url": "https://zenn.dev/leonkavello/articles/8e4eaef5a5d55a",
-      "publishedAt": "2026-12-13T16:34:11.000Z",
-      "publisher": "Leon",
-      "summary": "X（旧Twitter）やnoteで話題になっている 「Nano Banana 3 Live2D」 や 「Live2D AI Skill（Claude Code / Codex）」 の1枚イラスト自動パーツ分解ワークフロー。 私も気になって…"
+      "id": "a5da295739aa",
+      "title": "Claudeの推敲で数字と主張を変えさせない——stop-slopの推敲と内容の検証を分け、独立レビューを推敲のあとに置く",
+      "url": "https://zenn.dev/kensho_ya/articles/stop-slop-proofreading-before-independent-review",
+      "publishedAt": "2026-12-14T07:00:09.000Z",
+      "publisher": "検証屋",
+      "summary": "Claude Desktopに記事やスキルの文章を書かせるとき、私は文体の推敲に stop-slop-ja というスキルを使っている。英語の stop-slop を日本語向けに翻案したもので、前置き・対句・緩衝材のように、AIの文に出やす…"
     },
     {
-      "id": "c7c7fe0e4b6b",
-      "title": "Qwen4-35B を VRAM 16GB で Cline の頭脳にする ― Strata と Ollama を実測で比べて選ぶ",
-      "url": "https://zenn.dev/shacikku3/books/qwen4-vram16gb-strata-ollama",
-      "publishedAt": "2026-12-13T16:18:53.000Z",
-      "publisher": "シャチラボ",
-      "summary": "2026年12月に出た Qwen4-35B-A3B を、GPUメモリ16GBのPC（RTX 4080）で Cline の頭脳にするための本です。同じモデル・同じ課題・同じ日に、Ollama（36GB版）と Strata（13.4GB版）を…"
+      "id": "ebded669f8dc",
+      "title": "【超初心者向け】システムを設計するときに意識したい3つのこと",
+      "url": "https://zenn.dev/sanyodo/articles/adb680f9acbd84",
+      "publishedAt": "2026-12-14T07:00:05.000Z",
+      "publisher": "おもちゃの三洋堂 システム部",
+      "summary": "生成AIを使うことでプログラムの知識がない人でも様々なシステムを作ることができるようになりました。ただ、システムを作る上で知っておきたい知識は必要です。今回は私がシステムを設計するときに気を付けていることを書こうと思います。 意識したいこ…"
     },
     {
-      "id": "5da317d89883",
-      "title": "AIへのルールは書けば効くのか。省くと決めたレビューが、1週間すべてのタスクで走っていた",
-      "url": "https://zenn.dev/dairab001/articles/sdd-harness-04-rule-not-wired",
-      "publishedAt": "2026-12-13T15:43:25.000Z",
-      "publisher": "電撃ＡＩラボ",
-      "summary": "この記事で書くこと 「小さなタスクはレビューを省く」と台帳に書いたのに、1 週間あまり、全タスクでレビューが走っていた話 ルールが効かなかった理由は、AI が破ったからではなく、ルールがどこにもつながっていなかったから それ以来やっている…"
+      "id": "4ecc555cfa3d",
+      "title": "試行しないモデルと、自己回復する実行基盤",
+      "url": "https://zenn.dev/ryoitabashi/articles/2026-12-11-dev-ja",
+      "publishedAt": "2026-12-14T06:56:49.000Z",
+      "publisher": "RYO ITABASHI",
+      "summary": "2026-12-11 の開発記録は、失敗の見え方と実体がずれた3件の話である。 自前 CI ランナーのビルドが「ユーザーキャンセル」で落ち続けた原因は、メモリ枯渇だった。 Shelly の画像カナリアでは、モデルがワークスペース外の参照読…"
     },
     {
-      "id": "6d95dd3afb71",
-      "title": "Codex Astra6.3とAstra6.2の実開発シナリオでの評価レポート",
-      "url": "https://zenn.dev/u1/articles/codex-astra63-vs-astra62-eval",
-      "publishedAt": "2026-12-13T15:27:48.000Z",
-      "publisher": "Yuichi Uemura",
-      "summary": "この記事はXの元記事をZenn向けに再掲載したものです。 Astra6.3を自分の用途の中で検証した時の確認内容をまとめました。汎用的な実用ベンチマークというよりは自分の中でのモデル選択基準探し資料なのでそこは注意してください｡ 試験時間…"
+      "id": "dc8fa12006e6",
+      "title": "DSLを仕様の正本にする流れが「MDAと同じ轍」に見えていたけど、話を聞いて見方が変わった",
+      "url": "https://zenn.dev/neko3cs/articles/learning-dsl-as-sot-beyond-mda",
+      "publishedAt": "2026-12-14T06:44:24.000Z",
+      "publisher": "neko3cs",
+      "summary": "先日、AI時代の開発プロセスを考えていたら、W字モデルに戻ってきたという記事を書きました。その中で「仕様は自然言語の世界のもので、定式化しすぎるとプログラミングするためのプログラミングになる」といった話を書いています。 この記事をきっかけ…"
     },
     {
-      "id": "daca242ad220",
-      "title": "さくらのAI Engineで「軽い仕事」はどこまで肩代わりできるか——プロンプト改善の限界と空出力境界、1万件123円のコスト差",
-      "url": "https://zenn.dev/kirbykaito/articles/2ed7cf2b6f66c5",
-      "publishedAt": "2026-12-13T15:20:26.000Z",
-      "publisher": "kirbykaito",
-      "summary": "結論を先に3行で書きます。 精度で選ぶなら gpt-oss-120b。固定36問で35/36、新規に作った優先度24問でも基準プロンプト23/24・判定基準つき24/24でした。 ただし推論型には実装の罠があります。ラベル1語を返すだけで…"
+      "id": "6c0dce7dab8a",
+      "title": "AI 動画の日本語セリフ、こんな崩れ方していませんか？ 3 つのモデルで見た 7 つの失敗",
+      "url": "https://zenn.dev/hinata007/articles/e507a4f85f94a4",
+      "publishedAt": "2026-12-14T06:27:08.000Z",
+      "publisher": "ヒナタ",
+      "summary": "AI 動画で日本語のセリフを話させている方に、まず聞きたいです。 「待ちなさい」が「まきなさい」になったこと、ありませんか？ 「兄は」が「あにハ」になったこと、ありませんか？ 直そうと工夫したら、もっとおかしくなったこと、ありませんか？ …"
     },
     {
-      "id": "2e69a1290dbe",
-      "title": "都合のよい解釈を防ぐAIの検証：予測と評価の対象とテストの正解を結果より先に固定する設計",
-      "url": "https://zenn.dev/genda_jp/articles/801a577260ae7e",
-      "publishedAt": "2026-12-13T15:01:05.000Z",
-      "publisher": "ikenyal",
-      "summary": "何かを検証するとき、結果を見てから基準を決めると、人はつい結果に合わせて都合よく解釈してしまいます。失敗すれば「これはテストの書き方の問題だろう」と考え、成功すれば「想定通りだった」と思う。結果を知ったあとなら、どんな結果にもそれらしい説…"
+      "id": "91af11cc44c1",
+      "title": "【Claude Code Remote Control】通勤中に働く分身",
+      "url": "https://zenn.dev/upgradetech/articles/3fc9b899552c25",
+      "publishedAt": "2026-12-14T06:15:12.000Z",
+      "publisher": "UG-bat",
+      "summary": "この記事で扱うバージョン・環境 Claude Code 2.1.340（macOS 26.7.3、iPhoneのClaudeアプリ） Remote Control の公式ドキュメント： claude remote-control が追加さ…"
     }
   ],
-  "fetchedAt": "2026-12-14T02:06:34.951Z",
+  "fetchedAt": "2026-12-14T17:22:44.335Z",
   "stale": false,
   "error": null
 }

@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "939b595f2e52",
-      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
-      "url": "https://huggingface.co/papers/2611.38678",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation …",
-      "score": 32
-    },
-    {
-      "id": "696ef4e986fa",
-      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
-      "url": "https://huggingface.co/papers/2612.16694",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as …",
-      "score": 25
-    },
-    {
-      "id": "73295623f271",
-      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
-      "url": "https://huggingface.co/papers/2612.07307",
+      "id": "67dc3e911a05",
+      "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+      "url": "https://huggingface.co/papers/2612.12443",
       "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass ra…",
-      "score": 7
-    },
-    {
-      "id": "b39107d0f301",
-      "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
-      "url": "https://huggingface.co/papers/2612.13194",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artis…",
-      "score": 6
-    },
-    {
-      "id": "c48992ad5edf",
-      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
-      "url": "https://huggingface.co/papers/2612.16400",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonst…",
-      "score": 6
-    },
-    {
-      "id": "3e23fe4cc41f",
-      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-      "url": "https://huggingface.co/papers/2612.17284",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding…",
-      "score": 5
-    },
-    {
-      "id": "6685c98a7852",
-      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-      "url": "https://huggingface.co/papers/2612.08451",
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence…",
+      "summary": "We present ProbTraj for benchmarking and post-training probabilistic forecasters. ProbTraj-Bench pairs precisely define…",
       "score": 4
     },
     {
-      "id": "2eea639be889",
-      "title": "Preserving Task Principles in Recursive Self-Play",
-      "url": "https://huggingface.co/papers/2612.14114",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. …",
-      "score": 4
-    },
-    {
-      "id": "77af35d3d80f",
-      "title": "How to Train a Frontier LLM-based ASR Model",
-      "url": "https://huggingface.co/papers/2612.15931",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pr…",
+      "id": "c233e713e98f",
+      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+      "url": "https://huggingface.co/papers/2612.18396",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers…",
       "score": 3
     },
     {
-      "id": "7294106b874c",
-      "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
-      "url": "https://huggingface.co/papers/2609.38492",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete…",
+      "id": "8176eb845be6",
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "url": "https://huggingface.co/papers/2612.17342",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often strugg…",
       "score": 3
     },
     {
-      "id": "9c7b3b94a7b8",
-      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-      "url": "https://huggingface.co/papers/2612.09231",
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly ar…",
+      "id": "1818c7dfd635",
+      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+      "url": "https://huggingface.co/papers/2612.15773",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators …",
       "score": 2
     },
     {
-      "id": "8e24c2ae0778",
-      "title": "Flow Model Post-Training as Representation Distribution Matching",
-      "url": "https://huggingface.co/papers/2612.16508",
+      "id": "7c336d25ba23",
+      "title": "Self-Awareness in Frontier Language Models",
+      "url": "https://huggingface.co/papers/2612.18003",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its beh…",
+      "score": 1
+    },
+    {
+      "id": "30c99a5b159a",
+      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+      "url": "https://huggingface.co/papers/2612.15199",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each …",
+      "score": 1
+    },
+    {
+      "id": "bc6473f90a9a",
+      "title": "Not Where You Think: Which Steps Matter to Robot Policies",
+      "url": "https://huggingface.co/papers/2612.03212",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "A common assumption in robot learning is that the steps that matter are the contact events, such as grasping an object …",
+      "score": 1
+    },
+    {
+      "id": "a2f5d5abb695",
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://huggingface.co/papers/2612.13924",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until…",
+      "score": 1
+    },
+    {
+      "id": "6de7b75af59d",
+      "title": "Async Attention",
+      "url": "https://huggingface.co/papers/2612.13771",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that …",
+      "score": 1
+    },
+    {
+      "id": "763b980d57a1",
+      "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+      "url": "https://huggingface.co/papers/2612.17597",
       "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a…",
-      "score": 2
+      "summary": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically chan…",
+      "score": 0
+    },
+    {
+      "id": "552f1f005007",
+      "title": "Can AI Agents Repair Patient World Models?",
+      "url": "https://huggingface.co/papers/2612.13763",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "summary": "AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effec…",
+      "score": 0
+    },
+    {
+      "id": "6a16609b6d72",
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "url": "https://huggingface.co/papers/2612.16782",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "summary": "Reconstructing a complete 3D scene from images requires recovering what is visible and inferring what is not. Feed-forw…",
+      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-14T02:06:34.821Z",
+  "fetchedAt": "2026-12-14T17:22:44.235Z",
   "stale": false,
   "error": null
 }
