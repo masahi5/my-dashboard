@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "67dc3e911a05",
-      "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
-      "url": "https://huggingface.co/papers/2612.12443",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "We present ProbTraj for benchmarking and post-training probabilistic forecasters. ProbTraj-Bench pairs precisely define…",
-      "score": 4
-    },
-    {
-      "id": "c233e713e98f",
-      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
-      "url": "https://huggingface.co/papers/2612.18396",
+      "id": "ad00838742a7",
+      "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+      "url": "https://huggingface.co/papers/2612.18082",
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers…",
+      "summary": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide…",
+      "score": 28
+    },
+    {
+      "id": "41231dd534e6",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "url": "https://huggingface.co/papers/2612.22942",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation…",
+      "score": 21
+    },
+    {
+      "id": "c210a3311cc4",
+      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+      "url": "https://huggingface.co/papers/2612.18693",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including question…",
+      "score": 13
+    },
+    {
+      "id": "cd9fb9957b4c",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "url": "https://huggingface.co/papers/2612.21970",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, m…",
+      "score": 7
+    },
+    {
+      "id": "ab1c83c9520f",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "url": "https://huggingface.co/papers/2612.21946",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted a…",
       "score": 3
     },
     {
-      "id": "8176eb845be6",
-      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
-      "url": "https://huggingface.co/papers/2612.17342",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often strugg…",
-      "score": 3
-    },
-    {
-      "id": "1818c7dfd635",
-      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
-      "url": "https://huggingface.co/papers/2612.15773",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators …",
+      "id": "ee8c0093b4ed",
+      "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops",
+      "url": "https://huggingface.co/papers/2612.19911",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "summary": "Consumer laptops can now keep a small and a large language model resident on one GPU, but answering every request with …",
       "score": 2
     },
     {
-      "id": "7c336d25ba23",
-      "title": "Self-Awareness in Frontier Language Models",
-      "url": "https://huggingface.co/papers/2612.18003",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its beh…",
+      "id": "141f4eae025e",
+      "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+      "url": "https://huggingface.co/papers/2612.21036",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "summary": "A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark…",
       "score": 1
     },
     {
-      "id": "30c99a5b159a",
-      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
-      "url": "https://huggingface.co/papers/2612.15199",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each …",
+      "id": "34c92252f895",
+      "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+      "url": "https://huggingface.co/papers/2612.22746",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world represen…",
       "score": 1
     },
     {
-      "id": "bc6473f90a9a",
-      "title": "Not Where You Think: Which Steps Matter to Robot Policies",
-      "url": "https://huggingface.co/papers/2612.03212",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "A common assumption in robot learning is that the steps that matter are the contact events, such as grasping an object …",
+      "id": "75d4532eb84f",
+      "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+      "url": "https://huggingface.co/papers/2612.22772",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a dire…",
       "score": 1
     },
     {
-      "id": "a2f5d5abb695",
-      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "url": "https://huggingface.co/papers/2612.13924",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until…",
+      "id": "d70b4e236b2a",
+      "title": "Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data",
+      "url": "https://huggingface.co/papers/2612.19892",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "summary": "Training a foundational vision-language-action (VLA) policy across robot demonstrations, human demonstrations, and unla…",
       "score": 1
     },
     {
-      "id": "6de7b75af59d",
-      "title": "Async Attention",
-      "url": "https://huggingface.co/papers/2612.13771",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that …",
-      "score": 1
-    },
-    {
-      "id": "763b980d57a1",
-      "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
-      "url": "https://huggingface.co/papers/2612.17597",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically chan…",
+      "id": "7af2557c94b1",
+      "title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding",
+      "url": "https://huggingface.co/papers/2612.21727",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Mainstream Video Large Language Models (Video-LLMs) rely on a single static image-semantic visual encoder paired with s…",
       "score": 0
     },
     {
-      "id": "552f1f005007",
-      "title": "Can AI Agents Repair Patient World Models?",
-      "url": "https://huggingface.co/papers/2612.13763",
+      "id": "559d0b44182d",
+      "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+      "url": "https://huggingface.co/papers/2612.19103",
       "publishedAt": "2026-11-27T00:00:00.000Z",
-      "summary": "AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effec…",
-      "score": 0
-    },
-    {
-      "id": "6a16609b6d72",
-      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
-      "url": "https://huggingface.co/papers/2612.16782",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Reconstructing a complete 3D scene from images requires recovering what is visible and inferring what is not. Feed-forw…",
+      "summary": "TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 gr…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-14T17:22:44.235Z",
+  "fetchedAt": "2026-12-15T13:25:19.744Z",
   "stale": false,
   "error": null
 }

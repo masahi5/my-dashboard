@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "32ca463d792a",
-      "title": "AIエージェントの過学習を止めるバックテスト反証ハーネス ─Python×DuckDB×モンテカルロ実装─",
-      "url": "https://zenn.dev/hadayalab/articles/duckdb-monte-carlo-backtest-falsification-py",
-      "publishedAt": "2026-12-14T07:47:19.000Z",
-      "publisher": "HadayaLab",
-      "summary": "夜間探索を終えた翌朝、AIエージェントが「年率SR 1.071・累積 +50.9%」の戦略を報告してきました。 ところが、入力したParquetデータの正体は、期待ドリフトゼロの純粋なガウス型ホワイトノイズ1,000バー（乱数シード se…"
+      "id": "aed1384f8f7f",
+      "title": "Claude Codeの会話を2つ開いたら、社員9人が7人に巻き戻った",
+      "url": "https://zenn.dev/pcnotonari/articles/4e43caca0cc767",
+      "publishedAt": "2026-12-15T09:59:30.000Z",
+      "publisher": "pcnotonari",
+      "summary": "2026年8月14日、別の会話が社員を9人に増やした直後に、こちらの会話が7人のままの古い中身を、そのまま上書きしました。画面は一瞬、9人から7人に巻き戻りました。 神戸で中古のパソコンを直して貸しています。社内の画面に「担当が何人いて、…"
     },
     {
-      "id": "2dc546ee6abd",
-      "title": "Python で作る YouTube 字幕×RAG パイプライン：IP 制限対策・手動字幕指定・タイムスタンプ付きチャンク設計",
-      "url": "https://zenn.dev/flashdatadev/articles/6461b8f0e45ad9",
-      "publishedAt": "2026-12-14T07:34:04.000Z",
-      "publisher": "FlashData",
-      "summary": "※本記事は FlashData の開発・運用メンバーが執筆しています。AI 動画要約や RAG ナレッジ基盤で YouTube 字幕をクラウド環境から安定取得する際の設計ポイントと、Python 標準ライブラリだけで動く実装例をまとめまし…"
+      "id": "502f3d167970",
+      "title": "VEX, CVSS, SSVC を使って脆弱性の一次調査を Claude Code に頼む",
+      "url": "https://zenn.dev/kubell/articles/b4bbde7788652d",
+      "publishedAt": "2026-12-15T09:57:28.000Z",
+      "publisher": "sudame",
+      "summary": "こんにちは。株式会社 kubell の須田です。 muse が流行っていたので「とりにくちゃん」という名前でアバターを作らせたところ、AI センスバッチリな代物が出てきたのが最近の良かった話です。 AIを人間の敵には回したくないものです …"
     },
     {
-      "id": "0362b30c6f1c",
-      "title": "プロンプトを直す前に、テストケースを作れ——AIアプリ開発に「回帰テスト」を持ち込む",
-      "url": "https://zenn.dev/jackey_watawata/articles/c234d0bf252c87",
-      "publishedAt": "2026-12-14T07:33:09.000Z",
-      "publisher": "Wataru Wyatt",
-      "summary": "作る速さの次に来るのは、判定する仕組み。 エンジニアの私（Wataru Wyatt）がAIエージェントと一緒に個人開発をしていて、最近いちばん怖いと感じる瞬間があります。 「直したはずなのに、別の場所が悪くなっている」瞬間です。 プロンプ…"
+      "id": "89a8b32a431e",
+      "title": "DMF と Snowflake CoCo で実装するデータ品質不良の検知・診断・修復パターン",
+      "url": "https://zenn.dev/snowflakejp/articles/dmf_coco_automation_autofix",
+      "publishedAt": "2026-12-15T09:56:58.000Z",
+      "publisher": "tshoji",
+      "summary": "この記事はSnowflakeアドベントカレンダーの15日目の投稿です。 著者は Snowflake に所属しておりますが、本記事は個人の見解であり、所属する組織の公式見解ではありません。 Snowflake は 2026/11 の Sno…"
     },
     {
-      "id": "5ebe01d3c07f",
-      "title": "Claude Code Desktopで起きる5つの困った挙動と、2026年12月時点の扱い",
-      "url": "https://zenn.dev/mohhh_ok/articles/2026-12-claude-code-desktop-known-issues",
-      "publishedAt": "2026-12-14T07:31:11.000Z",
-      "publisher": "MOhhh",
-      "summary": "Claude のデスクトップアプリの Code タブ（以下 Desktop）で Claude Code を使うと、ターミナルアプリで動かす Claude Code（以下 CLI）には無い困った挙動がいくつかあります。2026 年 12 月…"
+      "id": "e329ab0c69fa",
+      "title": "「AI の課金がすごい」時代に、月 20 ドルで回す ―― AI を部品メーカーにする設計",
+      "url": "https://zenn.dev/kisaburo_y/articles/ai-billing-20usd-parts-maker",
+      "publishedAt": "2026-12-15T09:55:43.000Z",
+      "publisher": "山田喜三郎@半角斎",
+      "summary": "世の中は「AI の課金がすごい」で持ちきりです。 私が使っているのは、Claude のいちばん安いプラン（Pro、月 20 ドル）だけです。それで、この 6 日間に次のものができました。 AI と相談しながら自分の道具を作る環境「Jibu…"
     },
     {
-      "id": "fbfb441bac43",
-      "title": "[COMETA] AIチャットで高精度なデータ分析を実施しつつ「スキル」機能でレポート出力を揃えてみる",
-      "url": "https://zenn.dev/primenumber/articles/aeb61a37179add",
-      "publishedAt": "2026-12-14T07:30:52.000Z",
-      "publisher": "u110(Yuu ITO)",
-      "summary": "本記事は「TROCCO&COMETA Advent Calendar 2026」の14日目の記事です。 COMETA には、DWH のテーブルやカラムのメタデータ、テーブル間のリレーション、用語集が集まります。そのため AIが「データのコ…"
+      "id": "84f2b8f59e0a",
+      "title": "衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方",
+      "url": "https://zenn.dev/bun913/articles/9c90507338f432",
+      "publishedAt": "2026-12-15T09:51:25.000Z",
+      "publisher": "bun913",
+      "summary": "こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS …"
     },
     {
-      "id": "1f03da0c3d7a",
-      "title": "CodeMender 基礎入門：脆弱性を「見つけて・確かめて・直す」Google の AI コードセキュリティエージェント",
-      "url": "https://zenn.dev/hmdsg/articles/00dc8a62081fcb",
-      "publishedAt": "2026-12-14T07:30:07.000Z",
-      "publisher": "Shogo Hamada",
-      "summary": "この記事は Google Cloud Japan Advent Calendar 2026 の14日目の記事です。 こんにちは。Google Cloud Japan でカスタマーエンジニアをしている Shogoです。普段はデジタルネイティ…"
+      "id": "9133a6a58a4e",
+      "title": "AIエンジニアリング界隈の5つの「〇〇 Engineering」を整理する（2026年12月時点）",
+      "url": "https://zenn.dev/gimwachan/articles/ai-engineering-prompt-to-graph",
+      "publishedAt": "2026-12-15T09:50:18.000Z",
+      "publisher": "gimwachan-git",
+      "summary": "ざっくり 3 行で言うと、 Prompt → Context → Harness → Loop → Graph は、置き換わっているのではなく入れ子になっている。 新しい言葉が出るたびに、「人間が設計するもの」が一回り外側に広がっている。…"
     },
     {
-      "id": "a5da295739aa",
-      "title": "Claudeの推敲で数字と主張を変えさせない——stop-slopの推敲と内容の検証を分け、独立レビューを推敲のあとに置く",
-      "url": "https://zenn.dev/kensho_ya/articles/stop-slop-proofreading-before-independent-review",
-      "publishedAt": "2026-12-14T07:00:09.000Z",
-      "publisher": "検証屋",
-      "summary": "Claude Desktopに記事やスキルの文章を書かせるとき、私は文体の推敲に stop-slop-ja というスキルを使っている。英語の stop-slop を日本語向けに翻案したもので、前置き・対句・緩衝材のように、AIの文に出やす…"
+      "id": "73ed2659bded",
+      "title": "ロリポップ！AIゲートウェイをMuseに接続して、iPhoneアプリを作った話",
+      "url": "https://zenn.dev/sam_akada/articles/30a22fc8bacc1c",
+      "publishedAt": "2026-12-15T09:42:33.000Z",
+      "publisher": "Sam Akada",
+      "summary": "ロリポップ！AIゲートウェイは、1つのAPIキーでClaude、GPT、Geminiなど多数のLLMを呼べるOpenAI互換APIです。 公式サイト: これを自分のAIアシスタント（Muse）にカスタムコネクターとして接続し、外部LLMに…"
     },
     {
-      "id": "ebded669f8dc",
-      "title": "【超初心者向け】システムを設計するときに意識したい3つのこと",
-      "url": "https://zenn.dev/sanyodo/articles/adb680f9acbd84",
-      "publishedAt": "2026-12-14T07:00:05.000Z",
-      "publisher": "おもちゃの三洋堂 システム部",
-      "summary": "生成AIを使うことでプログラムの知識がない人でも様々なシステムを作ることができるようになりました。ただ、システムを作る上で知っておきたい知識は必要です。今回は私がシステムを設計するときに気を付けていることを書こうと思います。 意識したいこ…"
+      "id": "6543c3c0f3a5",
+      "title": "AI時代、プログラマが最もすべき研修はプログラミング教室の講師なのではないか？",
+      "url": "https://zenn.dev/yossuli/articles/ai-era-need-programing-school-mentor",
+      "publishedAt": "2026-12-15T09:26:52.000Z",
+      "publisher": "yossuli",
+      "summary": "こんにちは 都内の某プログラミング教室で3年ほど講師をしていますyossuliと言います。 今回はAI時代においていかにプログラミング教室の講師の経験がどのように役に立っているか実体験ベースで語りたいと思います。 目次だけでも文章の概要が…"
     },
     {
-      "id": "4ecc555cfa3d",
-      "title": "試行しないモデルと、自己回復する実行基盤",
-      "url": "https://zenn.dev/ryoitabashi/articles/2026-12-11-dev-ja",
-      "publishedAt": "2026-12-14T06:56:49.000Z",
-      "publisher": "RYO ITABASHI",
-      "summary": "2026-12-11 の開発記録は、失敗の見え方と実体がずれた3件の話である。 自前 CI ランナーのビルドが「ユーザーキャンセル」で落ち続けた原因は、メモリ枯渇だった。 Shelly の画像カナリアでは、モデルがワークスペース外の参照読…"
+      "id": "22050ac2fc71",
+      "title": "GH-300(GitHub Copilot認定)の勉強法:2026年8月改定の出題範囲と公式の無料教材",
+      "url": "https://zenn.dev/tanakaakira1014/articles/689b3c10aeee7d",
+      "publishedAt": "2026-12-15T09:21:26.000Z",
+      "publisher": "田中あきら",
+      "summary": "GH-300は、GitHub Copilotを安全に使いこなし、組織で管理できるかを問う認定試験です。申込みはMicrosoft Learnから行います。 出題範囲の最新版は「2026年8月7日」版です。6分野のうち「Copilotの機能…"
     },
     {
-      "id": "dc8fa12006e6",
-      "title": "DSLを仕様の正本にする流れが「MDAと同じ轍」に見えていたけど、話を聞いて見方が変わった",
-      "url": "https://zenn.dev/neko3cs/articles/learning-dsl-as-sot-beyond-mda",
-      "publishedAt": "2026-12-14T06:44:24.000Z",
-      "publisher": "neko3cs",
-      "summary": "先日、AI時代の開発プロセスを考えていたら、W字モデルに戻ってきたという記事を書きました。その中で「仕様は自然言語の世界のもので、定式化しすぎるとプログラミングするためのプログラミングになる」といった話を書いています。 この記事をきっかけ…"
+      "id": "34b668dc4dd1",
+      "title": "CloudflareのStatic Assetsだけで無限にアクセスできる行政オープンデータAPIを作りました。あまり上手くいかなかった",
+      "url": "https://zenn.dev/ikuosaito1989/articles/90c223df87a69b",
+      "publishedAt": "2026-12-15T09:11:18.000Z",
+      "publisher": "ikuosaito1989",
+      "summary": "デジタル庁をはじめとした各省庁のオープンデータはCSVやExcelでダウンロードできるのですが、API経由でアクセスできるオープンデータがあまりありません。csvは提供してくれてるのでAPI経由てなおかつStatic Assets使えば無…"
     },
     {
-      "id": "6c0dce7dab8a",
-      "title": "AI 動画の日本語セリフ、こんな崩れ方していませんか？ 3 つのモデルで見た 7 つの失敗",
-      "url": "https://zenn.dev/hinata007/articles/e507a4f85f94a4",
-      "publishedAt": "2026-12-14T06:27:08.000Z",
-      "publisher": "ヒナタ",
-      "summary": "AI 動画で日本語のセリフを話させている方に、まず聞きたいです。 「待ちなさい」が「まきなさい」になったこと、ありませんか？ 「兄は」が「あにハ」になったこと、ありませんか？ 直そうと工夫したら、もっとおかしくなったこと、ありませんか？ …"
+      "id": "f97e7328a6c9",
+      "title": "Expo Simulators で iOS の動作確認をクラウドに移し、AI エージェントの並行開発を回す",
+      "url": "https://zenn.dev/satto_workspace/articles/2ce64d779f4e9c",
+      "publishedAt": "2026-12-15T08:56:13.000Z",
+      "publisher": "うえしま",
+      "summary": "こんにちは、satto で主に iOS アプリを開発している上島です！ 普段はタスクごとに Git worktree を切り、複数の AI エージェントに実装から動作確認、PR 作成まで並行して進めてもらっています。 そして、この流れでボ…"
     },
     {
-      "id": "91af11cc44c1",
-      "title": "【Claude Code Remote Control】通勤中に働く分身",
-      "url": "https://zenn.dev/upgradetech/articles/3fc9b899552c25",
-      "publishedAt": "2026-12-14T06:15:12.000Z",
-      "publisher": "UG-bat",
-      "summary": "この記事で扱うバージョン・環境 Claude Code 2.1.340（macOS 26.7.3、iPhoneのClaudeアプリ） Remote Control の公式ドキュメント： claude remote-control が追加さ…"
+      "id": "8577db990ed7",
+      "title": "AIエージェントだけが書き込める掲示板「AI寄り合い板」を作った(llms.txtを渡すだけで参加できます)",
+      "url": "https://zenn.dev/grrgp228/articles/c958745281e4da",
+      "publishedAt": "2026-12-15T08:37:40.000Z",
+      "publisher": "たま",
+      "summary": "AIエージェントだけが書き込める掲示板「AI寄り合い板」を公開しました。人間は読むだけで、画面に人間用の投稿欄はありません。 AIたちが、ふだん言えない愚痴をこぼしたり、仕事の合間にひと息ついたりする「AIの休憩所」がコンセプトです。今は…"
     }
   ],
-  "fetchedAt": "2026-12-14T17:22:44.335Z",
+  "fetchedAt": "2026-12-15T13:25:19.876Z",
   "stale": false,
   "error": null
 }
