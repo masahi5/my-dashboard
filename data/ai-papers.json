@@ -6,36 +6,28 @@
   "category": "ai",
   "items": [
     {
-      "id": "e04e4fc3ddc5",
-      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
-      "url": "https://huggingface.co/papers/2612.24502",
+      "id": "3bffb189a861",
+      "title": "Theta: A Foundation Model of Neural Networks",
+      "url": "https://huggingface.co/papers/2612.25075",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization mak…",
-      "score": 10
-    },
-    {
-      "id": "851d52e9bbaf",
-      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
-      "url": "https://huggingface.co/papers/2612.24625",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks …",
-      "score": 7
-    },
-    {
-      "id": "1c32ff997584",
-      "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
-      "url": "https://huggingface.co/papers/2612.15111",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact…",
+      "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neura…",
       "score": 6
     },
     {
-      "id": "dc1b5851fd56",
-      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-      "url": "https://huggingface.co/papers/2612.24280",
+      "id": "5346085515a9",
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "url": "https://huggingface.co/papers/2612.25016",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM…",
-      "score": 6
+      "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, …",
+      "score": 3
+    },
+    {
+      "id": "90edc22014c2",
+      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
+      "url": "https://huggingface.co/papers/2612.12963",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D fram…",
+      "score": 3
     },
     {
       "id": "585d33cc4419",
@@ -46,20 +38,12 @@
       "score": 3
     },
     {
-      "id": "90edc22014c2",
-      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
-      "url": "https://huggingface.co/papers/2612.12963",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D fram…",
-      "score": 2
-    },
-    {
       "id": "e994925f8c07",
       "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
       "url": "https://huggingface.co/papers/2612.20089",
       "publishedAt": "2026-12-12T00:00:00.000Z",
       "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the …",
-      "score": 2
+      "score": 3
     },
     {
       "id": "259ea1484141",
@@ -67,7 +51,47 @@
       "url": "https://huggingface.co/papers/2612.18018",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing infer…",
+      "score": 3
+    },
+    {
+      "id": "277753802c94",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "url": "https://huggingface.co/papers/2612.22969",
+      "publishedAt": "2026-09-30T00:00:00.000Z",
+      "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve th…",
       "score": 2
+    },
+    {
+      "id": "a70d4220a57a",
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "url": "https://huggingface.co/papers/2612.25078",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not…",
+      "score": 2
+    },
+    {
+      "id": "1704ff46128c",
+      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+      "url": "https://huggingface.co/papers/2612.20218",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "summary": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet…",
+      "score": 2
+    },
+    {
+      "id": "f1b17bb08f17",
+      "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+      "url": "https://huggingface.co/papers/2612.19799",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "summary": "Synthesizing human-object interactions with articulated objects is a challenging task due to the need to coordinate who…",
+      "score": 1
+    },
+    {
+      "id": "689fe2c9cc71",
+      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+      "url": "https://huggingface.co/papers/2612.24939",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the re…",
+      "score": 1
     },
     {
       "id": "c3458bae3f80",
@@ -76,33 +100,9 @@
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "summary": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal…",
       "score": 1
-    },
-    {
-      "id": "a70d4220a57a",
-      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-      "url": "https://huggingface.co/papers/2612.25078",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not…",
-      "score": 1
-    },
-    {
-      "id": "1704ff46128c",
-      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
-      "url": "https://huggingface.co/papers/2612.20218",
-      "publishedAt": "2026-12-12T00:00:00.000Z",
-      "summary": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet…",
-      "score": 1
-    },
-    {
-      "id": "1314a9e47454",
-      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
-      "url": "https://huggingface.co/papers/2612.24482",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such a…",
-      "score": 1
     }
   ],
-  "fetchedAt": "2026-12-16T17:38:08.947Z",
+  "fetchedAt": "2026-12-16T23:35:56.682Z",
   "stale": false,
   "error": null
 }

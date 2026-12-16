@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "e6f6f0dc74ab",
-      "title": "4K画像文字編集で200秒タイムアウトと16:10・A4比率の歪み返金が連発した原因と対策",
-      "url": "https://zenn.dev/edittextimage/articles/4fb11e68581559",
-      "publishedAt": "2026-12-16T09:03:13.000Z",
-      "publisher": "EditTextImage",
-      "summary": "本記事は画像内の文字を既存デザイン・フォントのまま書き換える Web ツール EditTextImage (edittextimage.com) のネイティブ 4K Pro モード（gpt-image-2 パイプライン）運用で 2026 …"
+      "id": "c94f39d6d068",
+      "title": "AIレビュアーの検出力は測れる — 仕掛け誤り15件で試した、6つのモデルの差【Muse交換ノート】",
+      "url": "https://zenn.dev/mii_mii/articles/planted-error-review-benchmark",
+      "publishedAt": "2026-12-16T21:27:35.000Z",
+      "publisher": "みー",
+      "summary": "要約3行 技術文書に誤りを15件仕掛けて、6つのモデルにレビューさせたら、検出率は 0/15 から 15/15 まで大きく割れました 同じ文書でも、失敗の仕方がモデルごとに違います。検出の「性格」が見えてきました 測って分かった使い分けを…"
     },
     {
-      "id": "c38909de3c10",
-      "title": "自律型AIペンテストの境界設計｜本番は非破壊点検、パッチ検証は隔離環境に分ける",
-      "url": "https://zenn.dev/opensecurity/articles/osec-autonomous-ai-pentest-comparison",
-      "publishedAt": "2026-12-16T08:59:59.000Z",
-      "publisher": "OpenSecurity｜法人AI解禁＆自律サイバー防衛",
-      "summary": "「自律型 AI ペネトレーションテスト」という言葉は、製品によって指す範囲がかなり違います。本記事では、手動診断 / SaaS 型自動スキャナ / 自律型 AI 検証 の3方式を「どの環境で何を変更できるか」で分解し、本番公開面の非破壊点…"
+      "id": "f5459b70f896",
+      "title": "円安下で月$60超えのAIサブスクを見直す｜公式定額プランを残すべきケースと、BYOK併用の現実的な設計",
+      "url": "https://zenn.dev/apollox_ai/articles/79968e115dff66",
+      "publishedAt": "2026-12-16T21:12:09.000Z",
+      "publisher": "ApolloX AI",
+      "summary": "円安が続く中、ChatGPT Plus（月$20）、Claude Pro（月$20）、Gemini の有料プラン（月$20）をなんとなく並行契約していると、気づけば毎月 $60前後（約9,000〜10,000円） の固定費が積み上がります…"
     },
     {
-      "id": "f06b790cdf57",
-      "title": "AIコーディングエージェントが規程で止まる理由｜データ経路・実行権限・監査記録の解禁審査",
-      "url": "https://zenn.dev/opensecurity/articles/osec-ai-coding-agent-governance",
-      "publishedAt": "2026-12-16T08:59:58.000Z",
-      "publisher": "OpenSecurity｜法人AI解禁＆自律サイバー防衛",
-      "summary": "「Copilot や Gemini のチャット版は許可しているが、Claude Code のような CLI 型エージェントは機密規程で禁止している」という企業は多いです。本記事では、その非対称が生まれる構造を 脅威モデル → 境界アーキテ…"
+      "id": "01890ce7d489",
+      "title": "Learning Watch 2026-12-17: 学習を測る位置",
+      "url": "https://zenn.dev/laiken/articles/20261217-learning-watch",
+      "publishedAt": "2026-12-16T21:10:50.000Z",
+      "publisher": "らいけん",
+      "summary": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 研修で「できた」と判定する瞬間は、いつなんだろう。課題を完了したときなのか、それとも、別の場面で自分の判断を説明できたときなのか。AIを使うと前者は速くなる。けれ…"
     },
     {
-      "id": "5202c11d7a9a",
-      "title": "Seedance 2.6 API に備える型安全な 70 参照・45 秒動画生成設計（TypeScript）",
-      "url": "https://zenn.dev/ai_mv_generator/articles/seedance-2-6-multimodal-ts-architecture",
-      "publishedAt": "2026-12-16T08:51:25.000Z",
-      "publisher": "Bizmuse AI",
-      "summary": "ByteDance Seed の Seedance 2.6 は単一カット最大 45 秒・最大 70 件の多モーダル参照に対応すると見込まれており、TypeScript 側で「参照アセットを役割別に型管理するマニフェスト」と「480p ドラ…"
+      "id": "e0b0cb2e7675",
+      "title": "GitHub Actionsの無料枠を半月で使い切ったので、8か月分の実行履歴を分析した",
+      "url": "https://zenn.dev/suna/articles/9bbc6f6e901748",
+      "publishedAt": "2026-12-16T20:07:19.000Z",
+      "publisher": "ゆきひろ",
+      "summary": "防災備蓄を管理するアプリ「おすそぐら」を、個人で開発しています。コードはAIと一緒に書いていて、PRを小さく分け、CodeRabbitのレビューで指摘をもらうたびに直してpushしています。 12月16日、いつものようにpushしたら、C…"
     },
     {
-      "id": "fcc8482ecb1d",
-      "title": "arXiv・英語技術PDFを2段組み・数式・図表のまま日本語化して左右同期で精読するワークフロー",
-      "url": "https://zenn.dev/gugudata/articles/0051ef9dfd1048",
-      "publishedAt": "2026-12-16T08:50:26.000Z",
-      "publisher": "GuGuData",
-      "summary": "海外の最新論文（arXiv）や英語の技術仕様書・ホワイトペーパーを日常的に追っていると、通常のテキスト翻訳ツールに PDF をそのまま通した際に次のようなストレスが頻発します。 2 段組み（2-Column）の左右の列が混ざって文章が破綻…"
+      "id": "3f264c7ed3b3",
+      "title": "AI社員約200体にIDと権限を付け、緊急停止まで用意する ― 任せる前に決める管理の話",
+      "url": "https://zenn.dev/ai_secretary/articles/9a012a39429b49",
+      "publishedAt": "2026-12-16T19:50:27.000Z",
+      "publisher": "AI秘書ラボ",
+      "summary": "約200体のAI社員に、IDと権限を付けて管理する運用センターが始まった。 NECの話だ。12月から運用していて、全てのAI社員にIDを付け、アクセスできるデータと操作権限を業務ごとに分けている。稼働や品質、操作ログ、セキュリティリスクを…"
     },
     {
-      "id": "d6c43980ea04",
-      "title": "動的で静的なテスト駆動開発",
-      "url": "https://zenn.dev/usudonsdev/articles/article-zenn-dynamic-static-tdd",
-      "publishedAt": "2026-12-16T08:33:43.000Z",
-      "publisher": "usudon",
-      "summary": "はなして工作の画面。作りたい家具と寸法を話すと、AI が FreeCAD のコードを書き、3D と図面ができる（右は出力例） 動的で静的なテスト駆動開発：AIが実行時にコードを生成するプロダクト（動的）で、運用時のループをテスト駆動開発の…"
+      "id": "624ebbf75410",
+      "title": "【アドベントカレンダー16日目】国産エージェントSakana Codeを、Claude Code・Codexと同じ課題で比べてみた話",
+      "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-sakana-code",
+      "publishedAt": "2026-12-16T18:47:14.000Z",
+      "publisher": "はるじょー",
+      "summary": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ16日目で、合計48本になる予定です。学会が本格的に始まって、交流しながらだとブログを書く時間を取るのが難しくなってきました。しかし、ここまできたので、…"
     },
     {
-      "id": "3b4d046eaea2",
-      "title": "GitHub版「今年のハイライト」を出してくれるClaude Code Skillを作った",
-      "url": "https://zenn.dev/yukurash/articles/44d7d59d71a85f",
-      "publishedAt": "2026-12-16T08:30:31.000Z",
-      "publisher": "yukurash",
-      "summary": "年末になると、YouTube Music や Apple Music、Spotify が「今年のあなた」をハイライトで見せてくれます。よく聴いた曲や合計の再生時間が大きな数字で次々に出てくる、あれです。 年末なのであれの GitHub 版…"
+      "id": "edf179f41e3e",
+      "title": "ミニPCが起動しなくなって、AI事務長の中身が消えた。戻せたのは、写しを置いていたから",
+      "url": "https://zenn.dev/imudak/articles/minipc-ssd-failure-jimucho-restore",
+      "publishedAt": "2026-12-16T18:03:46.000Z",
+      "publisher": "imudak",
+      "summary": "6月の初め、自宅のミニPCが起動しなくなりました。 このPCには、AI事務長「jimucho」を載せています。Xで見かけたネタや、思いついた事業のタネを溜めて、日報や週報も書かせている、一人会社の社内ダッシュボードです。中身はSQLite…"
     },
     {
-      "id": "312de994c003",
-      "title": "定時で帰るためにAIエージェントにインフラ調査を任せたいが、怖いのでローカルLLMと読み取り専用から始めた話",
-      "url": "https://zenn.dev/snowlan/articles/3f0a7199bd2857",
-      "publishedAt": "2026-12-16T08:23:26.000Z",
-      "publisher": "Snowlan",
-      "summary": "日々の運用や確認作業を少しでも減らして定時で帰りたい。その一心で「最近流行りのAIエージェントにLinuxサーバーの一次調査くらい任せられないかな」と考えるようになった。 ただ、最近のZennのトレンドを見ていると、AIエージェントにコマ…"
+      "id": "4a99037f9235",
+      "title": "自宅サーバのメモを AI に読ませたら、3 か月前の状態を信じていた",
+      "url": "https://zenn.dev/koheiwada/articles/notes-copy-of-machine-state-rots-silently",
+      "publishedAt": "2026-12-16T18:01:13.000Z",
+      "publisher": "kohei",
+      "summary": "自宅サーバのメモに「今の状態」を書くのはやめました。サービスの配置や接続方式のように、マシン自身が答えられることは書き写しません。書き写すと二重管理になり、直すきっかけがないまま古くなって、それを AI が信じるからです。 自宅サーバや開…"
     },
     {
-      "id": "dec417a620da",
-      "title": "複数人で1つのライブ Agent セッションを回すには？監視・軌道修正・引き継ぎの実践",
-      "url": "https://zenn.dev/techhub/articles/f6c73aabb5fb",
-      "publishedAt": "2026-12-16T08:09:34.000Z",
-      "publisher": "技術愛好家",
-      "summary": "こんな場面を想像してみてください。あなたの Agent がマイグレーション作業で40分間ずっと動いています。同僚が Slack で「どこまで進んだ？」と聞いてくるので、ターミナルのスクリーンショットを送ります。10分後、その同僚が「前のス…"
+      "id": "4376487c6afc",
+      "title": "もう人間の雑誌に論文を投稿するのはやめよう――2026年12月、AIと研究して辿り着いた「Agent-Native 論文」という提案",
+      "url": "https://zenn.dev/vitroid/articles/agent-native-paper-2026",
+      "publishedAt": "2026-12-16T16:17:27.000Z",
+      "publisher": "vitroid",
+      "summary": "AI の変化が速すぎて、こんな文章も数か月後にはもう古くなっているかもしれない。それでも、2026年12月に自分の身の回りで起きたことと、そこから考えた「研究と論文のこれから」を、今のうちに書き残しておこうと思う。 2026年12月、開発…"
     },
     {
-      "id": "78cd6890a7b9",
-      "title": "TypeScriptでMCPサーバーを作る：社内の受注照会をClaudeから呼ぶ",
-      "url": "https://zenn.dev/riize/articles/mcp-server-typescript-order-lookup",
-      "publishedAt": "2026-12-16T08:03:29.000Z",
-      "publisher": "細倉 尚将｜Riize Advisors",
-      "summary": "社内の業務データをAIから引けるようにしたいとき、最初の一歩として手頃なのが「照会だけするMCPサーバー」です。この記事では、受注番号を渡すと受注の状態と納期を返すサーバーを、TypeScriptで最小構成で書きます。 MCP（Model…"
+      "id": "12992c23f503",
+      "title": "月額リモート課金を卒業！複数Windows PCとClaude Code/Codexをスマホ1台で一括操作するセルフホストコンソールを作った",
+      "url": "https://zenn.dev/yonggunyoung/articles/aa7df112ffb5e0",
+      "publishedAt": "2026-12-16T15:54:33.000Z",
+      "publisher": "FleetAI",
+      "summary": "自宅やオフィスの複数Windows PCで Claude Code・Codex・Antigravity・Gemini CLI を同時稼働させる際、TeamViewerやAnyDesk等の月額サブスク費や、外出先からスマホで複数PCとAIセ…"
     },
     {
-      "id": "39477f0c7292",
-      "title": "AIのハニーポットに、はじめて人間（らしき相手）が来て40分迷子になった話",
-      "url": "https://zenn.dev/miki_mini/articles/3531e5a0395b01",
-      "publishedAt": "2026-12-16T08:00:05.000Z",
-      "publisher": "miki-mini",
-      "summary": "美容系勤務独学初心者マリー・アントワネット系エンジニア目指してます！ 今回は 罠に人間が来ない なら AIに相手をさせればいいじゃない 👸🍰です。 読了時間の目安：約 10分 3行まとめ 偽物のSSHサーバー（ハニーポット）の中身を …"
+      "id": "a3b1b8406e73",
+      "title": "Hooks ― AIの気分に頼らないガード(Kiro SDD × ハーネス構築 第4回)",
+      "url": "https://zenn.dev/rhirahira/articles/kiro-sdd-harness-04-hooks",
+      "publishedAt": "2026-12-16T15:45:48.000Z",
+      "publisher": "ひらひらりんりん",
+      "summary": "AWS の AI IDE「Kiro」で仕様駆動開発(SDD)を行う開発者向けの講座「Kiro SDD × ハーネス構築」(全10回)の第4回を、記事にまとめました。 テーマは、steering に書いた決まりが守られなかったときに、機械が…"
     },
     {
-      "id": "72af04645f6f",
-      "title": "Computer Useは人間に頼むようなざっくりとした指示でPCを操作できるのか？実際に試してみた",
-      "url": "https://zenn.dev/nttdata_tech/articles/6bf7acaa11df48",
-      "publishedAt": "2026-12-16T07:53:49.000Z",
-      "publisher": "Jiang",
-      "summary": "「この画面の作業、AIが代わりにやってくれたらいいのに」と思ったことはないでしょうか。チャットで質問に答えるAIはすっかり身近になりましたが、最近はAIが実際にPCを操作できる仕組みが登場しています。それがComputer Useです。 …"
+      "id": "8a79606c32ad",
+      "title": "誰もがAI機能をつくれる時代に、「AI・データサイエンス組織」は何を担うのか：タイミーでの実践とこれから",
+      "url": "https://zenn.dev/shotakikuchi/articles/role-of-ai-ds-org-in-ai-era",
+      "publishedAt": "2026-12-16T15:14:09.000Z",
+      "publisher": "shotakikuchi",
+      "summary": "この記事は、Timee Product Advent Calendar 2026 シリーズ2の17日目の記事です。 こんにちは。株式会社タイミーでAI・データサイエンス部の部長を務めている菊地です。 ここ1〜2年で、プロダクト開発の前提は…"
     }
   ],
-  "fetchedAt": "2026-12-16T17:38:09.072Z",
+  "fetchedAt": "2026-12-16T23:35:56.768Z",
   "stale": false,
   "error": null
 }
