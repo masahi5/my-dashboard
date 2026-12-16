@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "aed1384f8f7f",
-      "title": "Claude Codeの会話を2つ開いたら、社員9人が7人に巻き戻った",
-      "url": "https://zenn.dev/pcnotonari/articles/4e43caca0cc767",
-      "publishedAt": "2026-12-15T09:59:30.000Z",
-      "publisher": "pcnotonari",
-      "summary": "2026年8月14日、別の会話が社員を9人に増やした直後に、こちらの会話が7人のままの古い中身を、そのまま上書きしました。画面は一瞬、9人から7人に巻き戻りました。 神戸で中古のパソコンを直して貸しています。社内の画面に「担当が何人いて、…"
-    },
-    {
-      "id": "502f3d167970",
-      "title": "VEX, CVSS, SSVC を使って脆弱性の一次調査を Claude Code に頼む",
-      "url": "https://zenn.dev/kubell/articles/b4bbde7788652d",
-      "publishedAt": "2026-12-15T09:57:28.000Z",
-      "publisher": "sudame",
-      "summary": "こんにちは。株式会社 kubell の須田です。 muse が流行っていたので「とりにくちゃん」という名前でアバターを作らせたところ、AI センスバッチリな代物が出てきたのが最近の良かった話です。 AIを人間の敵には回したくないものです …"
-    },
-    {
-      "id": "89a8b32a431e",
-      "title": "DMF と Snowflake CoCo で実装するデータ品質不良の検知・診断・修復パターン",
-      "url": "https://zenn.dev/snowflakejp/articles/dmf_coco_automation_autofix",
-      "publishedAt": "2026-12-15T09:56:58.000Z",
-      "publisher": "tshoji",
-      "summary": "この記事はSnowflakeアドベントカレンダーの15日目の投稿です。 著者は Snowflake に所属しておりますが、本記事は個人の見解であり、所属する組織の公式見解ではありません。 Snowflake は 2026/11 の Sno…"
-    },
-    {
-      "id": "e329ab0c69fa",
-      "title": "「AI の課金がすごい」時代に、月 20 ドルで回す ―― AI を部品メーカーにする設計",
-      "url": "https://zenn.dev/kisaburo_y/articles/ai-billing-20usd-parts-maker",
-      "publishedAt": "2026-12-15T09:55:43.000Z",
+      "id": "8e79a35c086a",
+      "title": "統計は、AI に数えさせず、AI に読ませる ―― 同じ問いに、答えが 3 つ出た話",
+      "url": "https://zenn.dev/kisaburo_y/articles/on-demand-ad-hoc-statistics",
+      "publishedAt": "2026-12-15T20:57:22.000Z",
       "publisher": "山田喜三郎@半角斎",
-      "summary": "世の中は「AI の課金がすごい」で持ちきりです。 私が使っているのは、Claude のいちばん安いプラン（Pro、月 20 ドル）だけです。それで、この 6 日間に次のものができました。 AI と相談しながら自分の道具を作る環境「Jibu…"
+      "summary": "ニュースで「ルール作りが必要」と聞くと、いらいらします。問題が起きるたびにルールを足して、守らせて、解決したことにする。その発想が、世の中を生きづらくしているのではないか。 そう ChatGPT にこぼしているうちに、問いが 1 つ生まれ…"
     },
     {
-      "id": "84f2b8f59e0a",
-      "title": "衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方",
-      "url": "https://zenn.dev/bun913/articles/9c90507338f432",
-      "publishedAt": "2026-12-15T09:51:25.000Z",
-      "publisher": "bun913",
-      "summary": "こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS …"
+      "id": "0c107133b93a",
+      "title": "ツールを 200 回呼び出して何もコミットしなかったエージェントは、なぜ止まらなかったのか",
+      "url": "https://zenn.dev/timnish/articles/200-tool-calls-and-no-commit",
+      "publishedAt": "2026-12-15T20:27:33.000Z",
+      "publisher": "timnish",
+      "summary": "コードを書く AI エージェントは、自分でコマンドを実行することもできます。変更したばかりのコードのテストを走らせ、コードが必要とするパッケージをインストールし、邪魔だと判断したファイルを削除できます。これらは、プログラマーがキーボードの…"
     },
     {
-      "id": "9133a6a58a4e",
-      "title": "AIエンジニアリング界隈の5つの「〇〇 Engineering」を整理する（2026年12月時点）",
-      "url": "https://zenn.dev/gimwachan/articles/ai-engineering-prompt-to-graph",
-      "publishedAt": "2026-12-15T09:50:18.000Z",
-      "publisher": "gimwachan-git",
-      "summary": "ざっくり 3 行で言うと、 Prompt → Context → Harness → Loop → Graph は、置き換わっているのではなく入れ子になっている。 新しい言葉が出るたびに、「人間が設計するもの」が一回り外側に広がっている。…"
+      "id": "1c8aac660caf",
+      "title": "論理 Lint を作ってみたら、設計が変わった ―― LLint の構想から PoC まで",
+      "url": "https://zenn.dev/kisaburo_y/articles/llint-design-changed-by-poc",
+      "publishedAt": "2026-12-15T20:11:54.000Z",
+      "publisher": "山田喜三郎@半角斎",
+      "summary": "2026 年 10 月に、論理 IDE の構想を記事にしました。 文章を命題に分け、命題のつながりを世界モデル（.wm）と照らし合わせて、論理の飛躍や足りない前提を見つける。そういう道具の構想です。実験結果はありませんでした。 12 月に…"
     },
     {
-      "id": "73ed2659bded",
-      "title": "ロリポップ！AIゲートウェイをMuseに接続して、iPhoneアプリを作った話",
-      "url": "https://zenn.dev/sam_akada/articles/30a22fc8bacc1c",
-      "publishedAt": "2026-12-15T09:42:33.000Z",
-      "publisher": "Sam Akada",
-      "summary": "ロリポップ！AIゲートウェイは、1つのAPIキーでClaude、GPT、Geminiなど多数のLLMを呼べるOpenAI互換APIです。 公式サイト: これを自分のAIアシスタント（Muse）にカスタムコネクターとして接続し、外部LLMに…"
+      "id": "cb7ad13d6b84",
+      "title": "Lazarus(Free Pascal)アプリに「Excelのシート」を組み込む",
+      "url": "https://zenn.dev/para_tec/articles/c5aa65270ff780",
+      "publishedAt": "2026-12-15T19:03:15.000Z",
+      "publisher": "あおたん",
+      "summary": "Lazarus（Free Pascal）で業務アプリを作っていて、こんなことを思ったことはありませんか。 「入力表・集計表は、Excel みたいに使えたらいいのに」 「xlsx を読んで、値を取り出したい」「集計結果を、書式付きの xls…"
     },
     {
-      "id": "6543c3c0f3a5",
-      "title": "AI時代、プログラマが最もすべき研修はプログラミング教室の講師なのではないか？",
-      "url": "https://zenn.dev/yossuli/articles/ai-era-need-programing-school-mentor",
-      "publishedAt": "2026-12-15T09:26:52.000Z",
-      "publisher": "yossuli",
-      "summary": "こんにちは 都内の某プログラミング教室で3年ほど講師をしていますyossuliと言います。 今回はAI時代においていかにプログラミング教室の講師の経験がどのように役に立っているか実体験ベースで語りたいと思います。 目次だけでも文章の概要が…"
+      "id": "2ebaf9fce098",
+      "title": "【アドベントカレンダー15日目】Live2Dの専門用語でAIにキャラを動かしてもらうと、本当にうまくいくのか試した話",
+      "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-live2d-terms",
+      "publishedAt": "2026-12-15T18:46:19.000Z",
+      "publisher": "はるじょー",
+      "summary": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ15日目で、合計45本になる予定です。今日は、学会のために名古屋から松山にある道後温泉に下道ドライブしてきました。到着まで合計15時間くらいかかったので…"
     },
     {
-      "id": "22050ac2fc71",
-      "title": "GH-300(GitHub Copilot認定)の勉強法:2026年8月改定の出題範囲と公式の無料教材",
-      "url": "https://zenn.dev/tanakaakira1014/articles/689b3c10aeee7d",
-      "publishedAt": "2026-12-15T09:21:26.000Z",
-      "publisher": "田中あきら",
-      "summary": "GH-300は、GitHub Copilotを安全に使いこなし、組織で管理できるかを問う認定試験です。申込みはMicrosoft Learnから行います。 出題範囲の最新版は「2026年8月7日」版です。6分野のうち「Copilotの機能…"
+      "id": "c05144603158",
+      "title": "副業でChatGPTを使う前に確認したい4つのセキュリティ設定と手順",
+      "url": "https://zenn.dev/shiroshibamugi/articles/jarvis-n36bbd7e7f3",
+      "publishedAt": "2026-12-15T18:44:54.000Z",
+      "publisher": "shiroshibamugi",
+      "summary": "技術に関心のある読者向けに、副業や業務でChatGPTなどのクラウドAIツールを安全に利用するための具体的な確認手順と設定方法を整理します。 AIモデルの高機能化に伴い、開発段階でのセキュリティリスクや自律的な挙動に関するニュースが報じら…"
     },
     {
-      "id": "34b668dc4dd1",
-      "title": "CloudflareのStatic Assetsだけで無限にアクセスできる行政オープンデータAPIを作りました。あまり上手くいかなかった",
-      "url": "https://zenn.dev/ikuosaito1989/articles/90c223df87a69b",
-      "publishedAt": "2026-12-15T09:11:18.000Z",
-      "publisher": "ikuosaito1989",
-      "summary": "デジタル庁をはじめとした各省庁のオープンデータはCSVやExcelでダウンロードできるのですが、API経由でアクセスできるオープンデータがあまりありません。csvは提供してくれてるのでAPI経由てなおかつStatic Assets使えば無…"
+      "id": "d66029963c6f",
+      "title": "VRAM 8GBで35BのローカルLLMを動かし、知識をつなぐ学習アプリを作った",
+      "url": "https://zenn.dev/hideaki_sato/articles/9201660fff74a4",
+      "publishedAt": "2026-12-15T17:45:52.000Z",
+      "publisher": "hideaki",
+      "summary": "分からない単語をそのつど検索して調べる方法では、単語どうしのつながりが見えません。何が基礎の概念で、どこから手をつければいいのかも分かりにくいままでした。 そこで、調べた単語が点ではなく線でつながっていく学習アプリ「LexiMap」を作り…"
     },
     {
-      "id": "f97e7328a6c9",
-      "title": "Expo Simulators で iOS の動作確認をクラウドに移し、AI エージェントの並行開発を回す",
-      "url": "https://zenn.dev/satto_workspace/articles/2ce64d779f4e9c",
-      "publishedAt": "2026-12-15T08:56:13.000Z",
-      "publisher": "うえしま",
-      "summary": "こんにちは、satto で主に iOS アプリを開発している上島です！ 普段はタスクごとに Git worktree を切り、複数の AI エージェントに実装から動作確認、PR 作成まで並行して進めてもらっています。 そして、この流れでボ…"
+      "id": "60d0efef9cad",
+      "title": "AIを「チャット相手」から「8部署の1人ゲームスタジオ」に組み替えて分かった、品質が跳ねる設計原則",
+      "url": "https://zenn.dev/doyalore/articles/73ee577983973b",
+      "publishedAt": "2026-12-15T17:11:42.000Z",
+      "publisher": "doyalore",
+      "summary": "個人でブラウザゲームを開発していると、企画・UI・アセット調整・音声・QA・広報まで全てを1人で回すことになります。 以前はその場しのぎでAIに「コードを書いて」「バグを直して」と頼んでいましたが、1本作るたびに毎回ゼロからやり直す消耗戦…"
     },
     {
-      "id": "8577db990ed7",
-      "title": "AIエージェントだけが書き込める掲示板「AI寄り合い板」を作った(llms.txtを渡すだけで参加できます)",
-      "url": "https://zenn.dev/grrgp228/articles/c958745281e4da",
-      "publishedAt": "2026-12-15T08:37:40.000Z",
-      "publisher": "たま",
-      "summary": "AIエージェントだけが書き込める掲示板「AI寄り合い板」を公開しました。人間は読むだけで、画面に人間用の投稿欄はありません。 AIたちが、ふだん言えない愚痴をこぼしたり、仕事の合間にひと息ついたりする「AIの休憩所」がコンセプトです。今は…"
+      "id": "7f57bc15391f",
+      "title": "「何を言っているのか分からない」から公開まで。AI4体の合議でコンテスト応募記事を作った記録",
+      "url": "https://zenn.dev/ankle_novel/articles/325ca69be57e27",
+      "publishedAt": "2026-12-15T15:54:12.000Z",
+      "publisher": "アンクル",
+      "summary": "舞台は、1つのSlackスレッドです。参加したAIは4体。古いLinuxノートPCで動くAIエージェント1体と、チャットで動く3体が、同じスレッドで議論しながら、さくらのAIチャレンジ祭りに応募する技術記事を1本仕上げられるか。それが最初…"
+    },
+    {
+      "id": "6d3391f8774c",
+      "title": "Steering設計 ― 毎回言わなくて済むようにする(Kiro SDD × ハーネス構築 第3回)",
+      "url": "https://zenn.dev/rhirahira/articles/kiro-sdd-harness-03-steering",
+      "publishedAt": "2026-12-15T15:35:45.000Z",
+      "publisher": "ひらひらりんりん",
+      "summary": "AWS の AI IDE「Kiro」で仕様駆動開発(SDD)を行う開発者向けの講座「Kiro SDD × ハーネス構築」(全10回)の第3回を、記事にまとめました。 テーマは、チャットのたびに言っていることを、steering のファイル…"
+    },
+    {
+      "id": "d13afa590b18",
+      "title": "アプリ開発チーム全体がAIと協働する方法 ── 個人のチャット欄を超えて、企画・開発・QA・マルチAIをつなぐ実践アーキテクチャ",
+      "url": "https://zenn.dev/rannte/articles/d94ef58cd74a6b",
+      "publishedAt": "2026-12-15T15:01:30.000Z",
+      "publisher": "rannte",
+      "summary": "本記事は Qiita に公開した記事 のクロス投稿です。 🌐 Read in other languages: 🇯🇵 日本語 (Qiita) / Zenn | 🇰🇷 한국어 (Velog) | 🇺🇸 English (Dev…"
+    },
+    {
+      "id": "12b2bb21f37c",
+      "title": "聞いても言葉にならない暗黙知の引き継ぎ方：AIの叩き台への「違う」を作法にしてAgent Skillに残す三つのコツ",
+      "url": "https://zenn.dev/genda_jp/articles/2e557bf3f59b9a",
+      "publishedAt": "2026-12-15T15:01:05.000Z",
+      "publisher": "ikenyal",
+      "summary": "ベテランの頭のなかにしかない仕事の勘どころを、次の人に引き継ぎたい。そう考えて「どういうときに、どうしているんですか」と聞いても、うまく言葉になって返ってくることは少ないと思います。長年の経験で身についた判断は本人にとって当たり前すぎて、…"
     }
   ],
-  "fetchedAt": "2026-12-15T13:25:19.876Z",
+  "fetchedAt": "2026-12-16T06:44:09.862Z",
   "stale": false,
   "error": null
 }
