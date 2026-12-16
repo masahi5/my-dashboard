@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "0a8d8c09dffd",
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "url": "https://huggingface.co/papers/2612.22573",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3…",
-      "score": 50
-    },
-    {
-      "id": "24451d2a1b0f",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "url": "https://huggingface.co/papers/2612.22951",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must cre…",
-      "score": 43
-    },
-    {
-      "id": "31b4de49884f",
-      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
-      "url": "https://huggingface.co/papers/2612.13532",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across …",
-      "score": 17
-    },
-    {
-      "id": "258a6424734c",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "url": "https://huggingface.co/papers/2612.24999",
+      "id": "e04e4fc3ddc5",
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "url": "https://huggingface.co/papers/2612.24502",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies desi…",
-      "score": 12
+      "summary": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization mak…",
+      "score": 10
     },
     {
-      "id": "a00d32586feb",
-      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
-      "url": "https://huggingface.co/papers/2612.15996",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibi…",
-      "score": 8
-    },
-    {
-      "id": "571bc5df913c",
-      "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
-      "url": "https://huggingface.co/papers/2612.21700",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Video understanding systems answer questions about individual videos and retrieve evidence across large collections. Le…",
-      "score": 5
-    },
-    {
-      "id": "cfa45d34f865",
-      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-      "url": "https://huggingface.co/papers/2612.24780",
+      "id": "851d52e9bbaf",
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+      "url": "https://huggingface.co/papers/2612.24625",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visua…",
+      "summary": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks …",
+      "score": 7
+    },
+    {
+      "id": "1c32ff997584",
+      "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+      "url": "https://huggingface.co/papers/2612.15111",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact…",
+      "score": 6
+    },
+    {
+      "id": "dc1b5851fd56",
+      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+      "url": "https://huggingface.co/papers/2612.24280",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM…",
+      "score": 6
+    },
+    {
+      "id": "585d33cc4419",
+      "title": "Fish Audio Automatic Turn Detection Technical Report",
+      "url": "https://huggingface.co/papers/2612.21921",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semant…",
       "score": 3
     },
     {
-      "id": "e6969b6d640f",
-      "title": "Finding scientific opportunities for artificial intelligence",
-      "url": "https://huggingface.co/papers/2612.23625",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI coul…",
+      "id": "90edc22014c2",
+      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
+      "url": "https://huggingface.co/papers/2612.12963",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D fram…",
       "score": 2
     },
     {
-      "id": "03c0db24379a",
-      "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
-      "url": "https://huggingface.co/papers/2612.24370",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop con…",
+      "id": "e994925f8c07",
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "url": "https://huggingface.co/papers/2612.20089",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the …",
       "score": 2
     },
     {
-      "id": "9752883685a6",
-      "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
-      "url": "https://huggingface.co/papers/2612.24932",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forwar…",
+      "id": "259ea1484141",
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "url": "https://huggingface.co/papers/2612.18018",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing infer…",
       "score": 2
     },
     {
-      "id": "d749fbc282b0",
-      "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
-      "url": "https://huggingface.co/papers/2612.24195",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstructi…",
+      "id": "c3458bae3f80",
+      "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+      "url": "https://huggingface.co/papers/2612.12715",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal…",
       "score": 1
     },
     {
-      "id": "5794c027246a",
-      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
-      "url": "https://huggingface.co/papers/2612.12933",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shall…",
+      "id": "a70d4220a57a",
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "url": "https://huggingface.co/papers/2612.25078",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not…",
+      "score": 1
+    },
+    {
+      "id": "1704ff46128c",
+      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+      "url": "https://huggingface.co/papers/2612.20218",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "summary": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet…",
+      "score": 1
+    },
+    {
+      "id": "1314a9e47454",
+      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+      "url": "https://huggingface.co/papers/2612.24482",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such a…",
       "score": 1
     }
   ],
-  "fetchedAt": "2026-12-16T06:44:09.771Z",
+  "fetchedAt": "2026-12-16T17:38:08.947Z",
   "stale": false,
   "error": null
 }

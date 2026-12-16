@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "8e79a35c086a",
-      "title": "統計は、AI に数えさせず、AI に読ませる ―― 同じ問いに、答えが 3 つ出た話",
-      "url": "https://zenn.dev/kisaburo_y/articles/on-demand-ad-hoc-statistics",
-      "publishedAt": "2026-12-15T20:57:22.000Z",
-      "publisher": "山田喜三郎@半角斎",
-      "summary": "ニュースで「ルール作りが必要」と聞くと、いらいらします。問題が起きるたびにルールを足して、守らせて、解決したことにする。その発想が、世の中を生きづらくしているのではないか。 そう ChatGPT にこぼしているうちに、問いが 1 つ生まれ…"
+      "id": "e6f6f0dc74ab",
+      "title": "4K画像文字編集で200秒タイムアウトと16:10・A4比率の歪み返金が連発した原因と対策",
+      "url": "https://zenn.dev/edittextimage/articles/4fb11e68581559",
+      "publishedAt": "2026-12-16T09:03:13.000Z",
+      "publisher": "EditTextImage",
+      "summary": "本記事は画像内の文字を既存デザイン・フォントのまま書き換える Web ツール EditTextImage (edittextimage.com) のネイティブ 4K Pro モード（gpt-image-2 パイプライン）運用で 2026 …"
     },
     {
-      "id": "0c107133b93a",
-      "title": "ツールを 200 回呼び出して何もコミットしなかったエージェントは、なぜ止まらなかったのか",
-      "url": "https://zenn.dev/timnish/articles/200-tool-calls-and-no-commit",
-      "publishedAt": "2026-12-15T20:27:33.000Z",
-      "publisher": "timnish",
-      "summary": "コードを書く AI エージェントは、自分でコマンドを実行することもできます。変更したばかりのコードのテストを走らせ、コードが必要とするパッケージをインストールし、邪魔だと判断したファイルを削除できます。これらは、プログラマーがキーボードの…"
+      "id": "c38909de3c10",
+      "title": "自律型AIペンテストの境界設計｜本番は非破壊点検、パッチ検証は隔離環境に分ける",
+      "url": "https://zenn.dev/opensecurity/articles/osec-autonomous-ai-pentest-comparison",
+      "publishedAt": "2026-12-16T08:59:59.000Z",
+      "publisher": "OpenSecurity｜法人AI解禁＆自律サイバー防衛",
+      "summary": "「自律型 AI ペネトレーションテスト」という言葉は、製品によって指す範囲がかなり違います。本記事では、手動診断 / SaaS 型自動スキャナ / 自律型 AI 検証 の3方式を「どの環境で何を変更できるか」で分解し、本番公開面の非破壊点…"
     },
     {
-      "id": "1c8aac660caf",
-      "title": "論理 Lint を作ってみたら、設計が変わった ―― LLint の構想から PoC まで",
-      "url": "https://zenn.dev/kisaburo_y/articles/llint-design-changed-by-poc",
-      "publishedAt": "2026-12-15T20:11:54.000Z",
-      "publisher": "山田喜三郎@半角斎",
-      "summary": "2026 年 10 月に、論理 IDE の構想を記事にしました。 文章を命題に分け、命題のつながりを世界モデル（.wm）と照らし合わせて、論理の飛躍や足りない前提を見つける。そういう道具の構想です。実験結果はありませんでした。 12 月に…"
+      "id": "f06b790cdf57",
+      "title": "AIコーディングエージェントが規程で止まる理由｜データ経路・実行権限・監査記録の解禁審査",
+      "url": "https://zenn.dev/opensecurity/articles/osec-ai-coding-agent-governance",
+      "publishedAt": "2026-12-16T08:59:58.000Z",
+      "publisher": "OpenSecurity｜法人AI解禁＆自律サイバー防衛",
+      "summary": "「Copilot や Gemini のチャット版は許可しているが、Claude Code のような CLI 型エージェントは機密規程で禁止している」という企業は多いです。本記事では、その非対称が生まれる構造を 脅威モデル → 境界アーキテ…"
     },
     {
-      "id": "cb7ad13d6b84",
-      "title": "Lazarus(Free Pascal)アプリに「Excelのシート」を組み込む",
-      "url": "https://zenn.dev/para_tec/articles/c5aa65270ff780",
-      "publishedAt": "2026-12-15T19:03:15.000Z",
-      "publisher": "あおたん",
-      "summary": "Lazarus（Free Pascal）で業務アプリを作っていて、こんなことを思ったことはありませんか。 「入力表・集計表は、Excel みたいに使えたらいいのに」 「xlsx を読んで、値を取り出したい」「集計結果を、書式付きの xls…"
+      "id": "5202c11d7a9a",
+      "title": "Seedance 2.6 API に備える型安全な 70 参照・45 秒動画生成設計（TypeScript）",
+      "url": "https://zenn.dev/ai_mv_generator/articles/seedance-2-6-multimodal-ts-architecture",
+      "publishedAt": "2026-12-16T08:51:25.000Z",
+      "publisher": "Bizmuse AI",
+      "summary": "ByteDance Seed の Seedance 2.6 は単一カット最大 45 秒・最大 70 件の多モーダル参照に対応すると見込まれており、TypeScript 側で「参照アセットを役割別に型管理するマニフェスト」と「480p ドラ…"
     },
     {
-      "id": "2ebaf9fce098",
-      "title": "【アドベントカレンダー15日目】Live2Dの専門用語でAIにキャラを動かしてもらうと、本当にうまくいくのか試した話",
-      "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-live2d-terms",
-      "publishedAt": "2026-12-15T18:46:19.000Z",
-      "publisher": "はるじょー",
-      "summary": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ15日目で、合計45本になる予定です。今日は、学会のために名古屋から松山にある道後温泉に下道ドライブしてきました。到着まで合計15時間くらいかかったので…"
+      "id": "fcc8482ecb1d",
+      "title": "arXiv・英語技術PDFを2段組み・数式・図表のまま日本語化して左右同期で精読するワークフロー",
+      "url": "https://zenn.dev/gugudata/articles/0051ef9dfd1048",
+      "publishedAt": "2026-12-16T08:50:26.000Z",
+      "publisher": "GuGuData",
+      "summary": "海外の最新論文（arXiv）や英語の技術仕様書・ホワイトペーパーを日常的に追っていると、通常のテキスト翻訳ツールに PDF をそのまま通した際に次のようなストレスが頻発します。 2 段組み（2-Column）の左右の列が混ざって文章が破綻…"
     },
     {
-      "id": "c05144603158",
-      "title": "副業でChatGPTを使う前に確認したい4つのセキュリティ設定と手順",
-      "url": "https://zenn.dev/shiroshibamugi/articles/jarvis-n36bbd7e7f3",
-      "publishedAt": "2026-12-15T18:44:54.000Z",
-      "publisher": "shiroshibamugi",
-      "summary": "技術に関心のある読者向けに、副業や業務でChatGPTなどのクラウドAIツールを安全に利用するための具体的な確認手順と設定方法を整理します。 AIモデルの高機能化に伴い、開発段階でのセキュリティリスクや自律的な挙動に関するニュースが報じら…"
+      "id": "d6c43980ea04",
+      "title": "動的で静的なテスト駆動開発",
+      "url": "https://zenn.dev/usudonsdev/articles/article-zenn-dynamic-static-tdd",
+      "publishedAt": "2026-12-16T08:33:43.000Z",
+      "publisher": "usudon",
+      "summary": "はなして工作の画面。作りたい家具と寸法を話すと、AI が FreeCAD のコードを書き、3D と図面ができる（右は出力例） 動的で静的なテスト駆動開発：AIが実行時にコードを生成するプロダクト（動的）で、運用時のループをテスト駆動開発の…"
     },
     {
-      "id": "d66029963c6f",
-      "title": "VRAM 8GBで35BのローカルLLMを動かし、知識をつなぐ学習アプリを作った",
-      "url": "https://zenn.dev/hideaki_sato/articles/9201660fff74a4",
-      "publishedAt": "2026-12-15T17:45:52.000Z",
-      "publisher": "hideaki",
-      "summary": "分からない単語をそのつど検索して調べる方法では、単語どうしのつながりが見えません。何が基礎の概念で、どこから手をつければいいのかも分かりにくいままでした。 そこで、調べた単語が点ではなく線でつながっていく学習アプリ「LexiMap」を作り…"
+      "id": "3b4d046eaea2",
+      "title": "GitHub版「今年のハイライト」を出してくれるClaude Code Skillを作った",
+      "url": "https://zenn.dev/yukurash/articles/44d7d59d71a85f",
+      "publishedAt": "2026-12-16T08:30:31.000Z",
+      "publisher": "yukurash",
+      "summary": "年末になると、YouTube Music や Apple Music、Spotify が「今年のあなた」をハイライトで見せてくれます。よく聴いた曲や合計の再生時間が大きな数字で次々に出てくる、あれです。 年末なのであれの GitHub 版…"
     },
     {
-      "id": "60d0efef9cad",
-      "title": "AIを「チャット相手」から「8部署の1人ゲームスタジオ」に組み替えて分かった、品質が跳ねる設計原則",
-      "url": "https://zenn.dev/doyalore/articles/73ee577983973b",
-      "publishedAt": "2026-12-15T17:11:42.000Z",
-      "publisher": "doyalore",
-      "summary": "個人でブラウザゲームを開発していると、企画・UI・アセット調整・音声・QA・広報まで全てを1人で回すことになります。 以前はその場しのぎでAIに「コードを書いて」「バグを直して」と頼んでいましたが、1本作るたびに毎回ゼロからやり直す消耗戦…"
+      "id": "312de994c003",
+      "title": "定時で帰るためにAIエージェントにインフラ調査を任せたいが、怖いのでローカルLLMと読み取り専用から始めた話",
+      "url": "https://zenn.dev/snowlan/articles/3f0a7199bd2857",
+      "publishedAt": "2026-12-16T08:23:26.000Z",
+      "publisher": "Snowlan",
+      "summary": "日々の運用や確認作業を少しでも減らして定時で帰りたい。その一心で「最近流行りのAIエージェントにLinuxサーバーの一次調査くらい任せられないかな」と考えるようになった。 ただ、最近のZennのトレンドを見ていると、AIエージェントにコマ…"
     },
     {
-      "id": "7f57bc15391f",
-      "title": "「何を言っているのか分からない」から公開まで。AI4体の合議でコンテスト応募記事を作った記録",
-      "url": "https://zenn.dev/ankle_novel/articles/325ca69be57e27",
-      "publishedAt": "2026-12-15T15:54:12.000Z",
-      "publisher": "アンクル",
-      "summary": "舞台は、1つのSlackスレッドです。参加したAIは4体。古いLinuxノートPCで動くAIエージェント1体と、チャットで動く3体が、同じスレッドで議論しながら、さくらのAIチャレンジ祭りに応募する技術記事を1本仕上げられるか。それが最初…"
+      "id": "dec417a620da",
+      "title": "複数人で1つのライブ Agent セッションを回すには？監視・軌道修正・引き継ぎの実践",
+      "url": "https://zenn.dev/techhub/articles/f6c73aabb5fb",
+      "publishedAt": "2026-12-16T08:09:34.000Z",
+      "publisher": "技術愛好家",
+      "summary": "こんな場面を想像してみてください。あなたの Agent がマイグレーション作業で40分間ずっと動いています。同僚が Slack で「どこまで進んだ？」と聞いてくるので、ターミナルのスクリーンショットを送ります。10分後、その同僚が「前のス…"
     },
     {
-      "id": "6d3391f8774c",
-      "title": "Steering設計 ― 毎回言わなくて済むようにする(Kiro SDD × ハーネス構築 第3回)",
-      "url": "https://zenn.dev/rhirahira/articles/kiro-sdd-harness-03-steering",
-      "publishedAt": "2026-12-15T15:35:45.000Z",
-      "publisher": "ひらひらりんりん",
-      "summary": "AWS の AI IDE「Kiro」で仕様駆動開発(SDD)を行う開発者向けの講座「Kiro SDD × ハーネス構築」(全10回)の第3回を、記事にまとめました。 テーマは、チャットのたびに言っていることを、steering のファイル…"
+      "id": "78cd6890a7b9",
+      "title": "TypeScriptでMCPサーバーを作る：社内の受注照会をClaudeから呼ぶ",
+      "url": "https://zenn.dev/riize/articles/mcp-server-typescript-order-lookup",
+      "publishedAt": "2026-12-16T08:03:29.000Z",
+      "publisher": "細倉 尚将｜Riize Advisors",
+      "summary": "社内の業務データをAIから引けるようにしたいとき、最初の一歩として手頃なのが「照会だけするMCPサーバー」です。この記事では、受注番号を渡すと受注の状態と納期を返すサーバーを、TypeScriptで最小構成で書きます。 MCP（Model…"
     },
     {
-      "id": "d13afa590b18",
-      "title": "アプリ開発チーム全体がAIと協働する方法 ── 個人のチャット欄を超えて、企画・開発・QA・マルチAIをつなぐ実践アーキテクチャ",
-      "url": "https://zenn.dev/rannte/articles/d94ef58cd74a6b",
-      "publishedAt": "2026-12-15T15:01:30.000Z",
-      "publisher": "rannte",
-      "summary": "本記事は Qiita に公開した記事 のクロス投稿です。 🌐 Read in other languages: 🇯🇵 日本語 (Qiita) / Zenn | 🇰🇷 한국어 (Velog) | 🇺🇸 English (Dev…"
+      "id": "39477f0c7292",
+      "title": "AIのハニーポットに、はじめて人間（らしき相手）が来て40分迷子になった話",
+      "url": "https://zenn.dev/miki_mini/articles/3531e5a0395b01",
+      "publishedAt": "2026-12-16T08:00:05.000Z",
+      "publisher": "miki-mini",
+      "summary": "美容系勤務独学初心者マリー・アントワネット系エンジニア目指してます！ 今回は 罠に人間が来ない なら AIに相手をさせればいいじゃない 👸🍰です。 読了時間の目安：約 10分 3行まとめ 偽物のSSHサーバー（ハニーポット）の中身を …"
     },
     {
-      "id": "12b2bb21f37c",
-      "title": "聞いても言葉にならない暗黙知の引き継ぎ方：AIの叩き台への「違う」を作法にしてAgent Skillに残す三つのコツ",
-      "url": "https://zenn.dev/genda_jp/articles/2e557bf3f59b9a",
-      "publishedAt": "2026-12-15T15:01:05.000Z",
-      "publisher": "ikenyal",
-      "summary": "ベテランの頭のなかにしかない仕事の勘どころを、次の人に引き継ぎたい。そう考えて「どういうときに、どうしているんですか」と聞いても、うまく言葉になって返ってくることは少ないと思います。長年の経験で身についた判断は本人にとって当たり前すぎて、…"
+      "id": "72af04645f6f",
+      "title": "Computer Useは人間に頼むようなざっくりとした指示でPCを操作できるのか？実際に試してみた",
+      "url": "https://zenn.dev/nttdata_tech/articles/6bf7acaa11df48",
+      "publishedAt": "2026-12-16T07:53:49.000Z",
+      "publisher": "Jiang",
+      "summary": "「この画面の作業、AIが代わりにやってくれたらいいのに」と思ったことはないでしょうか。チャットで質問に答えるAIはすっかり身近になりましたが、最近はAIが実際にPCを操作できる仕組みが登場しています。それがComputer Useです。 …"
     }
   ],
-  "fetchedAt": "2026-12-16T06:44:09.862Z",
+  "fetchedAt": "2026-12-16T17:38:09.072Z",
   "stale": false,
   "error": null
 }
