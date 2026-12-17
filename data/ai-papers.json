@@ -6,76 +6,76 @@
   "category": "ai",
   "items": [
     {
-      "id": "3bffb189a861",
-      "title": "Theta: A Foundation Model of Neural Networks",
-      "url": "https://huggingface.co/papers/2612.25075",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neura…",
-      "score": 6
-    },
-    {
-      "id": "5346085515a9",
-      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
-      "url": "https://huggingface.co/papers/2612.25016",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, …",
-      "score": 3
-    },
-    {
-      "id": "90edc22014c2",
-      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
-      "url": "https://huggingface.co/papers/2612.12963",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D fram…",
-      "score": 3
-    },
-    {
-      "id": "585d33cc4419",
-      "title": "Fish Audio Automatic Turn Detection Technical Report",
-      "url": "https://huggingface.co/papers/2612.21921",
+      "id": "8b4747a55924",
+      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "url": "https://huggingface.co/papers/2612.22634",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semant…",
-      "score": 3
+      "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric g…",
+      "score": 11
     },
     {
-      "id": "e994925f8c07",
-      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
-      "url": "https://huggingface.co/papers/2612.20089",
-      "publishedAt": "2026-12-12T00:00:00.000Z",
-      "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the …",
-      "score": 3
+      "id": "475edb2e2821",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "url": "https://huggingface.co/papers/2612.21936",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before …",
+      "score": 9
     },
     {
-      "id": "259ea1484141",
-      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
-      "url": "https://huggingface.co/papers/2612.18018",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing infer…",
-      "score": 3
-    },
-    {
-      "id": "277753802c94",
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "url": "https://huggingface.co/papers/2612.22969",
-      "publishedAt": "2026-09-30T00:00:00.000Z",
-      "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve th…",
-      "score": 2
-    },
-    {
-      "id": "a70d4220a57a",
-      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-      "url": "https://huggingface.co/papers/2612.25078",
+      "id": "e5e9d725427b",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "url": "https://huggingface.co/papers/2612.24998",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not…",
+      "summary": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting futu…",
+      "score": 7
+    },
+    {
+      "id": "c003a408adec",
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "url": "https://huggingface.co/papers/2612.26079",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physica…",
+      "score": 5
+    },
+    {
+      "id": "cae3fc3fe26b",
+      "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+      "url": "https://huggingface.co/papers/2612.19947",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "summary": "A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by endin…",
+      "score": 4
+    },
+    {
+      "id": "fb096e421c18",
+      "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+      "url": "https://huggingface.co/papers/2612.22300",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with…",
       "score": 2
     },
     {
-      "id": "1704ff46128c",
-      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
-      "url": "https://huggingface.co/papers/2612.20218",
-      "publishedAt": "2026-12-12T00:00:00.000Z",
-      "summary": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet…",
-      "score": 2
+      "id": "c4ecfd4984ab",
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "url": "https://huggingface.co/papers/2612.25599",
+      "publishedAt": "2026-12-15T23:06:26.000Z",
+      "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What do…",
+      "score": 1
+    },
+    {
+      "id": "303ef305928f",
+      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+      "url": "https://huggingface.co/papers/2612.25095",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt …",
+      "score": 1
+    },
+    {
+      "id": "d0413d1f93ca",
+      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+      "url": "https://huggingface.co/papers/2612.14252",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a …",
+      "score": 1
     },
     {
       "id": "f1b17bb08f17",
@@ -94,15 +94,15 @@
       "score": 1
     },
     {
-      "id": "c3458bae3f80",
-      "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
-      "url": "https://huggingface.co/papers/2612.12715",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal…",
-      "score": 1
+      "id": "72ff5d600ec6",
+      "title": "Residual Ordered Action Tokenization",
+      "url": "https://huggingface.co/papers/2612.00919",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "summary": "Action tokenization is essential for autoregressive policies in vision-language-action (VLA) models, serving as the cri…",
+      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-16T23:35:56.682Z",
+  "fetchedAt": "2026-12-17T03:33:44.926Z",
   "stale": false,
   "error": null
 }
