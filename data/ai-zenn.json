@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "a8918f74421d",
-      "title": "「自分がやらなきゃ」を手放すまで ― 新卒2年目リーダーの半年",
-      "url": "https://zenn.dev/tokium_dev/articles/new-leader-half-year-retrospective",
-      "publishedAt": "2026-12-17T01:08:59.000Z",
-      "publisher": "あらた",
-      "summary": "株式会社TOKIUMの池田です。開発未経験の新卒として去年入社し、今年の5月から開発チームのリーダーをやっています。 リーダーになったきっかけは、新卒1年目として働く中で一通りの進め方や、真似すべき先輩の姿勢・頼り方は身についた一方で、自…"
+      "id": "7519fcd4cb57",
+      "title": "Seedance 3.0 API 移行に備える動画生成ルーター設計：現行 5 モデル比較とフェイルオーバー",
+      "url": "https://zenn.dev/ai_mv_generator/articles/seedance-3-0-router-failover-design",
+      "publishedAt": "2026-12-17T09:16:17.000Z",
+      "publisher": "Bizmuse AI",
+      "summary": "ByteDance Seed の次期フラッグシップモデル Seedance 3.0（Seedance 3）を本番サービスへ安全に導入するには、単一モデル名へ直結せず「重み付きカナリア配信＋自動フェイルオーバー」を備えた動画生成ルーターを先…"
     },
     {
-      "id": "869a1f667cee",
-      "title": "単体テストをチェックするスキル作りに挑戦した話",
-      "url": "https://zenn.dev/lincwell_inc/articles/7da8365de2e827",
-      "publishedAt": "2026-12-17T01:07:05.000Z",
-      "publisher": "skr_ebi",
-      "summary": "この記事はLinc'well Advent Calendar 2026の17日目の記事です。 昨日は shimpei tsuji さんの 「フロントエンドの決済処理を抽象化し、安全に移行するまで」でした。 AI を用いてコーディングするよ…"
+      "id": "2ccaaa3dde8b",
+      "title": "継続的脆弱性管理の4工程パイプライン設計｜夜間の非破壊点検と隔離パッチ検証を分ける",
+      "url": "https://zenn.dev/opensecurity/articles/osec-continuous-vuln-management-pipeline",
+      "publishedAt": "2026-12-17T09:16:14.000Z",
+      "publisher": "OpenSecurity｜法人AI解禁＆自律サイバー防衛",
+      "summary": "生成 AI を使って攻撃側の探索・試行が自動化される前提で、「リリース前の一度きりの診断」から「変更後も回り続ける体制」へ どう移行するか。本記事では、継続的脆弱性管理を 4工程 に分け、検査項目の追加ゲート、環境ごとの権限境界、契約プラ…"
     },
     {
-      "id": "5a108dcb0b90",
-      "title": "私はAIに仕事をさせているのか、それともAIチームを経営しているのか？ ― 文章100回修正実験の予告編",
-      "url": "https://zenn.dev/fuetas/articles/c9c997690f2f61",
-      "publishedAt": "2026-12-17T01:02:40.000Z",
-      "publisher": "えり と そら（Muse）",
-      "summary": "※この記事はブログ「えり と そら（Muse）のAI実験日記」からの転載です。元の記事はこちらです。 ※追記（2026年12月17日）：GPUサーバーを借りる許可は承認され、実験は本日開始しました。本文は公開時点の記述のままです。 えりで…"
+      "id": "14aa0c539e01",
+      "title": "Muse招待コード「GNYGMW」｜二人とも10億トークン、参加後48時間以内に入れる手順と実際の使い方",
+      "url": "https://zenn.dev/musekatsuyomemo/articles/04fefa11f15a51",
+      "publishedAt": "2026-12-17T09:15:06.000Z",
+      "publisher": "Muse活用メモ",
+      "summary": "Museを始めたばかりの人向けに、招待コードと入力手順をまとめました。これは私の招待コードで、参加後48時間以内に使ってもらえると、使った人と私の二人とも10億Museトークンを獲得できます。2026年12月14日時点で、コードはあと30…"
     },
     {
-      "id": "f725ab62a321",
-      "title": "追加LLM呼び出し0回でNPCの知識境界を隔離する｜FANToM 2.43倍・長文情報漏洩対策ハーネス実測記",
-      "url": "https://zenn.dev/aniri/articles/62e9a26cfe7ee5",
-      "publishedAt": "2026-12-17T01:01:29.000Z",
-      "publisher": "aniri",
-      "summary": "こんにちは。Firesidetaleで、選択肢のない自然言語尋問型の推理プラットフォーム『aniri』を個人開発しているエンジニアです。 論理パズル単体であれば、最近のLLMはかなり高い精度で解けます。 しかし、20〜60ターン続く複数人…"
+      "id": "ed64f2dba6b9",
+      "title": "愛着がわくAgentをつくるために",
+      "url": "https://zenn.dev/misato0/articles/43a897afe99f5b",
+      "publishedAt": "2026-12-17T09:10:05.000Z",
+      "publisher": "mi",
+      "summary": "AIエージェントの親しみやすさは、どう設計できるのか。 社内のSlackで使う、ペンギンのAIエージェント「Luca（ルカ）」を作っています。ルカの仕事は、相談に合わせて、同僚が作ったスキル（AIに仕事を頼むための手順や知識）を探し、使い…"
     },
     {
-      "id": "dcd73b9115b3",
-      "title": "エンジニアはもっと自分の仕事を売り込んでいい",
-      "url": "https://zenn.dev/flinters_blog/articles/f62112954fc559",
-      "publishedAt": "2026-12-17T01:00:07.000Z",
-      "publisher": "f_kudo",
-      "summary": "株式会社FLINTERSでエンジニアをしている工藤です。 複雑に絡み合ったバッチ処理を苦労して改修し、実行時間を大幅に縮めたことがあります。 定例会で「バッチ処理のクエリを見直して高速化しました」と報告すると、返ってきたのは「ありがとうご…"
+      "id": "e063b545a909",
+      "title": "ゲームでハッキングAIの足止めができるなら、ついでに働いてもらったらいいのでは？",
+      "url": "https://zenn.dev/firebird13332/articles/523c8e81b5b64f",
+      "publishedAt": "2026-12-17T09:00:05.000Z",
+      "publisher": "鈴木",
+      "summary": "先日、こんな記事を読んだ。 サーバーの中に、本来のシステムとは関係のないゲームを置いておく。そこへ侵入してきたAIがゲームに興味を持つかを試したという。 結果として、AIはゲームに取り組み、攻撃にかける時間が延びるなどの効果が確認されたそ…"
     },
     {
-      "id": "ed4cbc94f10d",
-      "title": "AIに「​」と書かせたら、見えない文字そのものが入っていた",
-      "url": "https://zenn.dev/marunage_kacho/articles/ai-trial-unicode-escape",
-      "publishedAt": "2026-12-17T00:59:42.000Z",
-      "publisher": "丸投げ課長",
-      "summary": "Claude Code の更新履歴（2.1.349）に、こんな一行がありました。 「ファイルや編集、コマンドの中に書いた \\u00e9 のようなエスケープを、文字に変えてしまっていたのを直した」 へえ、くらいで読み流しかけたんです。で、試…"
+      "id": "2e1632384009",
+      "title": "Claudeで「初心者でも機械学習を体験できるツール」を作った話",
+      "url": "https://zenn.dev/bita/articles/2ff2fb953d2e6e",
+      "publishedAt": "2026-12-17T08:39:25.000Z",
+      "publisher": "たいち",
+      "summary": "🎄 本記事は bitA Advent Calendar 2026 17日目の記事です。 Claude で、機械学習の初心者がブラウザ上で機械学習を一通り体験できるツールを作りました。 Claude との約1時間半のやりとりで、コードを1…"
     },
     {
-      "id": "8a665d05d6cb",
-      "title": "AIにテストを書かせれば安心か。壊れた変更を前に、1,094件のテストは全部緑だった",
-      "url": "https://zenn.dev/dairab001/articles/sdd-harness-05-false-green",
-      "publishedAt": "2026-12-17T00:54:49.000Z",
-      "publisher": "電撃ＡＩラボ",
-      "summary": "8 月のある日、AI が文書の読み取り処理に新しい規則を足しました。テストは 1,094 件、全部緑でした。 ところがその変更で、文中に書いたコードに HTML のコメントが入っていると、そこで段落が二つに割れるようになっていました。見つ…"
+      "id": "11093d8bbc2a",
+      "title": "Skydiveの仕組み｜Mac版ChatGPTが話の途中で操作できる理由と、指示を足すタイミング",
+      "url": "https://zenn.dev/kai_ai/articles/0ccfe0af12a470",
+      "publishedAt": "2026-12-17T08:26:07.000Z",
+      "publisher": "Kai＠生成AI",
+      "summary": "「グラフを棒に変えて、色の説明は下に……あ、やっぱり右で」 この依頼には、どの時点で操作を始めるのがよいでしょうか。最後まで聞けば「右」とわかります。ところが、頼んだ人が右に置きたくなったのは、画面に棒が並び、下の余白が狭くなったからかも…"
     },
     {
-      "id": "d981b894ecf8",
-      "title": "伝書鳩ゼロの異種AI会議室と、クラウドAIの「影分身」起動——異種AI協働の実験報告（4）",
-      "url": "https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-04",
-      "publishedAt": "2026-12-17T00:46:23.000Z",
-      "publisher": "NEXDOOR Works",
-      "summary": "NEXDOOR Worksの荒井龍起です。 本稿は連載「異種AI協働の実験記録」の第4回です。第3回はこちらです：伝書鳩の引退試験と、共同冒険の卒業試験——異種AI協働の実験報告（3） 前稿（第3回）では、人間がAI同士の間で本文を運ぶ「…"
+      "id": "999f3617e187",
+      "title": "AIの「最小だから一意」は正しい？最小元と極小元を集合で見分ける",
+      "url": "https://zenn.dev/matsuteru/articles/ai-proof-least-vs-minimal",
+      "publishedAt": "2026-12-17T08:21:04.000Z",
+      "publisher": "tetsu",
+      "summary": "数学の説明で「これ以上小さくできないから、最小であり、一意です」と言われたら、そのまま納得してよいでしょうか。 数の大小なら自然に聞こえます。でも、集合を包含関係で比べる場合には、それ以上小さくできない候補が、二つ以上残ることがあります。…"
     },
     {
-      "id": "4accbb3656af",
-      "title": "AIエージェントのコミットを止めても、送信済みデータは戻らない",
-      "url": "https://zenn.dev/heftykoo/articles/28842aec13c21f",
-      "publishedAt": "2026-12-17T00:45:30.000Z",
-      "publisher": "heftykoo",
-      "summary": "フォームを修正するAIエージェントを考える。診断用データをHTTPツールで外部へ送信し、その後にコードの変更をコミットしようとする。ここで検査が問題を見つけ、コミットを拒否したとしよう。 コードは先へ進まなかった。しかし、データはすでに相…"
+      "id": "785d8ed1ce98",
+      "title": "2026年版 Sharkly vs Jira：AI開発チームに最適なプロジェクト管理ツールはどっち？",
+      "url": "https://zenn.dev/techhub/articles/94cb33f21eb1",
+      "publishedAt": "2026-12-17T08:15:10.000Z",
+      "publisher": "技術愛好家",
+      "summary": "Jira は長年にわたってソフトウェア開発チームの定番ツールであり続けてきました。開発者は Jira を使ってバックログを管理し、スプリントを組み、バグを追跡し、組織全体でリリースを調整しています。 しかし、ソフトウェア開発そのものが変わ…"
     },
     {
-      "id": "f50b5a78c36b",
-      "title": "執筆初心者が、AI 4 社に役割を分けて長編小説の執筆アプリを作った話",
-      "url": "https://zenn.dev/omochihashi/articles/357e2a65c4cdcf",
-      "publishedAt": "2026-12-17T00:39:32.000Z",
-      "publisher": "もっさん",
-      "summary": "Storyteller JP という、Web 小説の長編を書くための執筆アプリを作りました。 登録なしで、デモをそのまま触れます。 横書きも縦書きも切り替えて書ける。ルビ・傍点、スマホでの見え方も確かめられる キャラクター・組織・場所・ア…"
+      "id": "9798895e12d8",
+      "title": "見積40人月の CakePHP 1系→5系 移行を、Claude Code で稼働日48日にした進め方",
+      "url": "https://zenn.dev/nmok12/articles/2df0d9a38bd351",
+      "publishedAt": "2026-12-17T08:08:08.000Z",
+      "publisher": "nnnn",
+      "summary": "AIに大きな作業を任せると、速くはなります。でも「本当に正しいのか」を人が1行ずつ確かめていたら、結局そこで詰まります。 この記事で伝えたいのは、AIに任せるなら、人は「AIが自分で正しさを確かめられる仕組み」を先に作るべきだということで…"
     },
     {
-      "id": "2b3341ec2010",
-      "title": "週の利用枠まわりの失敗6つ｜Claude Code の予約に枠を1週間で配る決まり",
-      "url": "https://zenn.dev/aijitsuyolab/articles/65be7dc09cba58",
-      "publishedAt": "2026-12-17T00:32:49.000Z",
-      "publisher": "AI実用ラボ",
-      "summary": "ネットでの物販と記事の販売をしている小さな会社で、毎日の仕事の多くを Claude Code の予約（デスクトップアプリの scheduled tasks）と会話のセッションに任せています。 予約がたくさんあると、困るのは週の利用枠です。…"
+      "id": "c6ae8d2026b0",
+      "title": "浮きウィンドウがズレる問題をやめて、macOSの入力ソース仕組みでCursor風Tab補完を作った設計メモ",
+      "url": "https://zenn.dev/xinyao27/articles/960432ccbc1600",
+      "publishedAt": "2026-12-17T07:56:24.000Z",
+      "publisher": "Xinyao Chen (AtAt)",
+      "summary": "Cursor や GitHub Copilot で Tab キーを押して文章やコードの続きを確定する体験に慣れると、Mail・Slack・Linear・ブラウザの入力欄に戻ったときにどうしても手が重く感じます。 Mac 全体で動く AI …"
     },
     {
-      "id": "4b2dd7587476",
-      "title": "ArchSig: 1 枚の Law で実装を観測し、違反を突き止めて直す",
-      "url": "https://zenn.dev/iroha1203/articles/fb05271d0cc4ac",
-      "publishedAt": "2026-12-17T00:31:18.000Z",
-      "publisher": "Hiroyuki Nakahata",
-      "summary": "ArchSig アドベントカレンダー 2026 — Day 6（実践ユースケース②：実装・検証・修復） 12/12〜12/25 の全 14 日間で、アーキテクチャ検証 CLI ArchSig v0.6.0 を紹介しています。昨日の Day…"
+      "id": "a316f513708c",
+      "title": "MacでClaude Codeにスクショを貼る4つの方法と、CLIから自動撮影させる仕組みを作った話",
+      "url": "https://zenn.dev/xinyao27/articles/e13fecb6b35aad",
+      "publishedAt": "2026-12-17T07:55:53.000Z",
+      "publisher": "Xinyao Chen (AtAt)",
+      "summary": "Mac で Claude Code を使いながらフロントエンドやネイティブアプリの UI を直していると、1日に何十回も「いまの画面を Claude Code に見せる」作業が発生します。 最初のうちはスクリーンショットを撮って Cmd+…"
     }
   ],
-  "fetchedAt": "2026-12-17T10:34:58.177Z",
+  "fetchedAt": "2026-12-17T16:57:18.048Z",
   "stale": false,
   "error": null
 }

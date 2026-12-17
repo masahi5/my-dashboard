@@ -6,28 +6,12 @@
   "category": "ai",
   "items": [
     {
-      "id": "68362042ad7b",
-      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-      "url": "https://huggingface.co/papers/2612.25958",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second …",
-      "score": 45
-    },
-    {
-      "id": "d2f4dbbfb5cf",
-      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-      "url": "https://huggingface.co/papers/2612.21769",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (V…",
-      "score": 35
-    },
-    {
       "id": "77273897ec2a",
       "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
       "url": "https://huggingface.co/papers/2611.09218",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline method…",
-      "score": 24
+      "score": 27
     },
     {
       "id": "8c04cdcfe599",
@@ -35,31 +19,15 @@
       "url": "https://huggingface.co/papers/2612.26249",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically…",
+      "score": 12
+    },
+    {
+      "id": "1ac1a562eb55",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "https://huggingface.co/papers/2612.27220",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each is…",
       "score": 10
-    },
-    {
-      "id": "bb4aa49bd87d",
-      "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
-      "url": "https://huggingface.co/papers/2612.10899",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction rem…",
-      "score": 8
-    },
-    {
-      "id": "e4a298f977c0",
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "url": "https://huggingface.co/papers/2612.27231",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a rec…",
-      "score": 5
-    },
-    {
-      "id": "46765b4fb961",
-      "title": "NanoRelive: Interactive Video Replay in Real Time",
-      "url": "https://huggingface.co/papers/2612.27224",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and ed…",
-      "score": 1
     },
     {
       "id": "491751208ff8",
@@ -67,7 +35,39 @@
       "url": "https://huggingface.co/papers/2612.19034",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning an…",
-      "score": 1
+      "score": 6
+    },
+    {
+      "id": "fa028a14493c",
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "url": "https://huggingface.co/papers/2612.26213",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infras…",
+      "score": 6
+    },
+    {
+      "id": "cb1110a0262e",
+      "title": "Implicit Neural Tokenizers",
+      "url": "https://huggingface.co/papers/2612.26601",
+      "publishedAt": "2026-12-16T13:53:58.000Z",
+      "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer …",
+      "score": 3
+    },
+    {
+      "id": "46765b4fb961",
+      "title": "NanoRelive: Interactive Video Replay in Real Time",
+      "url": "https://huggingface.co/papers/2612.27224",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and ed…",
+      "score": 2
+    },
+    {
+      "id": "3a0460367c1c",
+      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+      "url": "https://huggingface.co/papers/2612.09835",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "summary": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-s…",
+      "score": 2
     },
     {
       "id": "b5341e2c20d1",
@@ -78,31 +78,31 @@
       "score": 1
     },
     {
-      "id": "3a0460367c1c",
-      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
-      "url": "https://huggingface.co/papers/2612.09835",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "summary": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-s…",
-      "score": 0
-    },
-    {
       "id": "5c52bc40a826",
       "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
       "url": "https://huggingface.co/papers/2612.07094",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "summary": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning qualit…",
+      "score": 1
+    },
+    {
+      "id": "733f88ff52f8",
+      "title": "Online Context Distillation: Learning from a Single Forward Pass",
+      "url": "https://huggingface.co/papers/2612.26372",
+      "publishedAt": "2026-12-16T11:09:37.000Z",
+      "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle…",
       "score": 0
     },
     {
-      "id": "fa028a14493c",
-      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
-      "url": "https://huggingface.co/papers/2612.26213",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infras…",
+      "id": "1fcabf2270fa",
+      "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+      "url": "https://huggingface.co/papers/2612.26861",
+      "publishedAt": "2026-12-16T16:05:24.000Z",
+      "summary": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually que…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-17T10:34:58.055Z",
+  "fetchedAt": "2026-12-17T16:57:17.923Z",
   "stale": false,
   "error": null
 }
