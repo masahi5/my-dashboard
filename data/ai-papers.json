@@ -6,20 +6,12 @@
   "category": "ai",
   "items": [
     {
-      "id": "77273897ec2a",
-      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
-      "url": "https://huggingface.co/papers/2611.09218",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline method…",
-      "score": 27
-    },
-    {
-      "id": "8c04cdcfe599",
-      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-      "url": "https://huggingface.co/papers/2612.26249",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically…",
-      "score": 12
+      "id": "cdf4f86977ae",
+      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "url": "https://huggingface.co/papers/2612.25636",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post…",
+      "score": 22
     },
     {
       "id": "1ac1a562eb55",
@@ -27,23 +19,7 @@
       "url": "https://huggingface.co/papers/2612.27220",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each is…",
-      "score": 10
-    },
-    {
-      "id": "491751208ff8",
-      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-      "url": "https://huggingface.co/papers/2612.19034",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning an…",
-      "score": 6
-    },
-    {
-      "id": "fa028a14493c",
-      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
-      "url": "https://huggingface.co/papers/2612.26213",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infras…",
-      "score": 6
+      "score": 13
     },
     {
       "id": "cb1110a0262e",
@@ -51,7 +27,39 @@
       "url": "https://huggingface.co/papers/2612.26601",
       "publishedAt": "2026-12-16T13:53:58.000Z",
       "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer …",
+      "score": 6
+    },
+    {
+      "id": "216f76f12f97",
+      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
+      "url": "https://huggingface.co/papers/2612.25388",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN…",
+      "score": 5
+    },
+    {
+      "id": "fe92fcff5037",
+      "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+      "url": "https://huggingface.co/papers/2612.15943",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning …",
       "score": 3
+    },
+    {
+      "id": "8e41f3ffab57",
+      "title": "Fast Weight External Memory",
+      "url": "https://huggingface.co/papers/2612.27029",
+      "publishedAt": "2026-12-16T17:37:31.000Z",
+      "summary": "Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new …",
+      "score": 2
+    },
+    {
+      "id": "733f88ff52f8",
+      "title": "Online Context Distillation: Learning from a Single Forward Pass",
+      "url": "https://huggingface.co/papers/2612.26372",
+      "publishedAt": "2026-12-16T11:09:37.000Z",
+      "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle…",
+      "score": 2
     },
     {
       "id": "46765b4fb961",
@@ -70,28 +78,20 @@
       "score": 2
     },
     {
-      "id": "b5341e2c20d1",
-      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-      "url": "https://huggingface.co/papers/2612.27229",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their acti…",
+      "id": "41c236ed421b",
+      "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
+      "url": "https://huggingface.co/papers/2612.21142",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has …",
       "score": 1
     },
     {
-      "id": "5c52bc40a826",
-      "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
-      "url": "https://huggingface.co/papers/2612.07094",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning qualit…",
+      "id": "b8356b5a42c6",
+      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+      "url": "https://huggingface.co/papers/2612.24873",
+      "publishedAt": "2026-12-15T16:54:03.000Z",
+      "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should infor…",
       "score": 1
-    },
-    {
-      "id": "733f88ff52f8",
-      "title": "Online Context Distillation: Learning from a Single Forward Pass",
-      "url": "https://huggingface.co/papers/2612.26372",
-      "publishedAt": "2026-12-16T11:09:37.000Z",
-      "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle…",
-      "score": 0
     },
     {
       "id": "1fcabf2270fa",
@@ -102,7 +102,7 @@
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-17T16:57:17.923Z",
+  "fetchedAt": "2026-12-17T20:58:59.648Z",
   "stale": false,
   "error": null
 }

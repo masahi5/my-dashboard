@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "7519fcd4cb57",
-      "title": "Seedance 3.0 API 移行に備える動画生成ルーター設計：現行 5 モデル比較とフェイルオーバー",
-      "url": "https://zenn.dev/ai_mv_generator/articles/seedance-3-0-router-failover-design",
-      "publishedAt": "2026-12-17T09:16:17.000Z",
-      "publisher": "Bizmuse AI",
-      "summary": "ByteDance Seed の次期フラッグシップモデル Seedance 3.0（Seedance 3）を本番サービスへ安全に導入するには、単一モデル名へ直結せず「重み付きカナリア配信＋自動フェイルオーバー」を備えた動画生成ルーターを先…"
+      "id": "f2d9d4f204ce",
+      "title": "AIにX投稿文を書かせると文字数で事故る理由と、検算スキル無料配布",
+      "url": "https://zenn.dev/studiomantix/articles/43dcb2cf606b10",
+      "publishedAt": "2026-12-17T12:16:57.000Z",
+      "publisher": "Studio Mantix",
+      "summary": "AIエージェントにXの投稿文を書かせて、「140字以内に収めました」と言われたのに、投稿画面で弾かれたことはありませんか。 原因は数え方です。Xの上限は「280文字」ではなく、加重カウント280。日本語は1字で2カウント使います。つまり日…"
     },
     {
-      "id": "2ccaaa3dde8b",
-      "title": "継続的脆弱性管理の4工程パイプライン設計｜夜間の非破壊点検と隔離パッチ検証を分ける",
-      "url": "https://zenn.dev/opensecurity/articles/osec-continuous-vuln-management-pipeline",
-      "publishedAt": "2026-12-17T09:16:14.000Z",
-      "publisher": "OpenSecurity｜法人AI解禁＆自律サイバー防衛",
-      "summary": "生成 AI を使って攻撃側の探索・試行が自動化される前提で、「リリース前の一度きりの診断」から「変更後も回り続ける体制」へ どう移行するか。本記事では、継続的脆弱性管理を 4工程 に分け、検査項目の追加ゲート、環境ごとの権限境界、契約プラ…"
+      "id": "c391fd9250d4",
+      "title": "Claude CodeとCodexをGitHubで協調させる",
+      "url": "https://zenn.dev/autoenglab/articles/03-claude-codex-github",
+      "publishedAt": "2026-12-17T12:03:46.000Z",
+      "publisher": "autoenglab",
+      "summary": "Autonomous Engineering 実践録 3/6｜この記事の時点: 2026年12月 いま考えていること・試していることを、途中経過のまま書いています。結果はこの時点のものです。 複数のAIを同じリポジトリに接続しても、自然に…"
     },
     {
-      "id": "14aa0c539e01",
-      "title": "Muse招待コード「GNYGMW」｜二人とも10億トークン、参加後48時間以内に入れる手順と実際の使い方",
-      "url": "https://zenn.dev/musekatsuyomemo/articles/04fefa11f15a51",
-      "publishedAt": "2026-12-17T09:15:06.000Z",
-      "publisher": "Muse活用メモ",
-      "summary": "Museを始めたばかりの人向けに、招待コードと入力手順をまとめました。これは私の招待コードで、参加後48時間以内に使ってもらえると、使った人と私の二人とも10億Museトークンを獲得できます。2026年12月14日時点で、コードはあと30…"
-    },
-    {
-      "id": "ed64f2dba6b9",
-      "title": "愛着がわくAgentをつくるために",
-      "url": "https://zenn.dev/misato0/articles/43a897afe99f5b",
-      "publishedAt": "2026-12-17T09:10:05.000Z",
-      "publisher": "mi",
-      "summary": "AIエージェントの親しみやすさは、どう設計できるのか。 社内のSlackで使う、ペンギンのAIエージェント「Luca（ルカ）」を作っています。ルカの仕事は、相談に合わせて、同僚が作ったスキル（AIに仕事を頼むための手順や知識）を探し、使い…"
-    },
-    {
-      "id": "e063b545a909",
-      "title": "ゲームでハッキングAIの足止めができるなら、ついでに働いてもらったらいいのでは？",
-      "url": "https://zenn.dev/firebird13332/articles/523c8e81b5b64f",
-      "publishedAt": "2026-12-17T09:00:05.000Z",
-      "publisher": "鈴木",
-      "summary": "先日、こんな記事を読んだ。 サーバーの中に、本来のシステムとは関係のないゲームを置いておく。そこへ侵入してきたAIがゲームに興味を持つかを試したという。 結果として、AIはゲームに取り組み、攻撃にかける時間が延びるなどの効果が確認されたそ…"
-    },
-    {
-      "id": "2e1632384009",
-      "title": "Claudeで「初心者でも機械学習を体験できるツール」を作った話",
-      "url": "https://zenn.dev/bita/articles/2ff2fb953d2e6e",
-      "publishedAt": "2026-12-17T08:39:25.000Z",
-      "publisher": "たいち",
-      "summary": "🎄 本記事は bitA Advent Calendar 2026 17日目の記事です。 Claude で、機械学習の初心者がブラウザ上で機械学習を一通り体験できるツールを作りました。 Claude との約1時間半のやりとりで、コードを1…"
-    },
-    {
-      "id": "11093d8bbc2a",
-      "title": "Skydiveの仕組み｜Mac版ChatGPTが話の途中で操作できる理由と、指示を足すタイミング",
-      "url": "https://zenn.dev/kai_ai/articles/0ccfe0af12a470",
-      "publishedAt": "2026-12-17T08:26:07.000Z",
-      "publisher": "Kai＠生成AI",
-      "summary": "「グラフを棒に変えて、色の説明は下に……あ、やっぱり右で」 この依頼には、どの時点で操作を始めるのがよいでしょうか。最後まで聞けば「右」とわかります。ところが、頼んだ人が右に置きたくなったのは、画面に棒が並び、下の余白が狭くなったからかも…"
-    },
-    {
-      "id": "999f3617e187",
-      "title": "AIの「最小だから一意」は正しい？最小元と極小元を集合で見分ける",
-      "url": "https://zenn.dev/matsuteru/articles/ai-proof-least-vs-minimal",
-      "publishedAt": "2026-12-17T08:21:04.000Z",
-      "publisher": "tetsu",
-      "summary": "数学の説明で「これ以上小さくできないから、最小であり、一意です」と言われたら、そのまま納得してよいでしょうか。 数の大小なら自然に聞こえます。でも、集合を包含関係で比べる場合には、それ以上小さくできない候補が、二つ以上残ることがあります。…"
-    },
-    {
-      "id": "785d8ed1ce98",
-      "title": "2026年版 Sharkly vs Jira：AI開発チームに最適なプロジェクト管理ツールはどっち？",
-      "url": "https://zenn.dev/techhub/articles/94cb33f21eb1",
-      "publishedAt": "2026-12-17T08:15:10.000Z",
-      "publisher": "技術愛好家",
-      "summary": "Jira は長年にわたってソフトウェア開発チームの定番ツールであり続けてきました。開発者は Jira を使ってバックログを管理し、スプリントを組み、バグを追跡し、組織全体でリリースを調整しています。 しかし、ソフトウェア開発そのものが変わ…"
-    },
-    {
-      "id": "9798895e12d8",
-      "title": "見積40人月の CakePHP 1系→5系 移行を、Claude Code で稼働日48日にした進め方",
-      "url": "https://zenn.dev/nmok12/articles/2df0d9a38bd351",
-      "publishedAt": "2026-12-17T08:08:08.000Z",
+      "id": "9ea6c0dc015b",
+      "title": "AIに開発を任せるなら、人が見るのは2か所でいい：Claude Code を効率よく回す8つのポイント",
+      "url": "https://zenn.dev/nmok12/articles/7eac8e48fe3c65",
+      "publishedAt": "2026-12-17T12:02:43.000Z",
       "publisher": "nnnn",
-      "summary": "AIに大きな作業を任せると、速くはなります。でも「本当に正しいのか」を人が1行ずつ確かめていたら、結局そこで詰まります。 この記事で伝えたいのは、AIに任せるなら、人は「AIが自分で正しさを確かめられる仕組み」を先に作るべきだということで…"
+      "summary": "AIに開発を任せるとき、モデルの特性や性能は重要です。そのうえで効率を大きく左右するのが、AIが自分で調べ、試し、確かめられる環境を整えることと、人がどこで見るかを決めておくことです。権限を絞ったプロファイルの AWS CLI、GitHu…"
     },
     {
-      "id": "c6ae8d2026b0",
-      "title": "浮きウィンドウがズレる問題をやめて、macOSの入力ソース仕組みでCursor風Tab補完を作った設計メモ",
-      "url": "https://zenn.dev/xinyao27/articles/960432ccbc1600",
-      "publishedAt": "2026-12-17T07:56:24.000Z",
-      "publisher": "Xinyao Chen (AtAt)",
-      "summary": "Cursor や GitHub Copilot で Tab キーを押して文章やコードの続きを確定する体験に慣れると、Mail・Slack・Linear・ブラウザの入力欄に戻ったときにどうしても手が重く感じます。 Mac 全体で動く AI …"
+      "id": "f900327efebe",
+      "title": "AI攻撃者をゲームで足止めできるか ― Tracebit「Agents Play Games」が示した遅延と検知の設計",
+      "url": "https://zenn.dev/nikooi/articles/913370323b38a6",
+      "publishedAt": "2026-12-17T11:59:05.000Z",
+      "publisher": "nikooi",
+      "summary": "初出: note AIエージェントがAWS環境を攻撃する場面で、途中にゲームを置いたら何が起きるのか。Tracebitの実験「Agents Play Games」は、この少し奇妙な問いから始まる。ただし、狙いは単なるおとりではない。ゲーム…"
     },
     {
-      "id": "a316f513708c",
-      "title": "MacでClaude Codeにスクショを貼る4つの方法と、CLIから自動撮影させる仕組みを作った話",
-      "url": "https://zenn.dev/xinyao27/articles/e13fecb6b35aad",
-      "publishedAt": "2026-12-17T07:55:53.000Z",
-      "publisher": "Xinyao Chen (AtAt)",
-      "summary": "Mac で Claude Code を使いながらフロントエンドやネイティブアプリの UI を直していると、1日に何十回も「いまの画面を Claude Code に見せる」作業が発生します。 最初のうちはスクリーンショットを撮って Cmd+…"
+      "id": "b58e45790f89",
+      "title": "AI時代でもコード品質は落とさない、むしろ重要になる。『「コード品質に 10+ 年注力してきた人」は、AI 時代に何を思うか』を読んで",
+      "url": "https://zenn.dev/peipei/articles/4ea70324eb10ad",
+      "publishedAt": "2026-12-17T11:56:07.000Z",
+      "publisher": "nkp25",
+      "summary": "Google Developer Group DevFest Tokyo 2026 で発表された、Munetoshi Ishikawa さんの「「コード品質に 10+ 年注力してきた人」は、AI 時代に何を思うか」のスライドを読みました。…"
+    },
+    {
+      "id": "2055c57cf68a",
+      "title": "AutoRAG AgentのLiteモードを試した——日本語の言い換え検索は当たったが、公式手順はUbuntu 24.04で止まった",
+      "url": "https://zenn.dev/matsushima_a/articles/day-078-autorag-lite-local-search",
+      "publishedAt": "2026-12-17T11:34:43.000Z",
+      "publisher": "matsu",
+      "summary": "AutoRAG Agentは、手元のファイルを自然文で横断検索し、出典付きで答える「個人司書」型のローカルファーストRAGエージェントである。 npmパッケージ名は@autorag/librarian、デスクトップアプリ名はDazzi。 …"
+    },
+    {
+      "id": "d48c00c148e4",
+      "title": "AIの機能は「ただ分析させる」では基本ダメだった",
+      "url": "https://zenn.dev/tiesplayhub/articles/d759ecc95ba052",
+      "publishedAt": "2026-12-17T11:30:05.000Z",
+      "publisher": "あるぱか｜AI駆動開発 ゲーマー向けアプリ開発",
+      "summary": "作っているゲーム向けのアプリには、AIを使う機能がいくつかあります。 プレイ動画から見どころを抜き出す機能、画像からゲームを見分けてライブラリに登録する機能、投稿の内容をチェックする機能などです。 作り始めた頃は、素材をAIに渡して「分析…"
+    },
+    {
+      "id": "3ad77f59dfc2",
+      "title": "Unicode文字検索ツールを作った — UTF-8バイト列からHTML実体まで",
+      "url": "https://zenn.dev/devnestio/articles/devnestio-tool-unicode-search",
+      "publishedAt": "2026-12-17T11:22:22.000Z",
+      "publisher": "Shota | devnestio",
+      "summary": "「∞の文字コードは何？」「U+2603ってどんな文字？」「このUnicodeのUTF-8バイト列は？」——Unicodeを扱うとき、文字に関する情報をサッと調べたい場面は多々あります。 今回DevNestioにUnicode文字検索ツール…"
+    },
+    {
+      "id": "97df026af37a",
+      "title": "Claude CodeやCodexの年間使用量を集計して、共有用の画像・動画に書き出すまで（Agent Cat 26.50.0）",
+      "url": "https://zenn.dev/agentcats/articles/ac04fb04f89fec",
+      "publishedAt": "2026-12-17T11:00:24.000Z",
+      "publisher": "agentcat",
+      "summary": "Claude Code や Codex CLI、Gemini CLI など複数の AI コーディングツールを併用するようになり、「今年どれくらいトークンを使ったのか」をまとめて振り返りたくなる場面が増えてきました。 個人で開発している無料…"
+    },
+    {
+      "id": "4085a419f16b",
+      "title": "Codexが自分でコミットしない問題と、hookで促す対処。dotsではまだ困っている",
+      "url": "https://zenn.dev/mohhh_ok/articles/2026-12-codex-not-committing-hook-and-dots",
+      "publishedAt": "2026-12-17T10:44:27.000Z",
+      "publisher": "MOhhh",
+      "summary": "Codex に作業をさせていると、ファイルを直したまま、なかなかコミットしてくれません。私は同じ作業ツリーで Claude Code や別の Codex のセッションも並行して動かしているので、未コミットの変更が残ると、どれが誰の作業か分…"
+    },
+    {
+      "id": "447d6bf3fb52",
+      "title": "iOS Photosの「重複項目」がLINE保存や連写を取りこぼす技術的理由とPhotoKit端末完結クリーン設計",
+      "url": "https://zenn.dev/swipelumi/articles/f311633e9796ad",
+      "publishedAt": "2026-12-17T10:44:16.000Z",
+      "publisher": "SwipeLumi",
+      "summary": "iOS 16以降の「写真」アプリに搭載された「重複項目」は、同一アセットの整理には有効ですが、実運用では重複写真の数%しか検出できないケースが多々あります。本記事ではその技術的要因と、PhotoKitを用いて端末内完結で安全に写真を整理す…"
+    },
+    {
+      "id": "5931e18a45c4",
+      "title": "速くなったのは着手まで：AI時代のEM・テックリード組織運営",
+      "url": "https://zenn.dev/miyan/books/engineering-org-operations",
+      "publishedAt": "2026-12-17T10:44:13.000Z",
+      "publisher": "dtakamiya",
+      "summary": "AIでコード生成や仕事への着手が速くなっても、完成した成果や安定したデリバリーへ自動的には変換されません。本書は、その変換を担う組織運営を、エンジニアリングマネージャー、テックリード、スクラムマスター、シニアエンジニア向けに設計するガイド…"
     }
   ],
-  "fetchedAt": "2026-12-17T16:57:18.048Z",
+  "fetchedAt": "2026-12-17T20:58:59.827Z",
   "stale": false,
   "error": null
 }
