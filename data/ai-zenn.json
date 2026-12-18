@@ -6,46 +6,6 @@
   "category": "ai",
   "items": [
     {
-      "id": "9b2881572b6d",
-      "title": "Meta Museの外部連携はTailscaleで簡略化できるか — Gadget SDKとHook Long-Pollの比較検証",
-      "url": "https://zenn.dev/nuits_jp/articles/2026-12-18-muse-gadget-sdk-vs-tailscale-hook",
-      "publishedAt": "2026-12-17T23:06:50.000Z",
-      "publisher": "Atsushi Nakamura",
-      "summary": "自前サーバーと Meta のパーソナル AI エージェント Muse（muse.ai）を低遅延で双方向連携させる用途では、公式の Muse Gadget SDK を継続利用するのが現時点の現実解でした。 Tailscale と Muse …"
-    },
-    {
-      "id": "3b6d08ceefbf",
-      "title": "Claude Codeでnoteを週2本：AIは書くだけ、公開の判定はPythonの門番に（1か月・80回の記録）",
-      "url": "https://zenn.dev/nichishacho/articles/claude-code-note-weekly-pipeline",
-      "publishedAt": "2026-12-17T22:45:05.000Z",
-      "publisher": "にち社長",
-      "summary": "Claude Code の予定タスクで、note の記事を週2本（水曜と日曜）出す仕組みを1か月回しました。実行の記録は 80行。そのうち公開の段は10回で、9回が成功、1回が止めでした。 この記事は、AI の書き手と Python の門…"
-    },
-    {
-      "id": "9b319000beb2",
-      "title": "複数台の Mac・Linux でローカル CI を分散実行する「belt」",
-      "url": "https://zenn.dev/t09tanaka/articles/d2b5f0196a2bb6",
-      "publishedAt": "2026-12-17T22:30:36.000Z",
-      "publisher": "Takuto Tanaka",
-      "summary": "AI による実装が高速になり、検証のためのテストを増やすと、GitHub Actions の利用枠や並列ランナー枠はすぐに枯渇します。ローカルで CI を回して代替しようとしても、複数プロジェクトを並列で動かしていると 1 台ではマシンパ…"
-    },
-    {
-      "id": "b9c3055c9dbf",
-      "title": "Claude Code を1時間放置すると最大 $7.20 飛ぶ。55分で自動圧縮して9割削った",
-      "url": "https://zenn.dev/koudai0711/articles/5d5152d3af552a",
-      "publishedAt": "2026-12-17T22:00:13.000Z",
-      "publisher": "koudai0711",
-      "summary": "Claude Code のプロンプトキャッシュは1時間で切れる。切れたあとに再開すると、文脈全体をキャッシュに書き直す費用がかかる 90万トークンの会話なら、再開1回で $7.20（Opus 5.5・理論値） キャッシュが切れる直前の 5…"
-    },
-    {
-      "id": "935b64983fe8",
-      "title": "AIに仕事を任せて239回直させた。いちばん強く叱ったのは「終わりました」の時だった",
-      "url": "https://zenn.dev/atsu1979/articles/212573a506e238",
-      "publishedAt": "2026-12-17T21:44:49.000Z",
-      "publisher": "Atsu1979",
-      "summary": "自分のサイトと道具づくりを、AI に任せて回している。AI のやり方を直させた発言は、記録に残るようにしていた。 この夏から冬までの記録は752件あった。月ごとに数えると、7月の313件が12月には2件。直させる回数は減ってきた、と思って…"
-    },
-    {
       "id": "c5475d00ca1c",
       "title": "Tech Watch 2026-12-18: 検証するエージェント",
       "url": "https://zenn.dev/laiken/articles/20261218-tech-watch",
@@ -100,9 +60,49 @@
       "publishedAt": "2026-12-17T16:49:39.000Z",
       "publisher": "wfukatsu",
       "summary": "この記事では、Claude Code とのやりとりを記録して見返すツール ccrec（claude-code-recorder） の使い方を、画面の画像に沿って解説します。ccrec は執筆者が開発し、Apache License 2.0…"
+    },
+    {
+      "id": "b6b84c29f8e5",
+      "title": "AIコーディングで本番常駐Pythonボットを運用して踏んだ2大障害（str(None)無限ループ・Watchdog誤爆）と防御設計",
+      "url": "https://zenn.dev/studio_jia/articles/8cb7fb7f00980f",
+      "publishedAt": "2026-12-17T15:56:44.000Z",
+      "publisher": "Studio Jia（中の人）",
+      "summary": "この記事で扱うこと／扱わないこと 本記事は、AIコーディングエージェントを活用して本番常駐Pythonシステムを個人開発・運用する中で発生した**障害のポストモーテムと防御設計（型安全・状態遷移・監視設計）**のみを扱います。 特定の金融…"
+    },
+    {
+      "id": "7e55f11154a8",
+      "title": "C#エンジニアがClaude Codeでほぼコードを書かずに、Flutterの地震アプリをiOS・Android両方でリリースするまで",
+      "url": "https://zenn.dev/don_napori/articles/b5299fa1a880fd",
+      "publishedAt": "2026-12-17T15:19:00.000Z",
+      "publisher": "ナポリドン",
+      "summary": "本業はC#のエンジニアで、FlutterもDartも触ったことがない状態から、個人で地震のアプリを作り、iOSとAndroidの両方でリリースしました。 開発はほぼすべて Claude Code に任せ、私自身はコードをほとんど書いていま…"
+    },
+    {
+      "id": "538c963659b7",
+      "title": "AIに書かせるAngularのためのLintルール stoic-angular",
+      "url": "https://zenn.dev/lacolaco/articles/stoic-angular-introduction",
+      "publishedAt": "2026-12-17T15:12:00.000Z",
+      "publisher": "lacolaco",
+      "summary": "AngularプロジェクトをAIエージェントを使って開発する上で、コンポーネントの書き方や置き方、フレームワークの使い方の一貫性について考えることが多い。Angularは、ひとつの目的を達成するための方法を比較的絞っているほうだとは思うが…"
+    },
+    {
+      "id": "92b3bdeaa68c",
+      "title": "フィーチャーチームにおける、仕様駆動開発のすゝめ",
+      "url": "https://zenn.dev/safie_inc/articles/d6c3c6fa68e46f",
+      "publishedAt": "2026-12-17T15:00:08.000Z",
+      "publisher": "taiyoooo",
+      "summary": "この記事は セーフィー Advent Calendar 18 日目の記事です。 こんにちは、Safie Entrance（セーフィー エントランス）開発グループの恩智です。 2025 年に新卒として入社し、代理店ツールのバックエンドエンジ…"
+    },
+    {
+      "id": "00a59d91213f",
+      "title": "AI時代のLaravel APIアーキテクチャで変えたこと・変わらなかったこと 2日目：宣言的に書く",
+      "url": "https://zenn.dev/litalico/articles/ai-era-laravel-api-architecture-declarative",
+      "publishedAt": "2026-12-17T15:00:07.000Z",
+      "publisher": "katzumi",
+      "summary": "この記事はLITALICO Advent Calendar 2026のシリーズ 6 の 12/18 分の記事になります。 3 日連続のシリーズ「AI 時代の Laravel API アーキテクチャで変えたこと・変わらなかったこと」の 2 …"
     }
   ],
-  "fetchedAt": "2026-12-18T00:19:49.792Z",
+  "fetchedAt": "2026-12-18T05:44:16.531Z",
   "stale": false,
   "error": null
 }
