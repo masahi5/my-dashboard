@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "c5475d00ca1c",
-      "title": "Tech Watch 2026-12-18: 検証するエージェント",
-      "url": "https://zenn.dev/laiken/articles/20261218-tech-watch",
-      "publishedAt": "2026-12-17T21:14:21.000Z",
-      "publisher": "らいけん",
-      "summary": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: エージェントに仕事を任せると、最後に「できました」という返事が来る。でも、返事と結果は違う。自分は結果をどう確かめるかを先に設計したい。今日の話題の中で、その設計…"
+      "id": "486e50032532",
+      "title": "AIが画像処理の例外を空配列に変えたら、正常なゼロ件と区別できるか確認する",
+      "url": "https://zenn.dev/valleywag/articles/1bc4770964ac9d",
+      "publishedAt": "2026-12-18T09:17:46.000Z",
+      "publisher": "valleywag",
+      "summary": "画像解析の処理が失敗したとき、例外の代わりに空配列を返す変更をAIが提案することがあります。画面が落ちなくなるので改善に見えますが、対象が見つからなかった正常な結果と、処理できなかった結果を区別できなくなるかもしれません。変更の前に、呼び…"
     },
     {
-      "id": "d49d246c5bc9",
-      "title": "生成AIは何を考えているか（2026年12月版）",
-      "url": "https://zenn.dev/hrmstrsmgs/articles/8f1f0a277b1854",
-      "publishedAt": "2026-12-17T18:57:53.000Z",
-      "publisher": "まりも",
-      "summary": "AIの気持ちを理解する AIは、コンピュータと言うにはあまりにも人間すぎ、人間と言うにはあまりにもアルゴリズムすぎます。 AIを、これまでのコンピュータと同じ感覚で考えると、想像を超えるほど違う動きをします。 AIは計算を間違えます。指示…"
+      "id": "3e7f4ab9bb32",
+      "title": "判断以外は、全部AIに渡した（後編）",
+      "url": "https://zenn.dev/uniformnext/articles/f8ade793ce3926",
+      "publishedAt": "2026-12-18T09:00:05.000Z",
+      "publisher": "Sawazaki",
+      "summary": "この記事は「ユニフォームネクスト Advent Calendar 2026」の18日目の記事です。 2部構成の後編です。前編はこちらです。 前編では、依頼や会議の内容、判断基準をAIの届く場所に寄せて、判断以外の仕事をAI（Claude）…"
     },
     {
-      "id": "c7e527ade899",
-      "title": "【アドベントカレンダー17日目】歌の入らないBGMが欲しくて、ACE MusicとHeartMuLaを同じプロンプトで比べてみた",
-      "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-ace-music",
-      "publishedAt": "2026-12-17T18:48:50.000Z",
-      "publisher": "はるじょー",
-      "summary": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ17日目で、合計51本になる予定です。今日は学会3日目で、発表を聞いてから松山の方に赴きました。明日自分の発表があるので、明日の分のブログの準備をしつつ…"
+      "id": "ab371cb39fb6",
+      "title": "Brainfuck (Esolang-NET) MCP v4.0.0で実行・ステップデバッグを試す",
+      "url": "https://zenn.dev/juners/articles/490c83724d5173",
+      "publishedAt": "2026-12-18T09:00:05.000Z",
+      "publisher": "juner",
+      "summary": "LLM に Brainfuck のような難解プログラミング言語（Esolang）を書かせると、「それっぽいコード」はすぐ出てきますが、いざ動かすとポインタが 1 つずれていたりループが抜けなくなったりと、書いたつもりになりがちです。テープ…"
     },
     {
-      "id": "16f7b7aee30b",
-      "title": "防いでいた失敗を呼び戻さずに、CLAUDE.md から方針を取り下げるには",
-      "url": "https://zenn.dev/timnish/articles/withdrawing-a-policy-without-the-mistake-returning",
-      "publishedAt": "2026-12-17T18:33:51.000Z",
-      "publisher": "timnish",
-      "summary": "決済ライブラリをアップグレードしたあと、購入手続き（チェックアウト）が二度壊れたとします。その後の話し合いのなかで、起きたことを書き留めておくよう Claude Code に頼むと、Claude Code は CLAUDE.md に一行を…"
+      "id": "bc093001ece2",
+      "title": "複数のAIエージェントを3台のマシンで並行して動かす(後編): 困りごとをツールに変えた1週間",
+      "url": "https://zenn.dev/daimo0120/articles/9a9a04b8c91388",
+      "publishedAt": "2026-12-18T09:00:05.000Z",
+      "publisher": "DAIMOX",
+      "summary": "個人開発で、Godotを使った3Dアクションゲームを作っています。実装やテストは複数のAIエージェント(Claude)に任せ、Mac・EVO-X2(Linux)・Windowsの3台を使って並行して進めています。エージェント自体はすべてM…"
     },
     {
-      "id": "2d10029b8a47",
-      "title": "AIエージェントが手元の道具を見落として「できない」と答えた",
-      "url": "https://zenn.dev/kaminariume/articles/agent-overlooked-its-tool",
-      "publishedAt": "2026-12-17T17:28:38.000Z",
-      "publisher": "kaminariume",
-      "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。…"
+      "id": "8215dbaa4bbc",
+      "title": "AI Agent チームをコントロール下に置くには？6つのレバーと実務での使い方",
+      "url": "https://zenn.dev/techhub/articles/ad95afff25f2",
+      "publishedAt": "2026-12-18T08:44:04.000Z",
+      "publisher": "技術愛好家",
+      "summary": "コーディング Agent を1つ動かしているときは、コントロールは簡単です。自分で起動し、自分で見張り、差分を読み、何を世に出すか決める。コントロールとは、つまり あなたが注意を払い続けること でした。 ところがチームが大きくなります。機…"
     },
     {
-      "id": "ec6f2647fe26",
-      "title": "小さな会社の仕事を、Claude Code でどこまで回せたか",
-      "url": "https://zenn.dev/imochuhai/articles/f6d8fa027ddc52",
-      "publishedAt": "2026-12-17T17:17:04.000Z",
-      "publisher": "芋ちゅーはい",
-      "summary": "この記事は「Claude Code Advent Calendar 2026」の18日目です。 芋ちゅーはいです。福井で小さな会社をやりながら、AI に仕事をどこまで任せられるかを毎日試しています。Claude Code と Codex …"
+      "id": "7c0c247d682b",
+      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
+      "publishedAt": "2026-12-18T08:40:17.000Z",
+      "publisher": "karamage",
+      "summary": "「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。 本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアの…"
     },
     {
-      "id": "449b768a79e5",
-      "title": "Claude Code のやりとりを全部残して見返す: ccrec の使い方",
-      "url": "https://zenn.dev/scalar_sol_blog/articles/20261218-012241-ccrec-guide",
-      "publishedAt": "2026-12-17T16:49:39.000Z",
-      "publisher": "wfukatsu",
-      "summary": "この記事では、Claude Code とのやりとりを記録して見返すツール ccrec（claude-code-recorder） の使い方を、画面の画像に沿って解説します。ccrec は執筆者が開発し、Apache License 2.0…"
+      "id": "4a4a21f2952c",
+      "title": "Claude Code / Codex / Antigravity の利用枠ルールと Codex リセットカードの最適タイミングを整理した",
+      "url": "https://zenn.dev/duoasa/articles/731ea70828347a",
+      "publishedAt": "2026-12-18T08:31:17.000Z",
+      "publisher": "duoasa",
+      "summary": "複数の AI コーディングエージェント（Claude Code、OpenAI Codex、Google Antigravity、Gemini CLI など）を並列で動かしていると、「今のペースで何時間持つのか」「Codex の期限付きリセ…"
     },
     {
-      "id": "b6b84c29f8e5",
-      "title": "AIコーディングで本番常駐Pythonボットを運用して踏んだ2大障害（str(None)無限ループ・Watchdog誤爆）と防御設計",
-      "url": "https://zenn.dev/studio_jia/articles/8cb7fb7f00980f",
-      "publishedAt": "2026-12-17T15:56:44.000Z",
-      "publisher": "Studio Jia（中の人）",
-      "summary": "この記事で扱うこと／扱わないこと 本記事は、AIコーディングエージェントを活用して本番常駐Pythonシステムを個人開発・運用する中で発生した**障害のポストモーテムと防御設計（型安全・状態遷移・監視設計）**のみを扱います。 特定の金融…"
+      "id": "e5fdbe3463d5",
+      "title": "MagicPod MCPとClaudeで、夜間テストの失敗分析から修正・部分実行までを自動化した",
+      "url": "https://zenn.dev/fukuda_mixtend/articles/4ad019780adee0",
+      "publishedAt": "2026-12-18T08:30:02.000Z",
+      "publisher": "Fukuda Haruki",
+      "summary": "ミクステンドで「調整さん」「TimeRex」のQAエンジニアをしています。福田です。 担当しているWebサービス（PC・iOS SP・Android SP）のE2Eテストを MagicPod で自動化して、毎晩実行しています。 自動テスト…"
     },
     {
-      "id": "7e55f11154a8",
-      "title": "C#エンジニアがClaude Codeでほぼコードを書かずに、Flutterの地震アプリをiOS・Android両方でリリースするまで",
-      "url": "https://zenn.dev/don_napori/articles/b5299fa1a880fd",
-      "publishedAt": "2026-12-17T15:19:00.000Z",
-      "publisher": "ナポリドン",
-      "summary": "本業はC#のエンジニアで、FlutterもDartも触ったことがない状態から、個人で地震のアプリを作り、iOSとAndroidの両方でリリースしました。 開発はほぼすべて Claude Code に任せ、私自身はコードをほとんど書いていま…"
+      "id": "8ac24db2e72b",
+      "title": "AIでQA工数を削減しようとしたら、品質向上につながった話",
+      "url": "https://zenn.dev/qa_kawacchi/articles/b7f5719c3579fc",
+      "publishedAt": "2026-12-18T08:26:46.000Z",
+      "publisher": "N.Kawauchi",
+      "summary": "AIでQAの工数を減らそうと取り組んだ結果、テスト項目の作成時間は1/3以下になった。ただし最終的に一番効いたのは「削減」ではなく「品質の向上」だった。 この記事では、どこから手を付けたか、Claudeを実際にどう使ったか、そして空いた時…"
     },
     {
-      "id": "538c963659b7",
-      "title": "AIに書かせるAngularのためのLintルール stoic-angular",
-      "url": "https://zenn.dev/lacolaco/articles/stoic-angular-introduction",
-      "publishedAt": "2026-12-17T15:12:00.000Z",
-      "publisher": "lacolaco",
-      "summary": "AngularプロジェクトをAIエージェントを使って開発する上で、コンポーネントの書き方や置き方、フレームワークの使い方の一貫性について考えることが多い。Angularは、ひとつの目的を達成するための方法を比較的絞っているほうだとは思うが…"
+      "id": "385df4d748f2",
+      "title": "トレード歴もうすぐ10年。今年の相場は本当に分からなくなってきた",
+      "url": "https://zenn.dev/tredfolio/articles/50636a5a7fd784",
+      "publishedAt": "2026-12-18T08:08:34.000Z",
+      "publisher": "Tredfolio",
+      "summary": "正直に言うと、最近トレードで結構負けています。 今の相場の変化がすべてAIのせいだとは断言できません。ただ、私自身の肌感覚としては、AIの計算力がどんどん上がり自己進化を続けるにつれて、これまで泥臭く積み上げてきたトレード経験の多くが、だ…"
     },
     {
-      "id": "92b3bdeaa68c",
-      "title": "フィーチャーチームにおける、仕様駆動開発のすゝめ",
-      "url": "https://zenn.dev/safie_inc/articles/d6c3c6fa68e46f",
-      "publishedAt": "2026-12-17T15:00:08.000Z",
-      "publisher": "taiyoooo",
-      "summary": "この記事は セーフィー Advent Calendar 18 日目の記事です。 こんにちは、Safie Entrance（セーフィー エントランス）開発グループの恩智です。 2025 年に新卒として入社し、代理店ツールのバックエンドエンジ…"
+      "id": "2b30cfb047af",
+      "title": "祖母の古い肖像を話させたら、それはいたずらではなかった",
+      "url": "https://zenn.dev/panjunyu123/articles/721f4d35b64904",
+      "publishedAt": "2026-12-18T08:04:30.000Z",
+      "publisher": "panjunyu",
+      "summary": "数十年間、黙り続けてきた一枚の写真 私は肖像写真家で、ほとんどの人が通り過ぎてしまうような家族写真の箱を抱えています。その中の一枚は、1960年代ごろに撮られた、若い頃の祖母の小さなセピア色の肖像です。角はすり減り、紙はわずかにシミがあり…"
     },
     {
-      "id": "00a59d91213f",
-      "title": "AI時代のLaravel APIアーキテクチャで変えたこと・変わらなかったこと 2日目：宣言的に書く",
-      "url": "https://zenn.dev/litalico/articles/ai-era-laravel-api-architecture-declarative",
-      "publishedAt": "2026-12-17T15:00:07.000Z",
-      "publisher": "katzumi",
-      "summary": "この記事はLITALICO Advent Calendar 2026のシリーズ 6 の 12/18 分の記事になります。 3 日連続のシリーズ「AI 時代の Laravel API アーキテクチャで変えたこと・変わらなかったこと」の 2 …"
+      "id": "03b04ab4dc7f",
+      "title": "AIエンジニア ロードマップ要点版：Python から RAG・エージェント・本番運用まで 13 部",
+      "url": "https://zenn.dev/shoyomayabot/books/ai-engineer-roadmap-guide",
+      "publishedAt": "2026-12-18T08:04:03.000Z",
+      "publisher": "mayabot",
+      "summary": "AIエンジニアを目指す人向けの無料教材サイト（13部・52章）を、1部1章に絞った要点版です。Python・数学・データ・機械学習・ディープラーニングの基礎から、LLMの仕組み、プロンプトとAPI、RAG、ファインチューニング、AIエージ…"
     }
   ],
-  "fetchedAt": "2026-12-18T05:44:16.531Z",
+  "fetchedAt": "2026-12-18T11:39:16.556Z",
   "stale": false,
   "error": null
 }

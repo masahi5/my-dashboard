@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "3ea2e21ef768",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "publishedAt": "2026-12-17T16:26:37.000Z",
-      "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary succ…",
-      "score": 22
+      "id": "52777467d80c",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages an…",
+      "score": 174
     },
     {
-      "id": "c6912ef28165",
-      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-      "url": "https://huggingface.co/papers/2612.22854",
+      "id": "21a7fdc99692",
+      "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+      "url": "https://huggingface.co/papers/2612.21677",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We intr…",
+      "summary": "Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to ex…",
       "score": 14
     },
     {
-      "id": "fc2c9ecdb97b",
-      "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
-      "url": "https://huggingface.co/papers/2612.21694",
-      "publishedAt": "2026-12-14T07:54:28.000Z",
-      "summary": "Training-based instruction-guided video editing relies on paired supervision to learn the desired transformations while…",
-      "score": 12
+      "id": "b22ebb62c149",
+      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "url": "https://huggingface.co/papers/2612.26210",
+      "publishedAt": "2026-12-16T09:25:33.000Z",
+      "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D view…",
+      "score": 14
     },
     {
-      "id": "4cc109a4583f",
-      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
-      "url": "https://huggingface.co/papers/2612.24235",
-      "publishedAt": "2026-12-15T11:04:56.000Z",
-      "summary": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level pl…",
-      "score": 11
+      "id": "619b6bbe93ff",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+      "url": "https://huggingface.co/papers/2612.29360",
+      "publishedAt": "2026-12-17T18:41:32.000Z",
+      "summary": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the d…",
+      "score": 5
     },
     {
-      "id": "263eb1348695",
-      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
-      "url": "https://huggingface.co/papers/2612.27713",
-      "publishedAt": "2026-12-17T01:09:35.000Z",
-      "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generat…",
-      "score": 6
-    },
-    {
-      "id": "5348fc0d326b",
-      "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
-      "url": "https://huggingface.co/papers/2612.29142",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Cooperative perception helps connected agents understand their surroundings by exchanging information from different vi…",
+      "id": "1ef1a7e52617",
+      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+      "url": "https://huggingface.co/papers/2612.28044",
+      "publishedAt": "2026-12-17T06:55:04.000Z",
+      "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harness…",
       "score": 4
     },
     {
-      "id": "f945e9b1b6db",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-      "url": "https://huggingface.co/papers/2612.29160",
-      "publishedAt": "2026-12-17T17:08:15.000Z",
-      "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally…",
+      "id": "abc935901c0e",
+      "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+      "url": "https://huggingface.co/papers/2612.17766",
+      "publishedAt": "2026-12-10T23:14:40.000Z",
+      "summary": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies thro…",
+      "score": 4
+    },
+    {
+      "id": "36af70c2a95a",
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "url": "https://huggingface.co/papers/2612.29446",
+      "publishedAt": "2026-12-17T18:59:57.000Z",
+      "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooper…",
+      "score": 3
+    },
+    {
+      "id": "f2c8927e84c6",
+      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "url": "https://huggingface.co/papers/2612.27545",
+      "publishedAt": "2026-12-16T21:20:47.000Z",
+      "summary": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given …",
       "score": 2
     },
     {
-      "id": "e6f04c7c9a2d",
-      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-      "url": "https://huggingface.co/papers/2612.28590",
-      "publishedAt": "2026-12-17T13:00:36.000Z",
-      "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. T…",
+      "id": "224063938cfc",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "url": "https://huggingface.co/papers/2612.28870",
+      "publishedAt": "2026-12-17T15:03:22.000Z",
+      "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels…",
       "score": 1
     },
     {
-      "id": "b73fec761222",
-      "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies",
-      "url": "https://huggingface.co/papers/2612.24627",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Research in artificial intelligence now moves faster than static surveys can capture. As tens of thousands of preprints…",
+      "id": "6f055fa2ac21",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "url": "https://huggingface.co/papers/2612.29449",
+      "publishedAt": "2026-12-17T18:59:59.000Z",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3…",
       "score": 1
     },
     {
-      "id": "b23dddbcaf2b",
-      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
-      "url": "https://huggingface.co/papers/2612.21511",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whethe…",
+      "id": "42d17f0800fc",
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "url": "https://huggingface.co/papers/2612.29327",
+      "publishedAt": "2026-12-17T18:27:25.000Z",
+      "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industr…",
       "score": 1
     },
     {
-      "id": "615629d48a0a",
-      "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
-      "url": "https://huggingface.co/papers/2612.28028",
-      "publishedAt": "2026-12-17T06:43:35.000Z",
-      "summary": "Test-time search improves an LLM's answers by running many units, each generating and judging a candidate step or solut…",
-      "score": 0
-    },
-    {
-      "id": "8115b5c67fcb",
-      "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
-      "url": "https://huggingface.co/papers/2612.11030",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Language agents are now given work that runs far longer than one context window. Such work depends on state, what has b…",
+      "id": "1683245ba001",
+      "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+      "url": "https://huggingface.co/papers/2612.23820",
+      "publishedAt": "2026-12-15T06:08:04.000Z",
+      "summary": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite Syst…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-18T05:44:16.402Z",
+  "fetchedAt": "2026-12-18T11:39:16.476Z",
   "stale": false,
   "error": null
 }
