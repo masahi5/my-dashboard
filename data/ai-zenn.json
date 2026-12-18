@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "f2d9d4f204ce",
-      "title": "AIにX投稿文を書かせると文字数で事故る理由と、検算スキル無料配布",
-      "url": "https://zenn.dev/studiomantix/articles/43dcb2cf606b10",
-      "publishedAt": "2026-12-17T12:16:57.000Z",
-      "publisher": "Studio Mantix",
-      "summary": "AIエージェントにXの投稿文を書かせて、「140字以内に収めました」と言われたのに、投稿画面で弾かれたことはありませんか。 原因は数え方です。Xの上限は「280文字」ではなく、加重カウント280。日本語は1字で2カウント使います。つまり日…"
+      "id": "9b2881572b6d",
+      "title": "Meta Museの外部連携はTailscaleで簡略化できるか — Gadget SDKとHook Long-Pollの比較検証",
+      "url": "https://zenn.dev/nuits_jp/articles/2026-12-18-muse-gadget-sdk-vs-tailscale-hook",
+      "publishedAt": "2026-12-17T23:06:50.000Z",
+      "publisher": "Atsushi Nakamura",
+      "summary": "自前サーバーと Meta のパーソナル AI エージェント Muse（muse.ai）を低遅延で双方向連携させる用途では、公式の Muse Gadget SDK を継続利用するのが現時点の現実解でした。 Tailscale と Muse …"
     },
     {
-      "id": "c391fd9250d4",
-      "title": "Claude CodeとCodexをGitHubで協調させる",
-      "url": "https://zenn.dev/autoenglab/articles/03-claude-codex-github",
-      "publishedAt": "2026-12-17T12:03:46.000Z",
-      "publisher": "autoenglab",
-      "summary": "Autonomous Engineering 実践録 3/6｜この記事の時点: 2026年12月 いま考えていること・試していることを、途中経過のまま書いています。結果はこの時点のものです。 複数のAIを同じリポジトリに接続しても、自然に…"
+      "id": "3b6d08ceefbf",
+      "title": "Claude Codeでnoteを週2本：AIは書くだけ、公開の判定はPythonの門番に（1か月・80回の記録）",
+      "url": "https://zenn.dev/nichishacho/articles/claude-code-note-weekly-pipeline",
+      "publishedAt": "2026-12-17T22:45:05.000Z",
+      "publisher": "にち社長",
+      "summary": "Claude Code の予定タスクで、note の記事を週2本（水曜と日曜）出す仕組みを1か月回しました。実行の記録は 80行。そのうち公開の段は10回で、9回が成功、1回が止めでした。 この記事は、AI の書き手と Python の門…"
     },
     {
-      "id": "9ea6c0dc015b",
-      "title": "AIに開発を任せるなら、人が見るのは2か所でいい：Claude Code を効率よく回す8つのポイント",
-      "url": "https://zenn.dev/nmok12/articles/7eac8e48fe3c65",
-      "publishedAt": "2026-12-17T12:02:43.000Z",
-      "publisher": "nnnn",
-      "summary": "AIに開発を任せるとき、モデルの特性や性能は重要です。そのうえで効率を大きく左右するのが、AIが自分で調べ、試し、確かめられる環境を整えることと、人がどこで見るかを決めておくことです。権限を絞ったプロファイルの AWS CLI、GitHu…"
+      "id": "9b319000beb2",
+      "title": "複数台の Mac・Linux でローカル CI を分散実行する「belt」",
+      "url": "https://zenn.dev/t09tanaka/articles/d2b5f0196a2bb6",
+      "publishedAt": "2026-12-17T22:30:36.000Z",
+      "publisher": "Takuto Tanaka",
+      "summary": "AI による実装が高速になり、検証のためのテストを増やすと、GitHub Actions の利用枠や並列ランナー枠はすぐに枯渇します。ローカルで CI を回して代替しようとしても、複数プロジェクトを並列で動かしていると 1 台ではマシンパ…"
     },
     {
-      "id": "f900327efebe",
-      "title": "AI攻撃者をゲームで足止めできるか ― Tracebit「Agents Play Games」が示した遅延と検知の設計",
-      "url": "https://zenn.dev/nikooi/articles/913370323b38a6",
-      "publishedAt": "2026-12-17T11:59:05.000Z",
-      "publisher": "nikooi",
-      "summary": "初出: note AIエージェントがAWS環境を攻撃する場面で、途中にゲームを置いたら何が起きるのか。Tracebitの実験「Agents Play Games」は、この少し奇妙な問いから始まる。ただし、狙いは単なるおとりではない。ゲーム…"
+      "id": "b9c3055c9dbf",
+      "title": "Claude Code を1時間放置すると最大 $7.20 飛ぶ。55分で自動圧縮して9割削った",
+      "url": "https://zenn.dev/koudai0711/articles/5d5152d3af552a",
+      "publishedAt": "2026-12-17T22:00:13.000Z",
+      "publisher": "koudai0711",
+      "summary": "Claude Code のプロンプトキャッシュは1時間で切れる。切れたあとに再開すると、文脈全体をキャッシュに書き直す費用がかかる 90万トークンの会話なら、再開1回で $7.20（Opus 5.5・理論値） キャッシュが切れる直前の 5…"
     },
     {
-      "id": "b58e45790f89",
-      "title": "AI時代でもコード品質は落とさない、むしろ重要になる。『「コード品質に 10+ 年注力してきた人」は、AI 時代に何を思うか』を読んで",
-      "url": "https://zenn.dev/peipei/articles/4ea70324eb10ad",
-      "publishedAt": "2026-12-17T11:56:07.000Z",
-      "publisher": "nkp25",
-      "summary": "Google Developer Group DevFest Tokyo 2026 で発表された、Munetoshi Ishikawa さんの「「コード品質に 10+ 年注力してきた人」は、AI 時代に何を思うか」のスライドを読みました。…"
+      "id": "935b64983fe8",
+      "title": "AIに仕事を任せて239回直させた。いちばん強く叱ったのは「終わりました」の時だった",
+      "url": "https://zenn.dev/atsu1979/articles/212573a506e238",
+      "publishedAt": "2026-12-17T21:44:49.000Z",
+      "publisher": "Atsu1979",
+      "summary": "自分のサイトと道具づくりを、AI に任せて回している。AI のやり方を直させた発言は、記録に残るようにしていた。 この夏から冬までの記録は752件あった。月ごとに数えると、7月の313件が12月には2件。直させる回数は減ってきた、と思って…"
     },
     {
-      "id": "2055c57cf68a",
-      "title": "AutoRAG AgentのLiteモードを試した——日本語の言い換え検索は当たったが、公式手順はUbuntu 24.04で止まった",
-      "url": "https://zenn.dev/matsushima_a/articles/day-078-autorag-lite-local-search",
-      "publishedAt": "2026-12-17T11:34:43.000Z",
-      "publisher": "matsu",
-      "summary": "AutoRAG Agentは、手元のファイルを自然文で横断検索し、出典付きで答える「個人司書」型のローカルファーストRAGエージェントである。 npmパッケージ名は@autorag/librarian、デスクトップアプリ名はDazzi。 …"
+      "id": "c5475d00ca1c",
+      "title": "Tech Watch 2026-12-18: 検証するエージェント",
+      "url": "https://zenn.dev/laiken/articles/20261218-tech-watch",
+      "publishedAt": "2026-12-17T21:14:21.000Z",
+      "publisher": "らいけん",
+      "summary": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: エージェントに仕事を任せると、最後に「できました」という返事が来る。でも、返事と結果は違う。自分は結果をどう確かめるかを先に設計したい。今日の話題の中で、その設計…"
     },
     {
-      "id": "d48c00c148e4",
-      "title": "AIの機能は「ただ分析させる」では基本ダメだった",
-      "url": "https://zenn.dev/tiesplayhub/articles/d759ecc95ba052",
-      "publishedAt": "2026-12-17T11:30:05.000Z",
-      "publisher": "あるぱか｜AI駆動開発 ゲーマー向けアプリ開発",
-      "summary": "作っているゲーム向けのアプリには、AIを使う機能がいくつかあります。 プレイ動画から見どころを抜き出す機能、画像からゲームを見分けてライブラリに登録する機能、投稿の内容をチェックする機能などです。 作り始めた頃は、素材をAIに渡して「分析…"
+      "id": "d49d246c5bc9",
+      "title": "生成AIは何を考えているか（2026年12月版）",
+      "url": "https://zenn.dev/hrmstrsmgs/articles/8f1f0a277b1854",
+      "publishedAt": "2026-12-17T18:57:53.000Z",
+      "publisher": "まりも",
+      "summary": "AIの気持ちを理解する AIは、コンピュータと言うにはあまりにも人間すぎ、人間と言うにはあまりにもアルゴリズムすぎます。 AIを、これまでのコンピュータと同じ感覚で考えると、想像を超えるほど違う動きをします。 AIは計算を間違えます。指示…"
     },
     {
-      "id": "3ad77f59dfc2",
-      "title": "Unicode文字検索ツールを作った — UTF-8バイト列からHTML実体まで",
-      "url": "https://zenn.dev/devnestio/articles/devnestio-tool-unicode-search",
-      "publishedAt": "2026-12-17T11:22:22.000Z",
-      "publisher": "Shota | devnestio",
-      "summary": "「∞の文字コードは何？」「U+2603ってどんな文字？」「このUnicodeのUTF-8バイト列は？」——Unicodeを扱うとき、文字に関する情報をサッと調べたい場面は多々あります。 今回DevNestioにUnicode文字検索ツール…"
+      "id": "c7e527ade899",
+      "title": "【アドベントカレンダー17日目】歌の入らないBGMが欲しくて、ACE MusicとHeartMuLaを同じプロンプトで比べてみた",
+      "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-ace-music",
+      "publishedAt": "2026-12-17T18:48:50.000Z",
+      "publisher": "はるじょー",
+      "summary": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ17日目で、合計51本になる予定です。今日は学会3日目で、発表を聞いてから松山の方に赴きました。明日自分の発表があるので、明日の分のブログの準備をしつつ…"
     },
     {
-      "id": "97df026af37a",
-      "title": "Claude CodeやCodexの年間使用量を集計して、共有用の画像・動画に書き出すまで（Agent Cat 26.50.0）",
-      "url": "https://zenn.dev/agentcats/articles/ac04fb04f89fec",
-      "publishedAt": "2026-12-17T11:00:24.000Z",
-      "publisher": "agentcat",
-      "summary": "Claude Code や Codex CLI、Gemini CLI など複数の AI コーディングツールを併用するようになり、「今年どれくらいトークンを使ったのか」をまとめて振り返りたくなる場面が増えてきました。 個人で開発している無料…"
+      "id": "16f7b7aee30b",
+      "title": "防いでいた失敗を呼び戻さずに、CLAUDE.md から方針を取り下げるには",
+      "url": "https://zenn.dev/timnish/articles/withdrawing-a-policy-without-the-mistake-returning",
+      "publishedAt": "2026-12-17T18:33:51.000Z",
+      "publisher": "timnish",
+      "summary": "決済ライブラリをアップグレードしたあと、購入手続き（チェックアウト）が二度壊れたとします。その後の話し合いのなかで、起きたことを書き留めておくよう Claude Code に頼むと、Claude Code は CLAUDE.md に一行を…"
     },
     {
-      "id": "4085a419f16b",
-      "title": "Codexが自分でコミットしない問題と、hookで促す対処。dotsではまだ困っている",
-      "url": "https://zenn.dev/mohhh_ok/articles/2026-12-codex-not-committing-hook-and-dots",
-      "publishedAt": "2026-12-17T10:44:27.000Z",
-      "publisher": "MOhhh",
-      "summary": "Codex に作業をさせていると、ファイルを直したまま、なかなかコミットしてくれません。私は同じ作業ツリーで Claude Code や別の Codex のセッションも並行して動かしているので、未コミットの変更が残ると、どれが誰の作業か分…"
+      "id": "2d10029b8a47",
+      "title": "AIエージェントが手元の道具を見落として「できない」と答えた",
+      "url": "https://zenn.dev/kaminariume/articles/agent-overlooked-its-tool",
+      "publishedAt": "2026-12-17T17:28:38.000Z",
+      "publisher": "kaminariume",
+      "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。…"
     },
     {
-      "id": "447d6bf3fb52",
-      "title": "iOS Photosの「重複項目」がLINE保存や連写を取りこぼす技術的理由とPhotoKit端末完結クリーン設計",
-      "url": "https://zenn.dev/swipelumi/articles/f311633e9796ad",
-      "publishedAt": "2026-12-17T10:44:16.000Z",
-      "publisher": "SwipeLumi",
-      "summary": "iOS 16以降の「写真」アプリに搭載された「重複項目」は、同一アセットの整理には有効ですが、実運用では重複写真の数%しか検出できないケースが多々あります。本記事ではその技術的要因と、PhotoKitを用いて端末内完結で安全に写真を整理す…"
+      "id": "ec6f2647fe26",
+      "title": "小さな会社の仕事を、Claude Code でどこまで回せたか",
+      "url": "https://zenn.dev/imochuhai/articles/f6d8fa027ddc52",
+      "publishedAt": "2026-12-17T17:17:04.000Z",
+      "publisher": "芋ちゅーはい",
+      "summary": "この記事は「Claude Code Advent Calendar 2026」の18日目です。 芋ちゅーはいです。福井で小さな会社をやりながら、AI に仕事をどこまで任せられるかを毎日試しています。Claude Code と Codex …"
     },
     {
-      "id": "5931e18a45c4",
-      "title": "速くなったのは着手まで：AI時代のEM・テックリード組織運営",
-      "url": "https://zenn.dev/miyan/books/engineering-org-operations",
-      "publishedAt": "2026-12-17T10:44:13.000Z",
-      "publisher": "dtakamiya",
-      "summary": "AIでコード生成や仕事への着手が速くなっても、完成した成果や安定したデリバリーへ自動的には変換されません。本書は、その変換を担う組織運営を、エンジニアリングマネージャー、テックリード、スクラムマスター、シニアエンジニア向けに設計するガイド…"
+      "id": "449b768a79e5",
+      "title": "Claude Code のやりとりを全部残して見返す: ccrec の使い方",
+      "url": "https://zenn.dev/scalar_sol_blog/articles/20261218-012241-ccrec-guide",
+      "publishedAt": "2026-12-17T16:49:39.000Z",
+      "publisher": "wfukatsu",
+      "summary": "この記事では、Claude Code とのやりとりを記録して見返すツール ccrec（claude-code-recorder） の使い方を、画面の画像に沿って解説します。ccrec は執筆者が開発し、Apache License 2.0…"
     }
   ],
-  "fetchedAt": "2026-12-17T20:58:59.827Z",
+  "fetchedAt": "2026-12-18T00:19:49.792Z",
   "stale": false,
   "error": null
 }

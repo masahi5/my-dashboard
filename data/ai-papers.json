@@ -11,7 +11,7 @@
       "url": "https://huggingface.co/papers/2612.25636",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post…",
-      "score": 22
+      "score": 24
     },
     {
       "id": "1ac1a562eb55",
@@ -19,7 +19,23 @@
       "url": "https://huggingface.co/papers/2612.27220",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each is…",
-      "score": 13
+      "score": 14
+    },
+    {
+      "id": "10b759187bef",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "url": "https://huggingface.co/papers/2612.25282",
+      "publishedAt": "2026-12-15T18:31:32.000Z",
+      "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior,…",
+      "score": 11
+    },
+    {
+      "id": "216f76f12f97",
+      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
+      "url": "https://huggingface.co/papers/2612.25388",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN…",
+      "score": 7
     },
     {
       "id": "cb1110a0262e",
@@ -30,20 +46,28 @@
       "score": 6
     },
     {
-      "id": "216f76f12f97",
-      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
-      "url": "https://huggingface.co/papers/2612.25388",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN…",
-      "score": 5
-    },
-    {
       "id": "fe92fcff5037",
       "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
       "url": "https://huggingface.co/papers/2612.15943",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning …",
       "score": 3
+    },
+    {
+      "id": "41c236ed421b",
+      "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
+      "url": "https://huggingface.co/papers/2612.21142",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has …",
+      "score": 2
+    },
+    {
+      "id": "b8356b5a42c6",
+      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+      "url": "https://huggingface.co/papers/2612.24873",
+      "publishedAt": "2026-12-15T16:54:03.000Z",
+      "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should infor…",
+      "score": 2
     },
     {
       "id": "8e41f3ffab57",
@@ -62,35 +86,11 @@
       "score": 2
     },
     {
-      "id": "46765b4fb961",
-      "title": "NanoRelive: Interactive Video Replay in Real Time",
-      "url": "https://huggingface.co/papers/2612.27224",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and ed…",
-      "score": 2
-    },
-    {
-      "id": "3a0460367c1c",
-      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
-      "url": "https://huggingface.co/papers/2612.09835",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "summary": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-s…",
-      "score": 2
-    },
-    {
-      "id": "41c236ed421b",
-      "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
-      "url": "https://huggingface.co/papers/2612.21142",
-      "publishedAt": "2026-12-13T00:00:00.000Z",
-      "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has …",
-      "score": 1
-    },
-    {
-      "id": "b8356b5a42c6",
-      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-      "url": "https://huggingface.co/papers/2612.24873",
-      "publishedAt": "2026-12-15T16:54:03.000Z",
-      "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should infor…",
+      "id": "c0e827b99084",
+      "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
+      "url": "https://huggingface.co/papers/2612.25854",
+      "publishedAt": "2026-12-16T04:09:21.000Z",
+      "summary": "Power Law Graph Attention forms a query Gram matrix by contracting the token index. We use OpenAI's Euclidean and arith…",
       "score": 1
     },
     {
@@ -99,10 +99,10 @@
       "url": "https://huggingface.co/papers/2612.26861",
       "publishedAt": "2026-12-16T16:05:24.000Z",
       "summary": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually que…",
-      "score": 0
+      "score": 1
     }
   ],
-  "fetchedAt": "2026-12-17T20:58:59.648Z",
+  "fetchedAt": "2026-12-18T00:19:49.709Z",
   "stale": false,
   "error": null
 }
