@@ -11,55 +11,47 @@
       "url": "https://huggingface.co/papers/2612.23279",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages an…",
-      "score": 174
+      "score": 312
     },
     {
-      "id": "21a7fdc99692",
-      "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
-      "url": "https://huggingface.co/papers/2612.21677",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to ex…",
-      "score": 14
+      "id": "0cf1a47e153e",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "publishedAt": "2026-12-17T14:40:56.000Z",
+      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-A…",
+      "score": 40
     },
     {
-      "id": "b22ebb62c149",
-      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-      "url": "https://huggingface.co/papers/2612.26210",
-      "publishedAt": "2026-12-16T09:25:33.000Z",
-      "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D view…",
-      "score": 14
-    },
-    {
-      "id": "619b6bbe93ff",
-      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
-      "url": "https://huggingface.co/papers/2612.29360",
-      "publishedAt": "2026-12-17T18:41:32.000Z",
-      "summary": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the d…",
-      "score": 5
-    },
-    {
-      "id": "1ef1a7e52617",
-      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-      "url": "https://huggingface.co/papers/2612.28044",
-      "publishedAt": "2026-12-17T06:55:04.000Z",
-      "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harness…",
+      "id": "6e9dd11fd575",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "url": "https://huggingface.co/papers/2612.29445",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausib…",
       "score": 4
     },
     {
-      "id": "abc935901c0e",
-      "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
-      "url": "https://huggingface.co/papers/2612.17766",
-      "publishedAt": "2026-12-10T23:14:40.000Z",
-      "summary": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies thro…",
-      "score": 4
-    },
-    {
-      "id": "36af70c2a95a",
-      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
-      "url": "https://huggingface.co/papers/2612.29446",
-      "publishedAt": "2026-12-17T18:59:57.000Z",
-      "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooper…",
+      "id": "2f0c65b79ce1",
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "url": "https://huggingface.co/papers/2612.28528",
+      "publishedAt": "2026-12-17T12:24:06.000Z",
+      "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in late…",
       "score": 3
+    },
+    {
+      "id": "46c40007e5b8",
+      "title": "Joint Discrete Diffusion",
+      "url": "https://huggingface.co/papers/2612.29437",
+      "publishedAt": "2026-12-17T18:59:35.000Z",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently …",
+      "score": 3
+    },
+    {
+      "id": "224063938cfc",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "url": "https://huggingface.co/papers/2612.28870",
+      "publishedAt": "2026-12-17T15:03:22.000Z",
+      "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels…",
+      "score": 2
     },
     {
       "id": "f2c8927e84c6",
@@ -70,11 +62,27 @@
       "score": 2
     },
     {
-      "id": "224063938cfc",
-      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
-      "url": "https://huggingface.co/papers/2612.28870",
-      "publishedAt": "2026-12-17T15:03:22.000Z",
-      "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels…",
+      "id": "7e2d2dc95a09",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "url": "https://huggingface.co/papers/2612.29367",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However,…",
+      "score": 1
+    },
+    {
+      "id": "5311e359d69b",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "url": "https://huggingface.co/papers/2612.28106",
+      "publishedAt": "2026-12-17T07:40:36.000Z",
+      "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that c…",
+      "score": 1
+    },
+    {
+      "id": "4a2f3c91ee45",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "url": "https://huggingface.co/papers/2612.28814",
+      "publishedAt": "2026-12-17T14:40:18.000Z",
+      "summary": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is t…",
       "score": 1
     },
     {
@@ -86,14 +94,6 @@
       "score": 1
     },
     {
-      "id": "42d17f0800fc",
-      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
-      "url": "https://huggingface.co/papers/2612.29327",
-      "publishedAt": "2026-12-17T18:27:25.000Z",
-      "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industr…",
-      "score": 1
-    },
-    {
       "id": "1683245ba001",
       "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
       "url": "https://huggingface.co/papers/2612.23820",
@@ -102,7 +102,7 @@
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-18T11:39:16.476Z",
+  "fetchedAt": "2026-12-18T16:56:42.473Z",
   "stale": false,
   "error": null
 }
