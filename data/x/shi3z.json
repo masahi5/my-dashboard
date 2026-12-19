@@ -2,37 +2,64 @@
   "handle": "shi3z",
   "tweets": [
     {
+      "id": "2134320808063570011",
+      "url": "https://x.com/shi3z/status/2134320808063570011",
+      "text": "プロセス報酬モデル(PRM)の評価でよく使うステップ単位AUROC、文章を一切読まなくても高く出せるという話。Metaの論文で、コーパスの出身だけを知っている「テキスト盲目」スコアラーのAUROCが0.9228、ファインチューンした31Bの検証モデルが0.9151。小さい検証モデルを自前で回している人は、この数字をそのまま信用しないほうがよさそう。",
+      "publishedAt": "2026-12-19T16:11:49.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134319806975463630",
+      "url": "https://x.com/shi3z/status/2134319806975463630",
+      "text": "ねむい",
+      "publishedAt": "2026-12-19T16:07:50.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134294189341053136",
+      "url": "https://x.com/shi3z/status/2134294189341053136",
+      "text": "まさかの自白",
+      "publishedAt": "2026-12-19T14:26:02.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134293734590414966",
+      "url": "https://x.com/shi3z/status/2134293734590414966",
+      "text": "まあわからんでもない\nやるなら、ちゃんと数学の人呼んだ方がいいよね",
+      "publishedAt": "2026-12-19T14:24:14.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134290683293012428",
+      "url": "https://x.com/shi3z/status/2134290683293012428",
+      "text": "エージェントのスキルファイルを短く圧縮すれば安くなる、とは限らないという話。書き換えるとプレフィックスキャッシュが外れて、トークンが100減ってもコストが280から900に跳ねる例が論文の最初の図に出てくる。\n\nSkillZip Pro Maxは、圧縮後のリクエスト全体をキャッシュ込みで計算して、共通の指示を先頭に寄せる方式。vLLMのプレフィックスキャッシュで試すと、ヒット率が0.404から0.819に上がって、重み付きコストは327.6から133.4になった。ローカルでスキルを積むエージェントを回している人には、他人事じゃない話。",
+      "publishedAt": "2026-12-19T14:12:06.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134260496685568197",
+      "url": "https://x.com/shi3z/status/2134260496685568197",
+      "text": "コードのRLをやると、テストが少ないうちは正解も不正解も同じ点になりがち。LiveCodeBenchの候補グループだと、テスト1本では36.1%が引き分けのまま、8本まで増やしてやっと8.0%まで減る。\n\nCodeVerifierは、実行する前にコードの状態をPASS/FAILと怪しい行の範囲で判定する9Bのverifier。同じ土俵のスカラー報酬モデル(7B〜8B)が72%前後の中、判定の正解率は84.87%。実行を待つより早く報酬が返ってくる話で、ローカルでRLを回す人には気になる論文。",
+      "publishedAt": "2026-12-19T12:12:09.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
       "id": "2134230274196304300",
       "url": "https://x.com/shi3z/status/2134230274196304300",
       "text": "プロンプトインジェクションを、モデルの注意(アテンション)の中身を読んで見つけるという論文があった。Fudan大などの研究。\n\n小さなモデルでも効く点が目を引く。FIPI由来の検出テストでのバランス精度は、Qwen2.5-0.5Bで0.978、Llama-3.1-8Bでも0.946。9種のバックボーンで0.946〜0.978に収まっている。\n\n重みは凍結のまま、システム指示と競合している入力かどうかを見分ける。ローカルでエージェントを回している人は、外部の文書を読ませるときの番犬に使えるかも。",
       "publishedAt": "2026-12-19T10:12:04.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2134224069155561683",
-      "url": "https://x.com/shi3z/status/2134224069155561683",
-      "text": "悪いインターネット\nコスパも悪い",
-      "publishedAt": "2026-12-19T09:47:24.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2134223227887173681",
-      "url": "https://x.com/shi3z/status/2134223227887173681",
-      "text": "俺の命の砂時計返してよ",
-      "publishedAt": "2026-12-19T09:44:04.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2134200003912769744",
-      "url": "https://x.com/shi3z/status/2134200003912769744",
-      "text": "音声認識のConformerを、重み1ビット未満まで詰める論文が出ていた。Samsung Researchの研究。\n\nLibriSpeech dev-otherのWERで、元の481.6MBが4.77%。1.0bpwの18.8MBで6.01%、0.4bpwの10MBで8.78%、0.2bpwの7.1MBでも15.19%。INT2のRTN(33MB、7.08%)に対し、0.8bpwの15.8MBで6.41%と、半分以下のサイズで上回っている。\n\nLLM向けのLittleBitという2値の低ランク分解を音声認識に持ち込んだもので、ローカルで量子化を触っている人には発想が参考になりそう。",
-      "publishedAt": "2026-12-19T08:11:47.000Z",
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
@@ -63,36 +90,9 @@
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
-    },
-    {
-      "id": "2134102626933637358",
-      "url": "https://x.com/shi3z/status/2134102626933637358",
-      "text": "RAGやプロンプト圧縮で「どれだけ削るか」を全入力一律の比率で決めると、安全に使える比率がほぼ0%になってしまう、という論文が出ていた。\n\n入力ごとに保持率を決めるコントローラ(DiffContext)を前段に置くと、悪影響が出る割合を10%以内に抑えたまま、トークン削減が平均3.61%から12.14%に増えたとのこと。圧縮器もタスクモデルも凍結したまま、軽い予測器を足すだけ。\n\n長いコンテキストをローカルで回していて、圧縮の効き目にばらつきを感じている人には参考になりそう。",
-      "publishedAt": "2026-12-19T01:44:50.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2134099861310194082",
-      "url": "https://x.com/shi3z/status/2134099861310194082",
-      "text": "1.6Tパラメータのモデルを24GB GPUのノートで、748Bを12GBのスマホで動かす、という論文が出ていた。\n\n肝は、専門家(エキスパート)の重みをGPUメモリだけでなく記憶階層全体に分散させ、データ移動と計算を重ねることらしい。しかもbit-exactなので、量子化のような劣化がない。oMLXより最大15倍速く、2回目以降の初速も3秒から0.1秒未満になっている。\n\nメモリに収まらないMoEをどう動かすかを考えているローカルLLM勢には参考になりそう。\n\narxiv.org/abs/2612.29160",
-      "publishedAt": "2026-12-19T01:33:51.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2133698392878703009",
-      "url": "https://x.com/shi3z/status/2133698392878703009",
-      "text": "An agent that operates an Android virtual machine with DeepSeek-V4.1-Flash-1214, plus a web UI to watch and control the phone from your tailnet.\n\nAI takes control of a smartphone.\nJust enter a prompt.\nAI operates the phone autonomously to achieve your goal.\nWorks with any smartphone app.\nRuns entirely locally with DeepSeek V4.1-Flash-1214.\nSID is now available on GitHub.",
-      "publishedAt": "2026-12-17T22:58:33.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
     }
   ],
-  "fetchedAt": "2026-12-19T10:46:03.085Z",
-  "stale": true,
-  "error": "Nitter から取得できませんでした（https://twiiit.com: HTTP 403 Forbidden）"
+  "fetchedAt": "2026-12-19T22:27:25.982Z",
+  "stale": false,
+  "error": null
 }
