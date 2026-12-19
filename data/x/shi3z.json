@@ -2,19 +2,82 @@
   "handle": "shi3z",
   "tweets": [
     {
-      "id": "2134073327895658626",
-      "url": "https://x.com/shi3z/status/2134073327895658626",
-      "text": "形式検証つきのRust風プログラミング言語\nLEANに明るいであろうAnthropicから出たから一定程度信用できるかな\n今後を見守りたい",
-      "publishedAt": "2026-12-18T23:48:25.000Z",
+      "id": "2134230274196304300",
+      "url": "https://x.com/shi3z/status/2134230274196304300",
+      "text": "プロンプトインジェクションを、モデルの注意(アテンション)の中身を読んで見つけるという論文があった。Fudan大などの研究。\n\n小さなモデルでも効く点が目を引く。FIPI由来の検出テストでのバランス精度は、Qwen2.5-0.5Bで0.978、Llama-3.1-8Bでも0.946。9種のバックボーンで0.946〜0.978に収まっている。\n\n重みは凍結のまま、システム指示と競合している入力かどうかを見分ける。ローカルでエージェントを回している人は、外部の文書を読ませるときの番犬に使えるかも。",
+      "publishedAt": "2026-12-19T10:12:04.000Z",
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
     },
     {
-      "id": "2134072703883821344",
-      "url": "https://x.com/shi3z/status/2134072703883821344",
-      "text": "AIの書く文章はまだまだバッチリつまらない｜shi3z @shi3z note.com/shi3zblog/n/nfa743b…",
-      "publishedAt": "2026-12-18T23:45:56.000Z",
+      "id": "2134224069155561683",
+      "url": "https://x.com/shi3z/status/2134224069155561683",
+      "text": "悪いインターネット\nコスパも悪い",
+      "publishedAt": "2026-12-19T09:47:24.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134223227887173681",
+      "url": "https://x.com/shi3z/status/2134223227887173681",
+      "text": "俺の命の砂時計返してよ",
+      "publishedAt": "2026-12-19T09:44:04.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134200003912769744",
+      "url": "https://x.com/shi3z/status/2134200003912769744",
+      "text": "音声認識のConformerを、重み1ビット未満まで詰める論文が出ていた。Samsung Researchの研究。\n\nLibriSpeech dev-otherのWERで、元の481.6MBが4.77%。1.0bpwの18.8MBで6.01%、0.4bpwの10MBで8.78%、0.2bpwの7.1MBでも15.19%。INT2のRTN(33MB、7.08%)に対し、0.8bpwの15.8MBで6.41%と、半分以下のサイズで上回っている。\n\nLLM向けのLittleBitという2値の低ランク分解を音声認識に持ち込んだもので、ローカルで量子化を触っている人には発想が参考になりそう。",
+      "publishedAt": "2026-12-19T08:11:47.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134169923274637644",
+      "url": "https://x.com/shi3z/status/2134169923274637644",
+      "text": "コーディングエージェントのトークンの多くは、リポジトリを探して読むところで消えている。そこを言語サーバ(LSP)で削る論文が出ていた。\n\nSWE-bench Multilingualで、タスク成績を保ったままAPIコストが10.1〜21.3%減。コードQAのSWE-QAでは19.8〜29.6%減。検索や読み込みの出力量は17〜41%減ったとのこと。\n\n追加の学習済みモデルは要らず、grepの結果にシンボルIDを足し、そのIDで定義を直接読ませる仕組み。自前のエージェントを組んでいる人は取り入れやすそう。",
+      "publishedAt": "2026-12-19T06:12:15.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134130006305718457",
+      "url": "https://x.com/shi3z/status/2134130006305718457",
+      "text": "Can we replace a long LLM context with just a few KB of memory?\n\nI built Context Residual Memory using Qwen4-35B-A3B.\n\n8.5K-token context → ~550 tokens + 32 KB of sparse memory.\n\n90% accuracy on learned questions, 85% on paraphrases. No fine-tuning.\n\nStill experimental, but promising!",
+      "publishedAt": "2026-12-19T03:33:38.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134126328706416915",
+      "url": "https://x.com/shi3z/status/2134126328706416915",
+      "text": "俺もJarvisみたいなの作ったけどこうなると巨大な立体視可能なディスプレイが欲しくなる。それかVisionProでやるか(そしてやはり俺の部屋は汚い)",
+      "publishedAt": "2026-12-19T03:19:01.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134102626933637358",
+      "url": "https://x.com/shi3z/status/2134102626933637358",
+      "text": "RAGやプロンプト圧縮で「どれだけ削るか」を全入力一律の比率で決めると、安全に使える比率がほぼ0%になってしまう、という論文が出ていた。\n\n入力ごとに保持率を決めるコントローラ(DiffContext)を前段に置くと、悪影響が出る割合を10%以内に抑えたまま、トークン削減が平均3.61%から12.14%に増えたとのこと。圧縮器もタスクモデルも凍結したまま、軽い予測器を足すだけ。\n\n長いコンテキストをローカルで回していて、圧縮の効き目にばらつきを感じている人には参考になりそう。",
+      "publishedAt": "2026-12-19T01:44:50.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134099861310194082",
+      "url": "https://x.com/shi3z/status/2134099861310194082",
+      "text": "1.6Tパラメータのモデルを24GB GPUのノートで、748Bを12GBのスマホで動かす、という論文が出ていた。\n\n肝は、専門家(エキスパート)の重みをGPUメモリだけでなく記憶階層全体に分散させ、データ移動と計算を重ねることらしい。しかもbit-exactなので、量子化のような劣化がない。oMLXより最大15倍速く、2回目以降の初速も3秒から0.1秒未満になっている。\n\nメモリに収まらないMoEをどう動かすかを考えているローカルLLM勢には参考になりそう。\n\narxiv.org/abs/2612.29160",
+      "publishedAt": "2026-12-19T01:33:51.000Z",
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
@@ -27,72 +90,9 @@
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
-    },
-    {
-      "id": "2133694970540536039",
-      "url": "https://x.com/shi3z/status/2133694970540536039",
-      "text": "AIがスマホを勝手に操作していろいろやってくれるツールを作った。これを使えばUberEatsを呼んだり調べ物をしたりカクヤスで炭酸を注文したり理論上なんでもできる",
-      "publishedAt": "2026-12-17T22:44:57.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2133364003384819976",
-      "url": "https://x.com/shi3z/status/2133364003384819976",
-      "text": "Cardputerのキーボード部分を全部作り直したいが\nこれもAIで設計から製造までできるんだろうか",
-      "publishedAt": "2026-12-17T00:49:49.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2132944829453898201",
-      "url": "https://x.com/shi3z/status/2132944829453898201",
-      "text": "人差し指を画面に指すとポイントするモジュール作った。\n両手で二点までポイントできる。",
-      "publishedAt": "2026-12-15T21:04:10.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2132939793667706989",
-      "url": "https://x.com/shi3z/status/2132939793667706989",
-      "text": "MAGI2 Preview 10 s of 640×384 video with audio, 100 steps, in 15.5 minutes on  RTX 4090x1 (8.7 min of denoising, 5.3 min loading experts from a SATA disk, 20.1 GiB peak VRAM)",
-      "publishedAt": "2026-12-15T20:44:09.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2132305708184125615",
-      "url": "https://x.com/shi3z/status/2132305708184125615",
-      "text": "M5Stack CoreP4X  realtime 4D cube(tesseract) and 4D sphere (hyper sphere) demo",
-      "publishedAt": "2026-12-14T02:44:31.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2132304309958438976",
-      "url": "https://x.com/shi3z/status/2132304309958438976",
-      "text": "Running MAGI-2 Preview, a 114B-parameter audio-video diffusion model, on one NVIDIA RTX 4090 (24 GB). The MoE expert weights stay in 4-bit NVFP4 in host RAM and are streamed to the GPU one layer at a time; everything else is resident. No Docker, no multi-GPU.\n\nThe model, weights, MoE routing, attention sinks, mHC, sampler and CFG formula are unchanged.",
-      "publishedAt": "2026-12-14T02:38:58.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2132239211759800525",
-      "url": "https://x.com/shi3z/status/2132239211759800525",
-      "text": "Running MAGI-2 Preview, a 114B-parameter audio-video diffusion model, on  NVIDIA A100 80GBx2 PCIe cards. This repository contains the inference code, the changes that make it run on Ampere, a 2-GPU launcher, and one sample video produced on this setup.\n\nSample: samples/fox_640x384_100steps.mp4 — 10 s, 640×384, 125 frames, 100 denoising steps, with audio. Prompt: a red fox on a snowy path.",
-      "publishedAt": "2026-12-13T22:20:17.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
     }
   ],
-  "fetchedAt": "2026-12-19T00:06:49.859Z",
-  "stale": true,
-  "error": "Nitter から取得できませんでした（https://twiiit.com: HTTP 403 Forbidden）"
+  "fetchedAt": "2026-12-19T10:46:03.085Z",
+  "stale": false,
+  "error": null
 }

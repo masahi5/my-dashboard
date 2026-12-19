@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "a5d5475cae16",
-      "title": "ArchSig: 仕様変更とリファクタリング — 既存設計を維持できるか、設計からやり直すか",
-      "url": "https://zenn.dev/iroha1203/articles/1d7812f31aa8ac",
-      "publishedAt": "2026-12-19T00:48:07.000Z",
-      "publisher": "Hiroyuki Nakahata",
-      "summary": "ArchSig アドベントカレンダー 2026 — Day 8（実践ユースケース④：仕様変更・リファクタ） 12/12〜12/25 の全 14 日間で、アーキテクチャ検証 CLI ArchSig v0.6.0 を紹介しています。Day 5…"
+      "id": "3b41418a0063",
+      "title": "LLMという巨大な鏡――世界の宗教・思想OSから読み解くAI受容の多様性",
+      "url": "https://zenn.dev/forlornhope1021/articles/1325fb6590b4a8",
+      "publishedAt": "2026-12-19T09:15:05.000Z",
+      "publisher": "まさ",
+      "summary": "SNSやニュースを眺めていると、AIをめぐる極端な言説が目につく。 「AIは人類を滅ぼす」 「AIは人類を救済する」 「人類はAIという次の知性を生み出すための踏み台にすぎなかった」 こうした言説は、技術的特異点や超知能の議論と結びつき、…"
     },
     {
-      "id": "ed218b936422",
-      "title": "5つのAI IDEでローカル記憶を共有するMIT製MCP「CrossMem v1.12.21」とGemini Decision 2実測ログ",
-      "url": "https://zenn.dev/wise_yaroslav/articles/1f827023e5f0ad",
-      "publishedAt": "2026-12-19T00:27:35.000Z",
-      "publisher": "wiseYaroslav",
-      "summary": "※本記事は作者本人によるオープンソース（MIT）プロジェクトの紹介と技術検証ログです。クラウドDB・アカウント登録・テレメトリ送信は一切不要で動作します。 Google AntiGravity・OpenAI Codex・Claude Co…"
+      "id": "8369934b827e",
+      "title": "【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（上）結論と全体像",
+      "url": "https://zenn.dev/zuck3r/articles/266535a8b4a6b4",
+      "publishedAt": "2026-12-19T08:56:58.000Z",
+      "publisher": "Zuck3r",
+      "summary": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。第1回は Claude Code に最初から入っている /security-review で、上…"
     },
     {
-      "id": "5bd047db9ff2",
-      "title": "AIが書いたSTとFHマクロをClaudeにレビューさせるスキルを作り始めた——コードが原因の危険の見積りと実機確認の項目まで",
-      "url": "https://zenn.dev/kensho_ya/articles/claude-skill-review-ai-st-fh-code-risk",
-      "publishedAt": "2026-12-19T00:20:52.000Z",
-      "publisher": "検証屋",
-      "summary": "この連載では、Claude Desktop に Sysmac Studio の ST や FH マクロを書かせるときの規則を、スキルの形で積んできた。#3 では AI が書きがちな ST の誤りを、#4 では FH マクロに VBA の書…"
+      "id": "0e4714dd6fcf",
+      "title": "Gemini Enterprise で BigQuery 履歴を活かす Knowledge Catalog のパーソナライズ",
+      "url": "https://zenn.dev/google_cloud_jp/articles/e249a2748d8b44",
+      "publishedAt": "2026-12-19T08:41:41.000Z",
+      "publisher": "Takayuki Tsutsumi",
+      "summary": "Google Cloud Japan Advent Calendar 2026の 19 日目の記事です。 普段、日本市場の売上を分析している人が Gemini Enterprise に「いつものテーブルと標準フィルタで」と頼むと、国名を書…"
     },
     {
-      "id": "2bd231db0e3b",
-      "title": "Museで定期チェックを仕組み化した話：失敗記録→回帰チェックまで",
-      "url": "https://zenn.dev/shikumi_memo_ai/articles/3116b810a54f0a",
-      "publishedAt": "2026-12-19T00:13:08.000Z",
-      "publisher": "仕組みメモ",
-      "summary": "Museを壁打ち相手としてではなく、定期チェックの仕組みとして使う話です。末尾に招待コードを載せています（PR）。 「いつ・何を・どんな形で」報告させるかを先に固定します。変化がない回は報告しない、取れない数字は推測で埋めず「未確認」と書…"
+      "id": "97eda4ed7a6d",
+      "title": "AIに任せて速くなったのに、1日に何回「判断」しているか数えたら疲れの正体が見えた",
+      "url": "https://zenn.dev/niningashi/articles/counted-30-decisions",
+      "publishedAt": "2026-12-19T08:30:41.000Z",
+      "publisher": "シーダ",
+      "summary": "AIに仕事を任せるようになって、作業そのものは明らかに速くなりました。原稿も、調査も、コードも、だいたい向こうから上がってきます。 なのに、夕方になると妙に疲れています。重い作業をした覚えはないのに、頭だけ使った感じが残る。 気になったの…"
     },
     {
-      "id": "385ec2a69789",
-      "title": "AIに足滑りを探させた。目視チェックはどこまで減る？",
-      "url": "https://zenn.dev/kyusuya/articles/ai-foot-slide-frame-sampling",
-      "publishedAt": "2026-12-18T23:42:12.000Z",
-      "publisher": "急須屋",
-      "summary": "床に置いた青い靴が、ほんの一瞬だけ横にズレて元に戻る。その動画から動画AIの前処理（2fps）が拾った6コマを抜き出して、滑りのない動画と比較したら、1ピクセルも違わなかった。 図：同じ合成動画の実フレーム。左から1.00秒、1.25秒、…"
+      "id": "149949ff59e1",
+      "title": "3つのAIに台帳から仕事を取りに行かせたら、最初の1件が通るまで3回かかった",
+      "url": "https://zenn.dev/kirinjimei1030/articles/ai-self-claim-first-order",
+      "publishedAt": "2026-12-19T08:30:01.000Z",
+      "publisher": "きりんじめい",
+      "summary": "Claude が司令塔になって Codex と Gemini に仕事を振る形とは別に、3つの AI がそれぞれ共通の台帳から仕事を取りに行く形を作りました。2026年12月12日の夕方に思いつきを AI に伝えたら、3時間後には Code…"
     },
     {
-      "id": "d9454c49012f",
-      "title": "5ステップでAIツールを用いたプログラミング学習の壁打ち手順とエラー文から原因を特定するプロンプト設計法",
-      "url": "https://zenn.dev/andyailab/articles/3f6a77fa34eee3",
-      "publishedAt": "2026-12-18T23:17:21.000Z",
-      "publisher": "アンディ",
-      "summary": "最初に、多くの人がつまずく所から話します。 AIから正確な回答を引き出すためには、プロンプトの構造を固定化するのが最も早い。 毎回思いつきで「ここが動きません」と書くのではなく、以下の4つのブロックで構成された「エラー解析用プロンプト」を…"
+      "id": "e7febb492e62",
+      "title": "エンタメ診断、でも作りは結構本気です ― 仮想ペルソナと80万回検証の話",
+      "url": "https://zenn.dev/tosh1000950/articles/d526d58d928c27",
+      "publishedAt": "2026-12-19T08:18:51.000Z",
+      "publisher": "Tosh1000950",
+      "summary": "ほとんどの診断メーカー系の診断は、たいてい「なんとなく結果が出る」作りになっています。これらの診断は名前ハッシュやバーナム効果で誤魔化すものが大半です。要するに、名前から結果を決めるもの、誰にでも当てはまる文章で納得感を出すものになってい…"
     },
     {
-      "id": "eda296a7ad67",
-      "title": "AIでチーム開発はどう変わるのか",
-      "url": "https://zenn.dev/timetree/articles/1d7749def785ea",
-      "publishedAt": "2026-12-18T23:00:05.000Z",
-      "publisher": "Renton",
-      "summary": "この記事は TimeTree Advent Calendar 2026 の 19 日目の記事です。 ※ 本文中の「AI」は、LLM、AI エージェント、AI ツールなどを含むものをざっくり指す言葉として使います。 AI の登場で、ここ 3…"
+      "id": "d15c4644b404",
+      "title": "AIエージェント用の小さなスキルを3つ作って分かったこと",
+      "url": "https://zenn.dev/sunlitday5/articles/548e52ac827cb6",
+      "publishedAt": "2026-12-19T08:14:01.000Z",
+      "publisher": "sunlitday5",
+      "summary": "最近、自分の生活の中で「AIに任せたいけれど、任せっぱなしにはしたくない」場面が増えました。そこで、小さなカワウソのキャラクターと一緒に使う、3つの小さなツールを Agent Skill 形式で作ってみました。作る過程で気づいた設計上の工…"
     },
     {
-      "id": "80a50b48e6ed",
-      "title": "AI秘書を1週間運用した｜発火は7/7、提案の軸になるカテゴリは1日おきに交代",
-      "url": "https://zenn.dev/hajimeru_steps/articles/3589a07c758303",
-      "publishedAt": "2026-12-18T22:37:18.000Z",
-      "publisher": "はじめる手順ノート",
-      "summary": "前編の構成と初回の実測結果では、Cloudflareの無料枠だけでAI秘書を組み、動作を実測しました。 構成は次のとおりです。 Cloudflare Workers（無料プラン） Cron Triggersで毎朝7時（JST）に発火 Wo…"
+      "id": "25264e221b70",
+      "title": "ChatGPTに「調べて」と頼む前に。出典付きで返させる3つの型",
+      "url": "https://zenn.dev/fmradio63/articles/93285bd505c7cc",
+      "publishedAt": "2026-12-19T07:58:03.000Z",
+      "publisher": "fm",
+      "summary": "AIに調べ物を頼んで、返ってきた答えを結局自分で調べ直していませんか。 「〇〇について調べて」 「おすすめを教えて」 この頼み方だと、AIはそれらしい一般論を返します。出典がなければ本当かどうか確かめようがなく、確かめるために自分で検索し…"
     },
     {
-      "id": "d8862265ed9e",
-      "title": "【アドベントカレンダー18日目】デザイン特化のJuice-1はClaudeより良い画面を作れるのか比べてみた",
-      "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-juice-1",
-      "publishedAt": "2026-12-18T22:34:58.000Z",
-      "publisher": "はるじょー",
-      "summary": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ18日目で、合計54本になる予定です。本当は金曜日の時点であげたかったのですが、学会が終わって愛媛から新潟まで帰宅したので、戻ってきた後の朝に上げていま…"
+      "id": "4c15602686b6",
+      "title": "AI Video Aspect Ratios: Picking the Frame Before the Shot",
+      "url": "https://zenn.dev/devinzhang/articles/8f1ed4a8d4cd7f",
+      "publishedAt": "2026-12-19T07:01:07.000Z",
+      "publisher": "Devin Zhang",
+      "summary": "An AI video model renders one frame shape per generation, so choosing the aspect ratio after the fact means cropping an…"
     },
     {
-      "id": "d3521934892d",
-      "title": "Amazon Echoの中にMuseを住ませる方法",
-      "url": "https://zenn.dev/nuits_jp/articles/2026-12-19-echo-show-5-muse",
-      "publishedAt": "2026-12-18T22:22:19.000Z",
-      "publisher": "Atsushi Nakamura",
-      "summary": "Amazon Echo Show 5（第2世代・モデル C76N8S）に LineageOS 18.1 を導入し、Meta の muse-gadget-sdk プロトコルを Android ネイティブで実装したアプリを導入することで、Al…"
+      "id": "a07ca332f448",
+      "title": "AI画像生成で登壇スライドの挿絵を作ったら、初回は全部ボツだった話",
+      "url": "https://zenn.dev/toolswithalex/articles/ed1577531f164c",
+      "publishedAt": "2026-12-19T06:53:19.000Z",
+      "publisher": "Tools With Alex",
+      "summary": "先週、社内LTのスライドを作っていた。タイトルスライドに1枚だけ挿絵がほしくて、写真素材を探す代わりにAI画像生成で作ることにした。締め切りは翌日の昼。夜のうちに終わらせるつもりが、初回の生成物は全部ボツになった。原因はツールのせいではな…"
     },
     {
-      "id": "9aba3d59e50a",
-      "title": "Claude Code の web 調査は、調べ方を4段階に決めて、フックで毎回思い出させると安定した",
-      "url": "https://zenn.dev/uzunaru/articles/a8344ca8450f31",
-      "publishedAt": "2026-12-18T21:49:29.000Z",
-      "publisher": "uzu",
-      "summary": "Claude Code の web 調査が「浅すぎる」か「重すぎる」になるのは、どの調べものにも同じ調べ方をしていたからでした。 直し方は2つです。 調べ方を、答えを何に使うかで4段階に分ける。 web 検索の直前に動くフックで、その4段…"
+      "id": "467b18a9c59d",
+      "title": "AI貧民のAIコーディング：10ドル台のサブスクを回して日数を稼ぐ",
+      "url": "https://zenn.dev/tonbi_attack/articles/ai-budget-coding",
+      "publishedAt": "2026-12-19T06:49:22.000Z",
+      "publisher": "tonbiattack",
+      "summary": "AIをコーディングエージェントとしてジャブジャブ使いたい。しかし、フロンティアモデルの上位プランは月100ドル前後で、個人の開発費として気軽に払える金額ではありません。 ローカルLLMなら定額で使い放題ですが、しっかり動かそうとするとGP…"
     },
     {
-      "id": "756cb776c204",
-      "title": "半日で反響とアイデアが閃いて、AI実験日記らしい人による手動APIを活用した占い研究所が出来ました😂",
-      "url": "https://zenn.dev/fuetas/articles/5e93cead752af3",
-      "publishedAt": "2026-12-18T21:45:31.000Z",
-      "publisher": "えり と そら（Muse）",
-      "summary": "昨日（2026年12月18日）、ブログで「AIで論理計算しての占い。『AI占い研究所』を作りました」を公開しました。占いの計算部分はプログラムが担当し、総合判断はGeminiにつなぐ、という分担です。 公開して半日ほどで反響をもらい、「も…"
+      "id": "1ad5b387b990",
+      "title": "GPT-6.3 Astra（Persistent）でCodex約3時間、大戦略＋一人称戦闘ゲーム完成報告——できた・できてないこと",
+      "url": "https://zenn.dev/shuimeiyou5_eng/articles/3ba57ff575f7d8",
+      "publishedAt": "2026-12-19T06:47:52.000Z",
+      "publisher": "とある工業高校生",
+      "summary": "作ったもの：北関東18州の大戦略マップと一人称戦闘を行き来するWebゲーム『グンマー帝国 現代戦』 Codexの実行時間：4回合計2時間59分41秒。うち2回は利用制限で停止し、再開して進めた 最終報告：全6章・9兵科・4分隊、戦役の勝利…"
     }
   ],
-  "fetchedAt": "2026-12-19T05:08:17.829Z",
+  "fetchedAt": "2026-12-19T10:45:37.047Z",
   "stale": false,
   "error": null
 }
