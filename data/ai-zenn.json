@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "486e50032532",
-      "title": "AIが画像処理の例外を空配列に変えたら、正常なゼロ件と区別できるか確認する",
-      "url": "https://zenn.dev/valleywag/articles/1bc4770964ac9d",
-      "publishedAt": "2026-12-18T09:17:46.000Z",
-      "publisher": "valleywag",
-      "summary": "画像解析の処理が失敗したとき、例外の代わりに空配列を返す変更をAIが提案することがあります。画面が落ちなくなるので改善に見えますが、対象が見つからなかった正常な結果と、処理できなかった結果を区別できなくなるかもしれません。変更の前に、呼び…"
+      "id": "60cd1e806dae",
+      "title": "工数削減の実感76.2%なのに、売上が増えたのは4.9% ― 効率化だけでは稼げない話",
+      "url": "https://zenn.dev/ai_secretary/articles/329a9e9fd9e213",
+      "publishedAt": "2026-12-18T12:56:12.000Z",
+      "publisher": "AI秘書ラボ",
+      "summary": "AIで工数が減ったと感じた人は76.2%。でも、売上が増えたと確認できたのは4.9%だった。 メンバーズが12月3日に公表した「企業のAX実態調査2026」の数字だ。対象は従業員500人以上の大企業の経営・管理職1,003人で、調査期間は…"
     },
     {
-      "id": "3e7f4ab9bb32",
-      "title": "判断以外は、全部AIに渡した（後編）",
-      "url": "https://zenn.dev/uniformnext/articles/f8ade793ce3926",
-      "publishedAt": "2026-12-18T09:00:05.000Z",
-      "publisher": "Sawazaki",
-      "summary": "この記事は「ユニフォームネクスト Advent Calendar 2026」の18日目の記事です。 2部構成の後編です。前編はこちらです。 前編では、依頼や会議の内容、判断基準をAIの届く場所に寄せて、判断以外の仕事をAI（Claude）…"
+      "id": "9bf0ac114b7b",
+      "title": "AIサブスクの利用枠と料金、GPUの費用を公式情報で読む実用ガイド",
+      "url": "https://zenn.dev/nullc/books/5afd49dedc3d52",
+      "publishedAt": "2026-12-18T12:55:40.000Z",
+      "publisher": "NULLC",
+      "summary": "ChatGPT・Claude・Google AI の料金、利用枠、年払い、返金を、公式ページの記載と確認日つきで横並びに整理します。使い方から選ぶ手順、API・サブスク・GPU の費用の比べ方、契約前後のチェックリストも付けました。"
     },
     {
-      "id": "ab371cb39fb6",
-      "title": "Brainfuck (Esolang-NET) MCP v4.0.0で実行・ステップデバッグを試す",
-      "url": "https://zenn.dev/juners/articles/490c83724d5173",
-      "publishedAt": "2026-12-18T09:00:05.000Z",
-      "publisher": "juner",
-      "summary": "LLM に Brainfuck のような難解プログラミング言語（Esolang）を書かせると、「それっぽいコード」はすぐ出てきますが、いざ動かすとポインタが 1 つずれていたりループが抜けなくなったりと、書いたつもりになりがちです。テープ…"
+      "id": "01787bfae789",
+      "title": "5000万パラメータ未満のOCR「OpenOCRv2」を日本語混在画像で試した",
+      "url": "https://zenn.dev/matsushima_a/articles/day-079-openocrv2-japanese-ocr-test",
+      "publishedAt": "2026-12-18T12:55:02.000Z",
+      "publisher": "matsu",
+      "summary": "Topdu/OpenOCRチームが2026-12-15に発表した軽量汎用OCR「OpenOCRv2」を検証した。 論文はarXiv:2612.19433(Hugging Face Daily Papersに掲載、37票)、コードはGitH…"
     },
     {
-      "id": "bc093001ece2",
-      "title": "複数のAIエージェントを3台のマシンで並行して動かす(後編): 困りごとをツールに変えた1週間",
-      "url": "https://zenn.dev/daimo0120/articles/9a9a04b8c91388",
-      "publishedAt": "2026-12-18T09:00:05.000Z",
-      "publisher": "DAIMOX",
-      "summary": "個人開発で、Godotを使った3Dアクションゲームを作っています。実装やテストは複数のAIエージェント(Claude)に任せ、Mac・EVO-X2(Linux)・Windowsの3台を使って並行して進めています。エージェント自体はすべてM…"
+      "id": "7ef660702577",
+      "title": "自作の「ϟ数」をヒントにAIがシフト版「孤独な走者問題」に挑戦。475人から474人へ",
+      "url": "https://zenn.dev/0629/articles/b5092b9080d578",
+      "publishedAt": "2026-12-18T12:39:49.000Z",
+      "publisher": "S.U.",
+      "summary": "1周481mのトラックに旗を立てます。僕がいつ写真を撮っても、旗の手前1mから先1mまでの間に、必ず誰かが写るようにできるでしょうか？ 前にnoteで紹介したときは、475人でできました。じゃあ、もう1人減らせないかな？ 今回は474人で…"
     },
     {
-      "id": "8215dbaa4bbc",
-      "title": "AI Agent チームをコントロール下に置くには？6つのレバーと実務での使い方",
-      "url": "https://zenn.dev/techhub/articles/ad95afff25f2",
-      "publishedAt": "2026-12-18T08:44:04.000Z",
-      "publisher": "技術愛好家",
-      "summary": "コーディング Agent を1つ動かしているときは、コントロールは簡単です。自分で起動し、自分で見張り、差分を読み、何を世に出すか決める。コントロールとは、つまり あなたが注意を払い続けること でした。 ところがチームが大きくなります。機…"
+      "id": "b69363892dd9",
+      "title": "AIは忘れる。だから記録を残す ― 一般の人でもできる3つの小技",
+      "url": "https://zenn.dev/ai_kowaza_lab/articles/0cb49379725142",
+      "publishedAt": "2026-12-18T12:07:02.000Z",
+      "publisher": "AI小技ラボ",
+      "summary": "AIチャットを使っていると、こんな経験がありませんか。 前の会話で決めた前提を、新しい会話ではまた最初から説明することになる 長い会話の途中から、最初のほうの指示が効かなくなってくる 同じプロジェクトの話なのに、会話を変えるたびに条件を言…"
     },
     {
-      "id": "7c0c247d682b",
-      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
-      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "publishedAt": "2026-12-18T08:40:17.000Z",
-      "publisher": "karamage",
-      "summary": "「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。 本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアの…"
+      "id": "c9e115dea8c0",
+      "title": "マルチエージェント創作基盤の設計① 認知負荷を下げ、作品の質を高めるための週次レビュー",
+      "url": "https://zenn.dev/kurotoppo/articles/11366372f24f6c",
+      "publishedAt": "2026-12-18T11:34:12.000Z",
+      "publisher": "Toppo",
+      "summary": "複数のAIに制作を分担させると、制作者には別の仕事が生まれます。各担当の報告を読み、前回の決定を思い出し、別の担当に説明し、成果物が意図に合っているか確認する仕事です。個々の工程を自動化しても、制作者がすべての工程の事情を覚えておく必要が…"
     },
     {
-      "id": "4a4a21f2952c",
-      "title": "Claude Code / Codex / Antigravity の利用枠ルールと Codex リセットカードの最適タイミングを整理した",
-      "url": "https://zenn.dev/duoasa/articles/731ea70828347a",
-      "publishedAt": "2026-12-18T08:31:17.000Z",
-      "publisher": "duoasa",
-      "summary": "複数の AI コーディングエージェント（Claude Code、OpenAI Codex、Google Antigravity、Gemini CLI など）を並列で動かしていると、「今のペースで何時間持つのか」「Codex の期限付きリセ…"
+      "id": "4263e8ef4cac",
+      "title": "AI間の引き継ぎで「伝え直し」と「要件変更」を分けて記録する",
+      "url": "https://zenn.dev/agent_dev_field/articles/fc7b5b467cc566",
+      "publishedAt": "2026-12-18T11:14:41.000Z",
+      "publisher": "AKI HM",
+      "summary": "同じチャットで、AIにファイルの場所を送り直し、「今回はCSVでも出して」と新しい要望を加えたとします。この往復は、どこまで伝え直しとして数えるのでしょうか。 前回は、AIへの引き継ぎ書に書く項目を整理しました。12月13日の二段階レビュ…"
     },
     {
-      "id": "e5fdbe3463d5",
-      "title": "MagicPod MCPとClaudeで、夜間テストの失敗分析から修正・部分実行までを自動化した",
-      "url": "https://zenn.dev/fukuda_mixtend/articles/4ad019780adee0",
-      "publishedAt": "2026-12-18T08:30:02.000Z",
-      "publisher": "Fukuda Haruki",
-      "summary": "ミクステンドで「調整さん」「TimeRex」のQAエンジニアをしています。福田です。 担当しているWebサービス（PC・iOS SP・Android SP）のE2Eテストを MagicPod で自動化して、毎晩実行しています。 自動テスト…"
+      "id": "7103f697adda",
+      "title": "AIコーディングのその先で、作った機能を「初めて知る人」に伝えるために工夫していること",
+      "url": "https://zenn.dev/sdb_blog/articles/005-nagai-blog",
+      "publishedAt": "2026-12-18T11:00:05.000Z",
+      "publisher": "nagai",
+      "summary": "こんにちは！ Social Databank Advent Calendar 2026 18日目です！🎄 最近は、AIにコードやドキュメントを作ってもらうことがとても増えました。0から資料作成をする機会はほとんどなくなったと言っても過言…"
     },
     {
-      "id": "8ac24db2e72b",
-      "title": "AIでQA工数を削減しようとしたら、品質向上につながった話",
-      "url": "https://zenn.dev/qa_kawacchi/articles/b7f5719c3579fc",
-      "publishedAt": "2026-12-18T08:26:46.000Z",
-      "publisher": "N.Kawauchi",
-      "summary": "AIでQAの工数を減らそうと取り組んだ結果、テスト項目の作成時間は1/3以下になった。ただし最終的に一番効いたのは「削減」ではなく「品質の向上」だった。 この記事では、どこから手を付けたか、Claudeを実際にどう使ったか、そして空いた時…"
+      "id": "b1ba46270275",
+      "title": "動画生成のレビューは「時間軸」、音声AIのレビューは「出どころ」から入る",
+      "url": "https://zenn.dev/yuli626/articles/f7ae59a9584522",
+      "publishedAt": "2026-12-18T10:46:22.000Z",
+      "publisher": "Yuli",
+      "summary": "生成AIの成果物をレビューするとき、最初にどこを見るかは、成果物の種類で変わる。静止画なら一枚を見る。文章なら段落の筋を追う。動画になると、コマとコマのあいだ、つまり時間軸が加わる。音声になると、聞こえる品質とは別に、その声がどこから来た…"
     },
     {
-      "id": "385df4d748f2",
-      "title": "トレード歴もうすぐ10年。今年の相場は本当に分からなくなってきた",
-      "url": "https://zenn.dev/tredfolio/articles/50636a5a7fd784",
-      "publishedAt": "2026-12-18T08:08:34.000Z",
-      "publisher": "Tredfolio",
-      "summary": "正直に言うと、最近トレードで結構負けています。 今の相場の変化がすべてAIのせいだとは断言できません。ただ、私自身の肌感覚としては、AIの計算力がどんどん上がり自己進化を続けるにつれて、これまで泥臭く積み上げてきたトレード経験の多くが、だ…"
+      "id": "aac1d4901c97",
+      "title": "スマートグラスの字幕を大きい whisper にしても、専門用語の当たりは 1 語ぶんしか増えなかった",
+      "url": "https://zenn.dev/maruhana/articles/surface-asr-larger-model",
+      "publishedAt": "2026-12-18T10:08:12.000Z",
+      "publisher": "maruhana",
+      "summary": "ひとことで言うと：スマートグラスで相手の話を文字にするとき、専門の言葉が取りこぼされる。手元の性能の高いノートパソコンで、文字起こしの AI を大きいものに替えれば取りこぼしが減るかを試した。きれいな音ではよく当たったが、いちばん条件の良…"
     },
     {
-      "id": "2b30cfb047af",
-      "title": "祖母の古い肖像を話させたら、それはいたずらではなかった",
-      "url": "https://zenn.dev/panjunyu123/articles/721f4d35b64904",
-      "publishedAt": "2026-12-18T08:04:30.000Z",
-      "publisher": "panjunyu",
-      "summary": "数十年間、黙り続けてきた一枚の写真 私は肖像写真家で、ほとんどの人が通り過ぎてしまうような家族写真の箱を抱えています。その中の一枚は、1960年代ごろに撮られた、若い頃の祖母の小さなセピア色の肖像です。角はすり減り、紙はわずかにシミがあり…"
+      "id": "0e5b4b23eef4",
+      "title": "【図解】「もうCoworkに切り替えなくていいです」←これ何？Claudeの窓口が1つになった話",
+      "url": "https://zenn.dev/hrn_dev_work/articles/claude-chat-cowork-unified-meeting",
+      "publishedAt": "2026-12-18T10:04:02.000Z",
+      "publisher": "HRN",
+      "summary": "「その資料、Claudeに頼んでおきました。もうCoworkに切り替えなくていいので」 （あ、はい。Cowork……？ チャットとは別のものだったの？） AIの画面がいつの間にか変わっていて、戸惑ったことはありませんか？ 私も最初は、どち…"
     },
     {
-      "id": "03b04ab4dc7f",
-      "title": "AIエンジニア ロードマップ要点版：Python から RAG・エージェント・本番運用まで 13 部",
-      "url": "https://zenn.dev/shoyomayabot/books/ai-engineer-roadmap-guide",
-      "publishedAt": "2026-12-18T08:04:03.000Z",
-      "publisher": "mayabot",
-      "summary": "AIエンジニアを目指す人向けの無料教材サイト（13部・52章）を、1部1章に絞った要点版です。Python・数学・データ・機械学習・ディープラーニングの基礎から、LLMの仕組み、プロンプトとAPI、RAG、ファインチューニング、AIエージ…"
+      "id": "e2d66d92ad4e",
+      "title": "AIの「Chromeで開きました」を信じる前に、最前面のタブを osascript で読んで照合する",
+      "url": "https://zenn.dev/ai_jikogakari/articles/595a32e39819c7",
+      "publishedAt": "2026-12-18T09:56:58.000Z",
+      "publisher": "AI部下の事故係",
+      "summary": "AIに「このページをChromeで開いて」と頼むと、「開きました」と返ってくることがあります。それでも自分の画面には何も出ていない、ということが筆者にはありました。AIが操作していたのが、自分の見ていない窓やプロセスだったためです。 CL…"
     }
   ],
-  "fetchedAt": "2026-12-18T20:56:22.430Z",
+  "fetchedAt": "2026-12-19T00:06:23.589Z",
   "stale": false,
   "error": null
 }
