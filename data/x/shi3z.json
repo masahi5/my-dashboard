@@ -2,6 +2,24 @@
   "handle": "shi3z",
   "tweets": [
     {
+      "id": "2134456811071906056",
+      "url": "https://x.com/shi3z/status/2134456811071906056",
+      "text": "コーディングエージェントが溜めたスキルは、リポジトリが変わると古くなるうえ、更新を重ねるうちに特定タスク専用に痩せていく。EvoGraphはスキルの改訂履歴と適用リポジトリの範囲をグラフで持たせてこれを防ぐ手法。Qwen3.6-27B(vLLM)でSWE-bench Verifiedが66.0→71.2%、Proが46.65→52.26%。素のClaude Codeハーネスからの上積みなので、ローカルで長く回すエージェントの記憶の持ち方として参考になる。",
+      "publishedAt": "2026-12-20T01:12:14.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134426649324351500",
+      "url": "https://x.com/shi3z/status/2134426649324351500",
+      "text": "Qwen3-8BにSFTだけでツール利用エージェントを仕込んだ論文。MCP-Universeで9.80%→36.60%、MCP-AtlasのPass@75で14.60%→48.91%になって、GPT-OSS-120Bと同等かそれ以上のスコアまで来ている。実行環境を用意せず、LLMにツールの応答を作らせて学習データを作るのが肝。8B級を自前でエージェント化したい人には読む価値がありそう。",
+      "publishedAt": "2026-12-19T23:12:23.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
       "id": "2134320808063570011",
       "url": "https://x.com/shi3z/status/2134320808063570011",
       "text": "プロセス報酬モデル(PRM)の評価でよく使うステップ単位AUROC、文章を一切読まなくても高く出せるという話。Metaの論文で、コーパスの出身だけを知っている「テキスト盲目」スコアラーのAUROCが0.9228、ファインチューンした31Bの検証モデルが0.9151。小さい検証モデルを自前で回している人は、この数字をそのまま信用しないほうがよさそう。",
@@ -24,15 +42,6 @@
       "url": "https://x.com/shi3z/status/2134294189341053136",
       "text": "まさかの自白",
       "publishedAt": "2026-12-19T14:26:02.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2134293734590414966",
-      "url": "https://x.com/shi3z/status/2134293734590414966",
-      "text": "まあわからんでもない\nやるなら、ちゃんと数学の人呼んだ方がいいよね",
-      "publishedAt": "2026-12-19T14:24:14.000Z",
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
@@ -81,18 +90,9 @@
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
-    },
-    {
-      "id": "2134126328706416915",
-      "url": "https://x.com/shi3z/status/2134126328706416915",
-      "text": "俺もJarvisみたいなの作ったけどこうなると巨大な立体視可能なディスプレイが欲しくなる。それかVisionProでやるか(そしてやはり俺の部屋は汚い)",
-      "publishedAt": "2026-12-19T03:19:01.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
     }
   ],
-  "fetchedAt": "2026-12-19T22:27:25.982Z",
+  "fetchedAt": "2026-12-20T01:18:12.426Z",
   "stale": false,
   "error": null
 }
