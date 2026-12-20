@@ -6,6 +6,38 @@
   "category": "ai",
   "items": [
     {
+      "id": "0369cf14e50c",
+      "title": "【個人開発】単一入力欄のTODO分解・日付引用QA・ローカルMCPエージェント連携を1つにまとめたアプリ「NoteHandoff」実践ガイド",
+      "url": "https://zenn.dev/zhiyuanvision/articles/ff6ee4e386926b",
+      "publishedAt": "2026-12-20T11:06:47.000Z",
+      "publisher": "Zhiyuan Vision",
+      "summary": "個人開発や日々の検証作業で、アイデアメモ・ベンチマーク記録・コーディングエージェントへの作業指示を別々のツールに置いていると、数日後に必ずどこかで文脈が途切れます。 書くとき：「どのフォルダに入れるか」「タイトルをどうするか」で手が止まり…"
+    },
+    {
+      "id": "29b5a8d5b929",
+      "title": "AIの「外部臓器」として生きる日々",
+      "url": "https://zenn.dev/karamage/articles/55e6bc341456e8",
+      "publishedAt": "2026-12-20T10:59:48.000Z",
+      "publisher": "karamage",
+      "summary": "イーロン・マスクの投稿 「疑いようのない超知能が到来した。シンギュラリティへようこそ（Unequivocal super intelligence has arrived. Welcome to the Singularity.）」 「い…"
+    },
+    {
+      "id": "239c31bb1650",
+      "title": "【図解】「朝の確認はDuetに任せてます」←これ何？頼む前に動くAI秘書の話",
+      "url": "https://zenn.dev/hrn_dev_work/articles/claude-duet-proactive-agent-meeting",
+      "publishedAt": "2026-12-20T10:45:48.000Z",
+      "publisher": "HRN",
+      "summary": "「朝の確認は、もうDuetに任せてます」 「返信の下書きまでできてるので、見て送るだけです」 （あ、はい。Duetって誰……？ 勝手に返信してないよね？） AIに「任せてます」と言われて、どこまで任せたのか不安になったことはありませんか？…"
+    },
+    {
+      "id": "e53ab19a1a84",
+      "title": "ChatGPTに『いい感じにまとめて』と頼むと失敗する理由。直し方3例",
+      "url": "https://zenn.dev/fmradio63/articles/db66c841921774",
+      "publishedAt": "2026-12-20T10:20:27.000Z",
+      "publisher": "fm",
+      "summary": "AIに「いい感じにまとめて」と頼んで、返ってきた文章がなんとなく違う。長すぎる、要点がずれている、自分の言葉じゃなくなっている。 原因はだいたい、指示の中に判断材料が入っていないことです。誰向けか、何のためか、どんな形か、守る条件は何か。…"
+    },
+    {
       "id": "391921c67f9d",
       "title": "Web Audioと音声ファイル形式の基礎を理解する",
       "url": "https://zenn.dev/panjunyu123/articles/18469c65c39203",
@@ -68,41 +100,9 @@
       "publishedAt": "2026-12-20T08:59:29.000Z",
       "publisher": "シーダ",
       "summary": "絵を動かしたり差分を作ったりする場面では、髪・顔・体が別々のパーツに分かれていると扱いやすくなります。Google Flow で生成した1枚のアニメ風イラストが、どこまでパーツに分けられるか試しました。 試行は生成・抽出・編集あわせて6件…"
-    },
-    {
-      "id": "b7021db0d099",
-      "title": "Muse Glimmer 1.5 (30B / 1M ctx) を Mac M5 Max 36GB + Ollama で動かす構成と使い分け",
-      "url": "https://zenn.dev/ps012025/articles/muse-glimmer-1-5-mac-ollama-setup",
-      "publishedAt": "2026-12-20T08:54:34.000Z",
-      "publisher": "Atsushi | Local LLM Lab",
-      "summary": "Meta が Apache 2.0 で公開したローカル向けマルチモーダル LLM Muse Glimmer 1.5（30B級） を、Apple Silicon Mac（M5 Max / 統合メモリ 36GB）＋ Ollama 環境へ導入し…"
-    },
-    {
-      "id": "7a40717c0d77",
-      "title": "個人情報の重さを文脈で判定する: Jev に問い合わせる CLI、jev-pii-checker",
-      "url": "https://zenn.dev/chataclaw/articles/de06c18788ec49",
-      "publishedAt": "2026-12-20T08:41:23.000Z",
-      "publisher": "茶谷",
-      "summary": "公開前の資料、問い合わせの記録、LLM に貼る前の文章に、誰のどんな情報がどの重さで入っているかを一覧したい、という場面があります。 たとえば、あなたの手元に次のメールの下書きがあるとしましょう（中身はすべて架空です）。 これを visi…"
-    },
-    {
-      "id": "a030072273b3",
-      "title": "共有する前に個人情報を手元で探す: 8 言語に対応したローカルモデル pii-sentinel を 1 コマンドで試す",
-      "url": "https://zenn.dev/chataclaw/articles/501d8a7461d92a",
-      "publishedAt": "2026-12-20T08:40:25.000Z",
-      "publisher": "茶谷",
-      "summary": "議事録の一部を外部の翻訳サービスに貼る前や、障害の調査で集めたログを取引先に渡す前に、「個人情報が入っていないか」を確かめたくなる場面は多くあります。 目で読み直すと時間がかかり、長い文書ほど見落としやすくなります。 たとえば、次のメール…"
-    },
-    {
-      "id": "e0e7de558fc2",
-      "title": "Claude Code が .env を読む前に止める: 秘密と個人情報を 109 個の規則で検査する sensitive-canary",
-      "url": "https://zenn.dev/chataclaw/articles/4fdd95a4750e03",
-      "publishedAt": "2026-12-20T08:39:34.000Z",
-      "publisher": "茶谷",
-      "summary": "Claude Code に不具合の調査を任せたとしましょう。 Claude は原因を探して設定ファイルを開き、.env を読み、顧客とのやり取りを書いたメモを cat で表示します。 読んだ中身は会話の一部になり、次の応答を作るために A…"
     }
   ],
-  "fetchedAt": "2026-12-20T13:01:33.287Z",
+  "fetchedAt": "2026-12-20T17:45:26.961Z",
   "stale": false,
   "error": null
 }
