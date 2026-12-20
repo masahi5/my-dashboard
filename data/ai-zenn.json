@@ -6,6 +6,86 @@
   "category": "ai",
   "items": [
     {
+      "id": "b4b84d966880",
+      "title": "ChatGPTとClaudeに互いの盲点を突かせる UC_AutoMaiL β版のブラインド検証",
+      "url": "https://zenn.dev/okamasaya/articles/diy-automl-beta-blind-validation",
+      "publishedAt": "2026-12-20T13:04:27.000Z",
+      "publisher": "okamasaya",
+      "summary": "私は、機械学習モデルを比較し、評価値の不確かさや予測の誤差を記録するPythonパッケージ UC_AutoMaiL（旧DIY AutoML）を開発しています。 2026年12月20日にβ版 0.4.1b4 をPyPIで公開しました。公開前…"
+    },
+    {
+      "id": "fb223fb0d3c2",
+      "title": "Claude Codeに副業を任せて半年 ― 事故を防ぐ決まりと、自宅PCで回す仕組み",
+      "url": "https://zenn.dev/rusubankobo/books/ddb88b4055e41e",
+      "publishedAt": "2026-12-20T12:44:06.000Z",
+      "publisher": "留守番工房",
+      "summary": "ブログ2つ、電子書籍、動画チャンネルの運用をClaude Codeに任せている個人の記録です。手順の紹介より、つまずいた経緯とそこから作った決まりを中心にまとめました。稼ぎ方の本ではなく、自分の手間を減らしながら事故を起こさないための本で…"
+    },
+    {
+      "id": "a1d23b0b1da2",
+      "title": "Google AI Ultra 5xとClaude Pro併用で枠を枯らさないモデル分担設計【利用者の声59件＋40日運用ログ】",
+      "url": "https://zenn.dev/slateproof/articles/35d9b37d1112cc",
+      "publishedAt": "2026-12-20T12:38:21.000Z",
+      "publisher": "スレート｜複数AIの実測とコスト設計",
+      "summary": "「上位プランに変えたのに、なぜか作業が止まる」——複数のAIコーディングエージェントやCLIを日常的に併用していると、こんな困りごとが次の2つの形で同時に起きやすくなります。 主力にしている$20/月帯のプラン（Claude Pro等）が…"
+    },
+    {
+      "id": "2713a7f5acf4",
+      "title": "AttentionとTransformerの理論と実装：因果マスク付きSelf-Attention",
+      "url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-08",
+      "publishedAt": "2026-12-20T12:28:52.000Z",
+      "publisher": "LogicKit",
+      "summary": "LogicKitの第8回です。前回はPyTorchで多層ニューラルネットワークを実装しました。今回は大規模言語モデルの基礎となるTransformerを理解するため、Scaled Dot-Product AttentionをPyTorch…"
+    },
+    {
+      "id": "fa795ce7f6bc",
+      "title": "GitHub ActionsとClaude Code、毎週の見張りはどっちに任せる？",
+      "url": "https://zenn.dev/y0shidahr/articles/dd0cd01db5c89f",
+      "publishedAt": "2026-12-20T12:24:10.000Z",
+      "publisher": "y0shidahr",
+      "summary": "資格試験の問題集サイトを運営していて、試験の公式ページが変わっていないかを毎週見張っています。GitHub Actions だけで4か月、Claude Code を足して2か月動かした結果、こう分けました。 境目は「同じ入力なら、毎回同じ…"
+    },
+    {
+      "id": "5a03c77315d1",
+      "title": "AI のテストでは、UI の分かりにくさとバグが混ざって出てくる",
+      "url": "https://zenn.dev/inoo_farm/articles/f72a85a93dfb79",
+      "publishedAt": "2026-12-20T12:19:18.000Z",
+      "publisher": "いのーファーム",
+      "summary": "自分で使う農作業の管理アプリ（field_plan）を作っています。 本格運用は 2027 年 4 月からの予定で、それまでは研修先の作業で試験運用をしています。本格運用が始まったときにはしっかり動くようにしたいので、機能追加とともにバグ…"
+    },
+    {
+      "id": "e91dfb8892f9",
+      "title": "iBOT 論文解説：自己蒸留による Masked Image Modeling",
+      "url": "https://zenn.dev/mantis_ryuji/articles/ibot-online-tokenizer",
+      "publishedAt": "2026-12-20T12:17:58.000Z",
+      "publisher": "mantis_ryuji",
+      "summary": "自然言語処理におけるTransformerの成功を支えた主要な事前学習課題の一つに、マスク言語モデリング（Masked Language Modeling: MLM） がある。MLMでは、文章の一部のトークンをマスクし、周囲の文脈から元の…"
+    },
+    {
+      "id": "90fd510b1af5",
+      "title": "モデルによって最適なデザインハーネスは変わる",
+      "url": "https://zenn.dev/motogram/articles/model-harness-fit",
+      "publishedAt": "2026-12-20T12:04:29.000Z",
+      "publisher": "moto",
+      "summary": "AIエージェントを活用したデザインやフロントエンド開発において、ハーネスをどのように設計するかが今年のホットトピックでした。 デザインシステムを参照させる。 Figmaのデザインを読み取らせる。 実装後にスクリーンショットを取得し、デザイ…"
+    },
+    {
+      "id": "2002ed270136",
+      "title": "AIエージェントに本番コードを触らせても壊さない「4層安全統治設計」――AGENTS.md・聖域SHA-256監視・実験台帳・非接触テスト",
+      "url": "https://zenn.dev/studio_jia/articles/e159e6b2f8fadb",
+      "publishedAt": "2026-12-20T12:00:05.000Z",
+      "publisher": "Studio Jia（中の人）",
+      "summary": "この記事の位置づけと前提 本記事は、前編：AIコーディングで本番常駐Pythonボットを運用して踏んだ2大障害と防御設計 の続編（後編）です。 特定の金融商品の売買手法・銘柄選定・運用成果に関する記述や投資助言は一切含まず、**AIコーデ…"
+    },
+    {
+      "id": "abbe9371fe7d",
+      "title": "AIで個人情報保護法をデバッグ",
+      "url": "https://zenn.dev/memory_stuff/articles/appi-formal-verification",
+      "publishedAt": "2026-12-20T11:57:07.000Z",
+      "publisher": "Heap Stuff",
+      "summary": "GitHubで日本の法律が公開されているのを見つけた。これをきっかけに、法律をコンピューターで検証するためのモデルを開発した。 AIに業務を任せるには、法律に従って判断できることが重要になる。LLMは多くの情報と文脈を利用し、社会通念を踏…"
+    },
+    {
       "id": "0369cf14e50c",
       "title": "【個人開発】単一入力欄のTODO分解・日付引用QA・ローカルMCPエージェント連携を1つにまとめたアプリ「NoteHandoff」実践ガイド",
       "url": "https://zenn.dev/zhiyuanvision/articles/ff6ee4e386926b",
@@ -20,89 +100,9 @@
       "publishedAt": "2026-12-20T10:59:48.000Z",
       "publisher": "karamage",
       "summary": "イーロン・マスクの投稿 「疑いようのない超知能が到来した。シンギュラリティへようこそ（Unequivocal super intelligence has arrived. Welcome to the Singularity.）」 「い…"
-    },
-    {
-      "id": "239c31bb1650",
-      "title": "【図解】「朝の確認はDuetに任せてます」←これ何？頼む前に動くAI秘書の話",
-      "url": "https://zenn.dev/hrn_dev_work/articles/claude-duet-proactive-agent-meeting",
-      "publishedAt": "2026-12-20T10:45:48.000Z",
-      "publisher": "HRN",
-      "summary": "「朝の確認は、もうDuetに任せてます」 「返信の下書きまでできてるので、見て送るだけです」 （あ、はい。Duetって誰……？ 勝手に返信してないよね？） AIに「任せてます」と言われて、どこまで任せたのか不安になったことはありませんか？…"
-    },
-    {
-      "id": "e53ab19a1a84",
-      "title": "ChatGPTに『いい感じにまとめて』と頼むと失敗する理由。直し方3例",
-      "url": "https://zenn.dev/fmradio63/articles/db66c841921774",
-      "publishedAt": "2026-12-20T10:20:27.000Z",
-      "publisher": "fm",
-      "summary": "AIに「いい感じにまとめて」と頼んで、返ってきた文章がなんとなく違う。長すぎる、要点がずれている、自分の言葉じゃなくなっている。 原因はだいたい、指示の中に判断材料が入っていないことです。誰向けか、何のためか、どんな形か、守る条件は何か。…"
-    },
-    {
-      "id": "391921c67f9d",
-      "title": "Web Audioと音声ファイル形式の基礎を理解する",
-      "url": "https://zenn.dev/panjunyu123/articles/18469c65c39203",
-      "publishedAt": "2026-12-20T10:04:22.000Z",
-      "publisher": "panjunyu",
-      "summary": "ブラウザで音声を扱う作業には、いくつかの「なぜ？」がつきまといます。なぜ形式によってファイルの大きさが違うのか、なぜ変換したのに音質が上がらないのか、なぜ同じリンクがブラウザによって違う動きをするのか。これらはすべて、Web Audioと…"
-    },
-    {
-      "id": "e7de307560ef",
-      "title": "OpenAIのSkydiveとは何か。ライブ映像で動くPC操作と、速さが生む安全上の論点を整理する",
-      "url": "https://zenn.dev/shizen/articles/openai-skydive-explained",
-      "publishedAt": "2026-12-20T10:03:40.000Z",
-      "publisher": "しろ",
-      "summary": "OpenAIが公開したSkydiveは、音声やテキストで頼むと、ChatGPTが自分のパソコンの画面を見ながらクリックや入力をしてくれる機能だ。新しいモデルの名前ではなく、パソコンを操作するための新しいインターフェースとして発表されている…"
-    },
-    {
-      "id": "cb4d872eb985",
-      "title": "検証のボトルネックは、検証の外にある",
-      "url": "https://zenn.dev/noritamarino/articles/verification-bottleneck-outside",
-      "publishedAt": "2026-12-20T09:58:39.000Z",
-      "publisher": "yasu",
-      "summary": "こんにちは、Algomatic 業務変革本部でソフトウェアエンジニアをしている Suekuni（@yasu_wakamenori）です。 さて今回は 『Algomatic 冬のアドベントカレンダー』 と題して、メンバーそれぞれが好きな技術…"
-    },
-    {
-      "id": "01e363547320",
-      "title": "Raycast Agents",
-      "url": "https://zenn.dev/seeiji/articles/8ccfc6109e11ef",
-      "publishedAt": "2026-12-20T09:43:47.000Z",
-      "publisher": "Seiji",
-      "summary": "この記事は Raycast Advent Calendar 2026 16日目の記事です。 こんにちは。せーじと申します。現在は株式会社miiveで、Webやバックエンド、アプリの開発をしております。私は業務や私生活で日常的にRaycas…"
-    },
-    {
-      "id": "d4b7126d4833",
-      "title": "Anthropic の rattle で自作ツールを検証してみた — 証明が届く所と届かない所",
-      "url": "https://zenn.dev/bamboo_nova/articles/4ed18605eda216",
-      "publishedAt": "2026-12-20T09:34:53.000Z",
-      "publisher": "血威華我",
-      "summary": "AI にコードを書かせると、動くコードはすぐに出てきます。困るのは、それが正しいかを確かめる段階です。テストを書かせても、テストが確かめるのは試した入力だけです。しかも、そのテストを書いたのも同じ AI です。 2026 年 12 月 1…"
-    },
-    {
-      "id": "dd9a8e531fa0",
-      "title": "ファッションAIのパーソナライズとレコメンド",
-      "url": "https://zenn.dev/dahamama/articles/980dbf83d37ee8",
-      "publishedAt": "2026-12-20T09:07:16.000Z",
-      "publisher": "dahama",
-      "summary": "私は IRODORI という iOS アプリを作っています。手持ちの服から「明日のコーデ」を毎日 3 案出してくれる、ファッションのアプリです。アプリの中には「相棒」というキャラクターがいて、提案は相棒が届けます。 「AI がコーデを提案…"
-    },
-    {
-      "id": "6f7991049b76",
-      "title": "静止画から最大10分の解説動画を作るには？音声準備とモデル選びの手順",
-      "url": "https://zenn.dev/jenniferbrooks/articles/961c30bc508bb1",
-      "publishedAt": "2026-12-20T09:05:16.000Z",
-      "publisher": "Jennifer Brooks",
-      "summary": "技術的な手順を動画で説明したいのに、話す人を撮る時間がない。ドキュメントやスライドはあるのに、数分かけて順を追って話す映像がない。こうした「長めの解説をどう用意するか」という相談は、制作の現場でよく出てきます。一枚の静止画を話す人物にして…"
-    },
-    {
-      "id": "e8838e34d72e",
-      "title": "1枚の絵をパーツ分解したら、顔だけ別人になって返ってきました",
-      "url": "https://zenn.dev/niningashi/articles/flow-layer-decomposition",
-      "publishedAt": "2026-12-20T08:59:29.000Z",
-      "publisher": "シーダ",
-      "summary": "絵を動かしたり差分を作ったりする場面では、髪・顔・体が別々のパーツに分かれていると扱いやすくなります。Google Flow で生成した1枚のアニメ風イラストが、どこまでパーツに分けられるか試しました。 試行は生成・抽出・編集あわせて6件…"
     }
   ],
-  "fetchedAt": "2026-12-20T17:45:26.961Z",
+  "fetchedAt": "2026-12-20T20:47:45.951Z",
   "stale": false,
   "error": null
 }
