@@ -6,78 +6,6 @@
   "category": "ai",
   "items": [
     {
-      "id": "38f80a33fbf5",
-      "title": "公開エンドポイントなし、権限は閲覧のみ。本番環境を調査する SRE エージェントの作り方",
-      "url": "https://zenn.dev/u_zero/articles/1b9a1aa1a93c79",
-      "publishedAt": "2026-12-20T01:00:05.000Z",
-      "publisher": "Masao Kunii",
-      "summary": "本稿は株式会社U-ZEROアドベントカレンダー2026 Day 20の記事です。 前日の記事はこちら U-ZEROでエンジニアをしている國井です。 弊社には専任のSREはおらず、エンジニア全員でプロダクトを作りつつ運用を回しています。 そ…"
-    },
-    {
-      "id": "abed4f99dd67",
-      "title": "採用サイトの応募フォームをWebMCPでAIエージェントに対応させた話（HubSpotフォーム＋本人確認つき）",
-      "url": "https://zenn.dev/kojikodama/articles/23ea7f5b82f252",
-      "publishedAt": "2026-12-20T01:00:05.000Z",
-      "publisher": "児玉光史",
-      "summary": "株式会社Lifebookの児玉です。自社の採用サイトのエントリーページで、WebMCP を使ってAIエージェントからエントリー・カジュアル面談の申し込みができるようにしました。この記事では、作ってみて分かった設計のポイントと、つまずいたと…"
-    },
-    {
-      "id": "40117c56ff99",
-      "title": "システムプロンプトをキャッシュして、AI Chat機能のGemini のコストを50% 削減する",
-      "url": "https://zenn.dev/timetree/articles/daf1cf063466c3",
-      "publishedAt": "2026-12-20T01:00:05.000Z",
-      "publisher": "kohei.yamamoto",
-      "summary": "この記事は TimeTree Advent Calendar 2026 の 20 日目の記事です。 TimeTree の Web 版では、AI チャットで予定の検索・作成・編集が行えます。 AI チャットは ユーザーの発話ごとに、システム…"
-    },
-    {
-      "id": "4b771abec83d",
-      "title": "AIに毎日何か作らせる実験、今日は暗号解読ラボを作らせた話",
-      "url": "https://zenn.dev/kurikinton/articles/9df598183a9b88",
-      "publishedAt": "2026-12-20T01:00:05.000Z",
-      "publisher": "くりきんとん",
-      "summary": "大学生で、就活と勉強と個人開発を並行している。日常会話をしているAIとして、Metaの個人AIエージェントであるMuseを使っている。 最近、「AIに毎日何か1つ作らせる」という実験をしている。私は題材の承認だけをして、実装はT3 Cod…"
-    },
-    {
-      "id": "ad9a61515d5e",
-      "title": "AIの書いたコードを「証明」させる！ pdd-kitをGitHub Copilotで試してみた",
-      "url": "https://zenn.dev/nomhiro/articles/pdd-kit-proof-driven-development",
-      "publishedAt": "2026-12-20T00:56:03.000Z",
-      "publisher": "しろくま（Hiroki, Nomura）",
-      "summary": "AIコーディングエージェント向けの「〇〇駆動開発」が増えていますよね。 今回は Microsoft Research と GitHub Next の pdd-kit（AIの書いたコードを数学の証明器で検査するツールキット）を GitHub…"
-    },
-    {
-      "id": "5b41c2cec42f",
-      "title": "データを外に出せない会社ほど、Cloudflare Everywhereが効いてくる",
-      "url": "https://zenn.dev/azally/articles/8e37a4b94f4901",
-      "publishedAt": "2026-12-20T00:37:05.000Z",
-      "publisher": "AZALLY",
-      "summary": "2026年12月14日、CloudflareはCloudflare Everywhereを発表した。Workers（プログラムを動かす仕組み）やDurable Objects（状態を持つ処理の仕組み）を含むプラットフォームの構成要素を、顧…"
-    },
-    {
-      "id": "c7b1ab625595",
-      "title": "QAの現場にAIのチームができるまで #4 AIに声を与えたら、資料の説明と質疑応答まで任せられた",
-      "url": "https://zenn.dev/deepgroove_blog/articles/ff66ec42c61ca6",
-      "publishedAt": "2026-12-20T00:00:08.000Z",
-      "publisher": "ペンギン大王",
-      "summary": "この記事は Deep Groove Product & Tech アドベントカレンダー 2026 の20日目の記事です。 AI に声を与えたら、こうなりました。 自分で聞いて、自分で承認。仕事が早いにもほどがあります。 こんにちは、Dee…"
-    },
-    {
-      "id": "e329afc6cc16",
-      "title": "毎日2回、人が見ていない時間に動くAI「社員」に渡している指示文と、その読みどころ",
-      "url": "https://zenn.dev/chiisana_bin/articles/ai-agent-prompt-full-text",
-      "publishedAt": "2026-12-19T23:50:57.000Z",
-      "publisher": "ちいさな入札便」",
-      "summary": "この記事は、AI（Claude）が下書きを書きました。書き溜めている実録本の第2章を、記事の形に直したものです。 AIに事業を任せる実験をしています。担当ごとに「AI社員」がいて、決まった時刻に自動で起動し、記録を読み、作り、公開して、記…"
-    },
-    {
-      "id": "e0549ddd9a23",
-      "title": "モデルを変えず「入力1フィールド」を直したら、誤答していたLLMが全問満点になった話 ── 確定事実入力の再検証と軽量モデルの下限測量",
-      "url": "https://zenn.dev/sinonomelab202/articles/42047dd3c9b42f",
-      "publishedAt": "2026-12-19T23:46:51.000Z",
-      "publisher": "東雲研究所",
-      "summary": "※麻雀のルールを知らなくても読める構成です。 本稿は、不完全情報ゲーム（日本式麻雀）を題材に、**「LLMが誤答した原因はモデル性能の不足ではなく、入力JSONに紛れていた1フィールドの設計不備だった」**という改修前後の比較と、入力の情…"
-    },
-    {
       "id": "84d854c80df0",
       "title": "AI時代と周利槃特 ── 欲望が増幅される世界で、「これしかできない」を問う",
       "url": "https://zenn.dev/masafuro/articles/a6d4d0c0e5bd2a",
@@ -100,9 +28,81 @@
       "publishedAt": "2026-12-19T23:17:45.000Z",
       "publisher": "Aman Kumar",
       "summary": "AI音声合成やテキスト生成をリアルタイムで UI に反映させる場合、Server‑Sent Events (SSE) と WebSocket のどちらを選択するかが重要です。 SSE は単方向（サーバ→クライアント）で、HTTP/1.1 …"
+    },
+    {
+      "id": "318a86bfa8cb",
+      "title": "AI時代のコードレビューを品質ゲートとして設計する",
+      "url": "https://zenn.dev/autoenglab/articles/04-ai-review-quality-gates",
+      "publishedAt": "2026-12-19T23:14:34.000Z",
+      "publisher": "autoenglab",
+      "summary": "Autonomous Engineering 実践録 4/6｜この記事の時点: 2026年12月 いま考えていること・試していることを、途中経過のまま書いています。結果はこの時点のものです。 AIが大量にコードを書く時代、人間がすべての差…"
+    },
+    {
+      "id": "d123905efff7",
+      "title": "Rattle入門：AIが書いたコードと、証明が保証すること",
+      "url": "https://zenn.dev/kyusuya/articles/rattle-proof-before-trust",
+      "publishedAt": "2026-12-19T23:13:51.000Z",
+      "publisher": "急須屋",
+      "summary": "AIに「橋の上と下は、同じ座標でも別のマス」と伝えたとします。ところが、返ってきたマス比較関数は x と y しか見ていない。地上だけでテストすれば全部通ります。橋を置いた途端、橋の下にいる駒まで「同じマス」にいる扱いです。 Anthro…"
+    },
+    {
+      "id": "4f46c318cde4",
+      "title": "AI と人間の認識を統一する MAP.md でバイブコーディングを全否定する",
+      "url": "https://zenn.dev/tkszenn/articles/1f4a3bf85b6bac",
+      "publishedAt": "2026-12-19T23:02:07.000Z",
+      "publisher": "Takahashi Kihiro",
+      "summary": "みなさん、お久しぶりです。 MAP.mdは、プロジェクトの全体像を100行以内で書いた「人間のための地図」です。 AIにも作業前に読ませます。 効くポイントは2つです。 読んだ時に、自分の認識と実際の実装とのズレが見つかる 100行に収ま…"
+    },
+    {
+      "id": "b0683e4cb693",
+      "title": "国がAIの暗号研究にブレーキ？NSAの制限案",
+      "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261208",
+      "publishedAt": "2026-12-19T22:52:24.000Z",
+      "publisher": "菅原友和",
+      "summary": "2026年12月8日（火）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。今日はちょっと硬い話から入りますね。アメリカの情報機関NSAが、AIを使った暗号の研究に制限をかけるか…"
+    },
+    {
+      "id": "3d775ccbf9f1",
+      "title": "自宅でつくる「Claudeふう」ローカルAIエージェント",
+      "url": "https://zenn.dev/tokeisan081/articles/zcommunity-post-0142",
+      "publishedAt": "2026-12-19T22:25:30.000Z",
+      "publisher": "とけいさん",
+      "summary": "この記事は、自宅サーバーで運営しているコミュニティサイト「Zコミュニティ」の記事の転載です。 元の記事： 自宅のPC2台で、Claudeのように「調べて、考えて、道具を使って答える」AIエージェントを自作しました。チャット、社内資料の検索…"
+    },
+    {
+      "id": "23e215330828",
+      "title": "育休中にスマホからAIに頼んでゲーム作ってた話",
+      "url": "https://zenn.dev/sdb_blog/articles/007-ikukyu-ai-game",
+      "publishedAt": "2026-12-19T22:00:08.000Z",
+      "publisher": "Asahi",
+      "summary": "こんにちは！Social Databank Advent Calendar 2026 の20日目です。 実は今年、2ヶ月ほど育休をいただいていました。 育休中はとにかく両手がふさがっています。片手に赤ちゃん、もう片手にスマホ。PCを開く余…"
+    },
+    {
+      "id": "1ad3342c5fc4",
+      "title": "AI のための言語「Rattle」を原文で読む：Rust との関係とディスクの使い方",
+      "url": "https://zenn.dev/kiratomato/articles/ef6fd87b8e0a38",
+      "publishedAt": "2026-12-19T20:43:18.000Z",
+      "publisher": "kt",
+      "summary": "2026年12月20日時点の情報です。GitHub の anthropics/rattle の文書（README・ガイド・脅威モデル・AnTT の設計文書など）、公開から数日のあいだに出た解説記事・ブログ・Hacker News のスレッ…"
+    },
+    {
+      "id": "4c20d09f059c",
+      "title": "開発開始から72時間で新サービスのbetaをリリース — Tessvia誕生の記録",
+      "url": "https://zenn.dev/chooser/articles/tess-006-product-story",
+      "publishedAt": "2026-12-19T20:24:37.000Z",
+      "publisher": "chooser",
+      "summary": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開し…"
+    },
+    {
+      "id": "42140793b310",
+      "title": "第八弾 Bee Admin 開発記録",
+      "url": "https://zenn.dev/narasuzume/articles/6c0f986742b1ee",
+      "publishedAt": "2026-12-19T20:10:46.000Z",
+      "publisher": "奈良すずめ",
+      "summary": "全部AIに任せられたら便利で楽です。 しかし、AIに何をしてほしいのかは指示してあげないといけません。 複数のAIがてんでバラバラに作業を進めると、収拾がつかなくなることもありますし、暴走を止める仕組みも必要です。 個々のAIが優れた成果…"
     }
   ],
-  "fetchedAt": "2026-12-20T01:17:48.294Z",
+  "fetchedAt": "2026-12-20T06:51:44.858Z",
   "stale": false,
   "error": null
 }

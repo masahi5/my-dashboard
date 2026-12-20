@@ -2,6 +2,24 @@
   "handle": "shi3z",
   "tweets": [
     {
+      "id": "2134486999696654652",
+      "url": "https://x.com/shi3z/status/2134486999696654652",
+      "text": "エージェントの長期記憶から「どれを今回のプロンプトに入れるか」を、LLMに選ばせず過去の実行ログだけで決める話。記憶を入れた実行と入れなかった実行の成否の差から価値を出すだけで、追加の学習も推論もいらない。ToolBenchで成功率48.8→69.8%、LLMに選ばせる方式と同じ成功率で入力トークンは14.6K→9.8K。コンテキストが狭いローカル環境と相性が良さそう。",
+      "publishedAt": "2026-12-20T03:12:12.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2134478605145313322",
+      "url": "https://x.com/shi3z/status/2134478605145313322",
+      "text": "今日寒すぎる。東京",
+      "publishedAt": "2026-12-20T02:38:50.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
       "id": "2134456811071906056",
       "url": "https://x.com/shi3z/status/2134456811071906056",
       "text": "コーディングエージェントが溜めたスキルは、リポジトリが変わると古くなるうえ、更新を重ねるうちに特定タスク専用に痩せていく。EvoGraphはスキルの改訂履歴と適用リポジトリの範囲をグラフで持たせてこれを防ぐ手法。Qwen3.6-27B(vLLM)でSWE-bench Verifiedが66.0→71.2%、Proが46.65→52.26%。素のClaude Codeハーネスからの上積みなので、ローカルで長く回すエージェントの記憶の持ち方として参考になる。",
@@ -24,24 +42,6 @@
       "url": "https://x.com/shi3z/status/2134320808063570011",
       "text": "プロセス報酬モデル(PRM)の評価でよく使うステップ単位AUROC、文章を一切読まなくても高く出せるという話。Metaの論文で、コーパスの出身だけを知っている「テキスト盲目」スコアラーのAUROCが0.9228、ファインチューンした31Bの検証モデルが0.9151。小さい検証モデルを自前で回している人は、この数字をそのまま信用しないほうがよさそう。",
       "publishedAt": "2026-12-19T16:11:49.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2134319806975463630",
-      "url": "https://x.com/shi3z/status/2134319806975463630",
-      "text": "ねむい",
-      "publishedAt": "2026-12-19T16:07:50.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2134294189341053136",
-      "url": "https://x.com/shi3z/status/2134294189341053136",
-      "text": "まさかの自白",
-      "publishedAt": "2026-12-19T14:26:02.000Z",
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
@@ -92,7 +92,7 @@
       "repost": false
     }
   ],
-  "fetchedAt": "2026-12-20T01:18:12.426Z",
+  "fetchedAt": "2026-12-20T06:52:06.693Z",
   "stale": false,
   "error": null
 }
