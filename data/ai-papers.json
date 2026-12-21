@@ -6,36 +6,12 @@
   "category": "ai",
   "items": [
     {
-      "id": "1efe12313a64",
-      "title": "Can Video Generation Models Really Learn to Reason?",
-      "url": "https://huggingface.co/papers/2612.19990",
-      "publishedAt": "2026-12-12T00:00:00.000Z",
-      "summary": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-…",
-      "score": 47
-    },
-    {
-      "id": "8184a64202ab",
-      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-      "url": "https://huggingface.co/papers/2612.31262",
+      "id": "b53e99436a16",
+      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "url": "https://huggingface.co/papers/2612.30946",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remain…",
-      "score": 29
-    },
-    {
-      "id": "c52438317de8",
-      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
-      "url": "https://huggingface.co/papers/2612.30758",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accu…",
-      "score": 20
-    },
-    {
-      "id": "7971833664a6",
-      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-      "url": "https://huggingface.co/papers/2612.28879",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. V…",
-      "score": 20
+      "summary": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we …",
+      "score": 10
     },
     {
       "id": "c8137544af07",
@@ -43,23 +19,31 @@
       "url": "https://huggingface.co/papers/2612.25872",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit mod…",
-      "score": 6
+      "score": 9
     },
     {
-      "id": "b53e99436a16",
-      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-      "url": "https://huggingface.co/papers/2612.30946",
+      "id": "6045e88385e8",
+      "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+      "url": "https://huggingface.co/papers/2612.08468",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "summary": "Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborativ…",
+      "score": 7
+    },
+    {
+      "id": "6460c5ac48eb",
+      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+      "url": "https://huggingface.co/papers/2612.30467",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we …",
-      "score": 6
+      "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it p…",
+      "score": 5
     },
     {
-      "id": "cd0972a53bd3",
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-      "url": "https://huggingface.co/papers/2612.29558",
+      "id": "fcb2f024a1c3",
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "url": "https://huggingface.co/papers/2612.29781",
       "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either reg…",
-      "score": 5
+      "summary": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoni…",
+      "score": 3
     },
     {
       "id": "1c358fb4f883",
@@ -70,39 +54,55 @@
       "score": 3
     },
     {
-      "id": "6460c5ac48eb",
-      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
-      "url": "https://huggingface.co/papers/2612.30467",
+      "id": "ffc74594f4f2",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "url": "https://huggingface.co/papers/2612.31328",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it p…",
-      "score": 3
+      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running R…",
+      "score": 2
     },
     {
-      "id": "0a7a89c31ce1",
-      "title": "Cloning Atari Worlds: Learning Games in the Weights",
-      "url": "https://huggingface.co/papers/2612.13841",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clon…",
-      "score": 3
-    },
-    {
-      "id": "08e9c210422b",
-      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
-      "url": "https://huggingface.co/papers/2612.31059",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos…",
+      "id": "d3824f5a7b0e",
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "url": "https://huggingface.co/papers/2612.29654",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import…",
       "score": 1
     },
     {
-      "id": "3aa000bd126b",
-      "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
-      "url": "https://huggingface.co/papers/2612.30465",
+      "id": "9dbd69e11273",
+      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+      "url": "https://huggingface.co/papers/2612.31221",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution mo…",
-      "score": 0
+      "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-mo…",
+      "score": 1
+    },
+    {
+      "id": "4c94058d2432",
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+      "url": "https://huggingface.co/papers/2612.22925",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g…",
+      "score": 1
+    },
+    {
+      "id": "f0c7822b0b63",
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "url": "https://huggingface.co/papers/2612.29448",
+      "publishedAt": "2026-12-17T18:59:58.000Z",
+      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extendi…",
+      "score": 1
+    },
+    {
+      "id": "a89d1ed96414",
+      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+      "url": "https://huggingface.co/papers/2612.04365",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-ho…",
+      "score": 1
     }
   ],
-  "fetchedAt": "2026-12-21T13:33:28.482Z",
+  "fetchedAt": "2026-12-21T21:51:50.889Z",
   "stale": false,
   "error": null
 }
