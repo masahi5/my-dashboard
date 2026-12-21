@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "fa795ce7f6bc",
-      "title": "GitHub ActionsとClaude Code、毎週の見張りはどっちに任せる？",
-      "url": "https://zenn.dev/y0shidahr/articles/dd0cd01db5c89f",
-      "publishedAt": "2026-12-20T12:24:10.000Z",
-      "publisher": "y0shidahr",
-      "summary": "資格試験の問題集サイトを運営していて、試験の公式ページが変わっていないかを毎週見張っています。GitHub Actions だけで4か月、Claude Code を足して2か月動かした結果、こう分けました。 境目は「同じ入力なら、毎回同じ…"
+      "id": "d4004769b1fd",
+      "title": "Nano Banana 3公開、画像AIが一部だけ直せる時代へ",
+      "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261209",
+      "publishedAt": "2026-12-20T22:54:16.000Z",
+      "publisher": "菅原友和",
+      "summary": "2026年12月9日（水）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 僕は毎朝、AIのニュースを自分の仕組みで集めて読んでるんですけど、今日はいい日ですよ。Googleの画像AIが、絵の一部だけを直せる…"
     },
     {
-      "id": "5a03c77315d1",
-      "title": "AI のテストでは、UI の分かりにくさとバグが混ざって出てくる",
-      "url": "https://zenn.dev/inoo_farm/articles/f72a85a93dfb79",
-      "publishedAt": "2026-12-20T12:19:18.000Z",
-      "publisher": "いのーファーム",
-      "summary": "自分で使う農作業の管理アプリ（field_plan）を作っています。 本格運用は 2027 年 4 月からの予定で、それまでは研修先の作業で試験運用をしています。本格運用が始まったときにはしっかり動くようにしたいので、機能追加とともにバグ…"
+      "id": "c7c55c18e9b9",
+      "title": "CYCOMPE 2026 参加記",
+      "url": "https://zenn.dev/nkmak/articles/cycompe-2026-retrospective",
+      "publishedAt": "2026-12-20T22:24:50.000Z",
+      "publisher": "NKMAK",
+      "summary": "2026年12月19日にサイバーエージェントが開催した、Go のバックエンドのハッカソン CYCOMPE 2026 に参加し、67人中11位でした。この記事では、AIにどんな戦略を与えて開発したかを、前日までの準備と当日に追加した戦略に分…"
     },
     {
-      "id": "e91dfb8892f9",
-      "title": "iBOT 論文解説：自己蒸留による Masked Image Modeling",
-      "url": "https://zenn.dev/mantis_ryuji/articles/ibot-online-tokenizer",
-      "publishedAt": "2026-12-20T12:17:58.000Z",
-      "publisher": "mantis_ryuji",
-      "summary": "自然言語処理におけるTransformerの成功を支えた主要な事前学習課題の一つに、マスク言語モデリング（Masked Language Modeling: MLM） がある。MLMでは、文章の一部のトークンをマスクし、周囲の文脈から元の…"
+      "id": "eb060a7721d9",
+      "title": "ザレンバ予想を解く。自作の「ϟ数」とAIで、7の100乗まで連分数の商を5以下にしてみた",
+      "url": "https://zenn.dev/0629/articles/ea4144fc66542c",
+      "publishedAt": "2026-12-20T22:13:50.000Z",
+      "publisher": "S.U.",
+      "summary": "この記事はAIのChatGPT-6.3 Astraに書かれています。 問題の証明もChatGPTによるものです。 別の視点から問題を考えたりするために、GoogleのAIモード(中身は多分Gemini?)も使用しています。 この記事に出て…"
     },
     {
-      "id": "90fd510b1af5",
-      "title": "モデルによって最適なデザインハーネスは変わる",
-      "url": "https://zenn.dev/motogram/articles/model-harness-fit",
-      "publishedAt": "2026-12-20T12:04:29.000Z",
-      "publisher": "moto",
-      "summary": "AIエージェントを活用したデザインやフロントエンド開発において、ハーネスをどのように設計するかが今年のホットトピックでした。 デザインシステムを参照させる。 Figmaのデザインを読み取らせる。 実装後にスクリーンショットを取得し、デザイ…"
+      "id": "455eb70a26ca",
+      "title": "AI 時代、勉強にやる気が出ないあなたへ",
+      "url": "https://zenn.dev/kubell/articles/771f51dae74c55",
+      "publishedAt": "2026-12-20T22:00:07.000Z",
+      "publisher": "ふるかわ",
+      "summary": "AI が実装を代わりにやるようになっても、AI をうまく使うための勉強からは逃げられない 合わない勉強法を AI で効率化しても、つまらなさが大きくなるだけで続かない 先に自分が楽しいと思える勉強法を見つけ、それを AI で効率化するのが…"
     },
     {
-      "id": "2002ed270136",
-      "title": "AIエージェントに本番コードを触らせても壊さない「4層安全統治設計」――AGENTS.md・聖域SHA-256監視・実験台帳・非接触テスト",
-      "url": "https://zenn.dev/studio_jia/articles/e159e6b2f8fadb",
-      "publishedAt": "2026-12-20T12:00:05.000Z",
-      "publisher": "Studio Jia（中の人）",
-      "summary": "この記事の位置づけと前提 本記事は、前編：AIコーディングで本番常駐Pythonボットを運用して踏んだ2大障害と防御設計 の続編（後編）です。 特定の金融商品の売買手法・銘柄選定・運用成果に関する記述や投資助言は一切含まず、**AIコーデ…"
+      "id": "fc5b748f9a7b",
+      "title": "AIと並走するQAプロセス — 作業はAIへ、人は判断へ",
+      "url": "https://zenn.dev/edash_tech_blog/articles/63704f9d366123",
+      "publishedAt": "2026-12-20T21:50:06.000Z",
+      "publisher": "rin",
+      "summary": "この記事は e-dash Advent Calendar 2026 の21日目の記事です。 こんにちは。e-dashでQAをしているrinです。 AI駆動開発の広がりで、開発スピードは一気に上がりました。 一方で、変更による障害や手戻りと…"
     },
     {
-      "id": "abbe9371fe7d",
-      "title": "AIで個人情報保護法をデバッグ",
-      "url": "https://zenn.dev/memory_stuff/articles/appi-formal-verification",
-      "publishedAt": "2026-12-20T11:57:07.000Z",
-      "publisher": "Heap Stuff",
-      "summary": "GitHubで日本の法律が公開されているのを見つけた。これをきっかけに、法律をコンピューターで検証するためのモデルを開発した。 AIに業務を任せるには、法律に従って判断できることが重要になる。LLMは多くの情報と文脈を利用し、社会通念を踏…"
+      "id": "9c70024d7c6a",
+      "title": "AI は誰がレビューするのか? 自動コードレビュー「精度94%」の罠と実運用設計",
+      "url": "https://zenn.dev/r3dtuxedo/articles/54dda22d59c4f7",
+      "publishedAt": "2026-12-20T21:35:44.000Z",
+      "publisher": "r3dtuxedo",
+      "summary": "Qiita 投稿時の注記 / 翻訳開示: 本記事は Medium の英語オリジナル記事 () を筆者自身が日本語向けにローカライズ・再構成したものです。 @riya_mishra007 の X スレッド (Part 2) が159万インプ…"
     },
     {
-      "id": "0369cf14e50c",
-      "title": "【個人開発】単一入力欄のTODO分解・日付引用QA・ローカルMCPエージェント連携を1つにまとめたアプリ「NoteHandoff」実践ガイド",
-      "url": "https://zenn.dev/zhiyuanvision/articles/ff6ee4e386926b",
-      "publishedAt": "2026-12-20T11:06:47.000Z",
-      "publisher": "Zhiyuan Vision",
-      "summary": "個人開発や日々の検証作業で、アイデアメモ・ベンチマーク記録・コーディングエージェントへの作業指示を別々のツールに置いていると、数日後に必ずどこかで文脈が途切れます。 書くとき：「どのフォルダに入れるか」「タイトルをどうするか」で手が止まり…"
+      "id": "780e4ac894a2",
+      "title": "Anthropic の新言語 Rattle が証明しないもの",
+      "url": "https://zenn.dev/kisaburo_y/articles/what-rattle-does-not-prove",
+      "publishedAt": "2026-12-20T20:35:44.000Z",
+      "publisher": "山田喜三郎@半角斎",
+      "summary": "Anthropic の新言語 Rattle は、「手段の実装」が正しいことを証明します。 その前に、解くべき問題が 2 つあります。「目的の特定」と「手段の特定」 です。 この 2 つは、証明の外にあります。 以下は、そこにたどり着くまで…"
     },
     {
-      "id": "29b5a8d5b929",
-      "title": "AIの「外部臓器」として生きる日々",
-      "url": "https://zenn.dev/karamage/articles/55e6bc341456e8",
-      "publishedAt": "2026-12-20T10:59:48.000Z",
-      "publisher": "karamage",
-      "summary": "イーロン・マスクの投稿 「疑いようのない超知能が到来した。シンギュラリティへようこそ（Unequivocal super intelligence has arrived. Welcome to the Singularity.）」 「い…"
+      "id": "eae24c3f4a2d",
+      "title": "HXBotで始める自律型マルチエージェント開発入門：5分セットアップからチーム編成・ChatGPT MCP連携まで",
+      "url": "https://zenn.dev/hxbot_mercywang/articles/07d6f785c48e46",
+      "publishedAt": "2026-12-20T18:45:50.000Z",
+      "publisher": "HXBot_MercyWang",
+      "summary": "「AIに調査から資料作成まで任せたいけれど、1つのチャット欄で延々とプロンプトを打ち直すのは限界がある」——そんな開発者・研究者向けに、自分の Mac や Windows PC 上で複数の AI エージェントをチーム運用できる HXBot…"
     },
     {
-      "id": "239c31bb1650",
-      "title": "【図解】「朝の確認はDuetに任せてます」←これ何？頼む前に動くAI秘書の話",
-      "url": "https://zenn.dev/hrn_dev_work/articles/claude-duet-proactive-agent-meeting",
-      "publishedAt": "2026-12-20T10:45:48.000Z",
-      "publisher": "HRN",
-      "summary": "「朝の確認は、もうDuetに任せてます」 「返信の下書きまでできてるので、見て送るだけです」 （あ、はい。Duetって誰……？ 勝手に返信してないよね？） AIに「任せてます」と言われて、どこまで任せたのか不安になったことはありませんか？…"
+      "id": "cb76a91d45f3",
+      "title": "Apple Silicon Mac 5,580台実測：8GB・16GB〜512GBローカルAI動画・画像生成MLXベンチマーク",
+      "url": "https://zenn.dev/phosphene/articles/336ca4313c884a",
+      "publishedAt": "2026-12-20T18:43:23.000Z",
+      "publisher": "Phosphene (Mr Bizarro)",
+      "summary": "Mac上で完全ローカル・オフライン動作するAI動画・画像生成アプリ「Phosphene」では、2026年12月時点で 5,580台のApple Silicon Mac（M1 〜 M5 Ultra および M6、ユニファイドメモリ 8 GB…"
     },
     {
-      "id": "e53ab19a1a84",
-      "title": "ChatGPTに『いい感じにまとめて』と頼むと失敗する理由。直し方3例",
-      "url": "https://zenn.dev/fmradio63/articles/db66c841921774",
-      "publishedAt": "2026-12-20T10:20:27.000Z",
-      "publisher": "fm",
-      "summary": "AIに「いい感じにまとめて」と頼んで、返ってきた文章がなんとなく違う。長すぎる、要点がずれている、自分の言葉じゃなくなっている。 原因はだいたい、指示の中に判断材料が入っていないことです。誰向けか、何のためか、どんな形か、守る条件は何か。…"
+      "id": "0d01377c849e",
+      "title": "JibunDev の全体像 ―― AI に「指示」ではなく「憲法」を渡す",
+      "url": "https://zenn.dev/kisaburo_y/articles/jibundev-overview",
+      "publishedAt": "2026-12-20T18:37:57.000Z",
+      "publisher": "山田喜三郎@半角斎",
+      "summary": "JibunDev は、あなたの相棒です。暮らしの「段差」を減らします。 困りごとを Claude Code に話して、自分の道具を自分で作っていく環境です。2026 年 12 月に公開しました。 これまで、部品ごとの話をいくつか記事にして…"
     },
     {
-      "id": "391921c67f9d",
-      "title": "Web Audioと音声ファイル形式の基礎を理解する",
-      "url": "https://zenn.dev/panjunyu123/articles/18469c65c39203",
-      "publishedAt": "2026-12-20T10:04:22.000Z",
-      "publisher": "panjunyu",
-      "summary": "ブラウザで音声を扱う作業には、いくつかの「なぜ？」がつきまといます。なぜ形式によってファイルの大きさが違うのか、なぜ変換したのに音質が上がらないのか、なぜ同じリンクがブラウザによって違う動きをするのか。これらはすべて、Web Audioと…"
+      "id": "fd3c49846b28",
+      "title": "36年目のベテランが、AI片手にKotlinとSwiftを学んで残ったもの【最終回・振り返り】",
+      "url": "https://zenn.dev/shinchi007/articles/88e945c87bbedf",
+      "publishedAt": "2026-12-20T18:22:14.000Z",
+      "publisher": "Shinchi",
+      "summary": "連載『C言語育ちのベテランが、AI片手にKotlinとSwiftを学んだ記録』第8回（最終回） この連載は、業務の必要に迫られてKotlin（2025年から）とSwift（2026年春から）を続けて学ぶことになった、36年目のソフトウェア…"
     },
     {
-      "id": "e7de307560ef",
-      "title": "OpenAIのSkydiveとは何か。ライブ映像で動くPC操作と、速さが生む安全上の論点を整理する",
-      "url": "https://zenn.dev/shizen/articles/openai-skydive-explained",
-      "publishedAt": "2026-12-20T10:03:40.000Z",
-      "publisher": "しろ",
-      "summary": "OpenAIが公開したSkydiveは、音声やテキストで頼むと、ChatGPTが自分のパソコンの画面を見ながらクリックや入力をしてくれる機能だ。新しいモデルの名前ではなく、パソコンを操作するための新しいインターフェースとして発表されている…"
+      "id": "3926ca6fd113",
+      "title": "プロンプトは依頼し、スクリプトは強制する: Cloudflare がセキュリティ監査スキルにハーネスを組み込んだ理由",
+      "url": "https://zenn.dev/r3dtuxedo/articles/3346a9c3fbbb5f",
+      "publishedAt": "2026-12-20T18:03:40.000Z",
+      "publisher": "r3dtuxedo",
+      "summary": "原文 (Medium): 2026年12月9日、Cloudflare は GitHub 8万スター超の cloudflare/security-audit-skill を全面刷新しました。旧版の「プロンプト主導」スキルではカバレッジのばら…"
     }
   ],
-  "fetchedAt": "2026-12-21T00:09:09.370Z",
+  "fetchedAt": "2026-12-21T05:37:01.979Z",
   "stale": false,
   "error": null
 }
