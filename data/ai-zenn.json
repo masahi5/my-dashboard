@@ -6,38 +6,6 @@
   "category": "ai",
   "items": [
     {
-      "id": "b4b84d966880",
-      "title": "ChatGPTとClaudeに互いの盲点を突かせる UC_AutoMaiL β版のブラインド検証",
-      "url": "https://zenn.dev/okamasaya/articles/diy-automl-beta-blind-validation",
-      "publishedAt": "2026-12-20T13:04:27.000Z",
-      "publisher": "okamasaya",
-      "summary": "私は、機械学習モデルを比較し、評価値の不確かさや予測の誤差を記録するPythonパッケージ UC_AutoMaiL（旧DIY AutoML）を開発しています。 2026年12月20日にβ版 0.4.1b4 をPyPIで公開しました。公開前…"
-    },
-    {
-      "id": "fb223fb0d3c2",
-      "title": "Claude Codeに副業を任せて半年 ― 事故を防ぐ決まりと、自宅PCで回す仕組み",
-      "url": "https://zenn.dev/rusubankobo/books/ddb88b4055e41e",
-      "publishedAt": "2026-12-20T12:44:06.000Z",
-      "publisher": "留守番工房",
-      "summary": "ブログ2つ、電子書籍、動画チャンネルの運用をClaude Codeに任せている個人の記録です。手順の紹介より、つまずいた経緯とそこから作った決まりを中心にまとめました。稼ぎ方の本ではなく、自分の手間を減らしながら事故を起こさないための本で…"
-    },
-    {
-      "id": "a1d23b0b1da2",
-      "title": "Google AI Ultra 5xとClaude Pro併用で枠を枯らさないモデル分担設計【利用者の声59件＋40日運用ログ】",
-      "url": "https://zenn.dev/slateproof/articles/35d9b37d1112cc",
-      "publishedAt": "2026-12-20T12:38:21.000Z",
-      "publisher": "スレート｜複数AIの実測とコスト設計",
-      "summary": "「上位プランに変えたのに、なぜか作業が止まる」——複数のAIコーディングエージェントやCLIを日常的に併用していると、こんな困りごとが次の2つの形で同時に起きやすくなります。 主力にしている$20/月帯のプラン（Claude Pro等）が…"
-    },
-    {
-      "id": "2713a7f5acf4",
-      "title": "AttentionとTransformerの理論と実装：因果マスク付きSelf-Attention",
-      "url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-08",
-      "publishedAt": "2026-12-20T12:28:52.000Z",
-      "publisher": "LogicKit",
-      "summary": "LogicKitの第8回です。前回はPyTorchで多層ニューラルネットワークを実装しました。今回は大規模言語モデルの基礎となるTransformerを理解するため、Scaled Dot-Product AttentionをPyTorch…"
-    },
-    {
       "id": "fa795ce7f6bc",
       "title": "GitHub ActionsとClaude Code、毎週の見張りはどっちに任せる？",
       "url": "https://zenn.dev/y0shidahr/articles/dd0cd01db5c89f",
@@ -100,9 +68,41 @@
       "publishedAt": "2026-12-20T10:59:48.000Z",
       "publisher": "karamage",
       "summary": "イーロン・マスクの投稿 「疑いようのない超知能が到来した。シンギュラリティへようこそ（Unequivocal super intelligence has arrived. Welcome to the Singularity.）」 「い…"
+    },
+    {
+      "id": "239c31bb1650",
+      "title": "【図解】「朝の確認はDuetに任せてます」←これ何？頼む前に動くAI秘書の話",
+      "url": "https://zenn.dev/hrn_dev_work/articles/claude-duet-proactive-agent-meeting",
+      "publishedAt": "2026-12-20T10:45:48.000Z",
+      "publisher": "HRN",
+      "summary": "「朝の確認は、もうDuetに任せてます」 「返信の下書きまでできてるので、見て送るだけです」 （あ、はい。Duetって誰……？ 勝手に返信してないよね？） AIに「任せてます」と言われて、どこまで任せたのか不安になったことはありませんか？…"
+    },
+    {
+      "id": "e53ab19a1a84",
+      "title": "ChatGPTに『いい感じにまとめて』と頼むと失敗する理由。直し方3例",
+      "url": "https://zenn.dev/fmradio63/articles/db66c841921774",
+      "publishedAt": "2026-12-20T10:20:27.000Z",
+      "publisher": "fm",
+      "summary": "AIに「いい感じにまとめて」と頼んで、返ってきた文章がなんとなく違う。長すぎる、要点がずれている、自分の言葉じゃなくなっている。 原因はだいたい、指示の中に判断材料が入っていないことです。誰向けか、何のためか、どんな形か、守る条件は何か。…"
+    },
+    {
+      "id": "391921c67f9d",
+      "title": "Web Audioと音声ファイル形式の基礎を理解する",
+      "url": "https://zenn.dev/panjunyu123/articles/18469c65c39203",
+      "publishedAt": "2026-12-20T10:04:22.000Z",
+      "publisher": "panjunyu",
+      "summary": "ブラウザで音声を扱う作業には、いくつかの「なぜ？」がつきまといます。なぜ形式によってファイルの大きさが違うのか、なぜ変換したのに音質が上がらないのか、なぜ同じリンクがブラウザによって違う動きをするのか。これらはすべて、Web Audioと…"
+    },
+    {
+      "id": "e7de307560ef",
+      "title": "OpenAIのSkydiveとは何か。ライブ映像で動くPC操作と、速さが生む安全上の論点を整理する",
+      "url": "https://zenn.dev/shizen/articles/openai-skydive-explained",
+      "publishedAt": "2026-12-20T10:03:40.000Z",
+      "publisher": "しろ",
+      "summary": "OpenAIが公開したSkydiveは、音声やテキストで頼むと、ChatGPTが自分のパソコンの画面を見ながらクリックや入力をしてくれる機能だ。新しいモデルの名前ではなく、パソコンを操作するための新しいインターフェースとして発表されている…"
     }
   ],
-  "fetchedAt": "2026-12-20T20:47:45.951Z",
+  "fetchedAt": "2026-12-21T00:09:09.370Z",
   "stale": false,
   "error": null
 }
