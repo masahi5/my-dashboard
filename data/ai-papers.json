@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "3031f7afcffc",
-      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-      "url": "https://huggingface.co/papers/2612.34628",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at th…",
-      "score": 69
+      "id": "40ef3cabd8c1",
+      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+      "url": "https://huggingface.co/papers/2612.33656",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic pr…",
+      "score": 36
     },
     {
-      "id": "454c1cf78a63",
-      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-      "url": "https://huggingface.co/papers/2612.29342",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better sui…",
-      "score": 31
+      "id": "ba87149febea",
+      "title": "Intellect-4",
+      "url": "https://huggingface.co/papers/2612.35428",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, …",
+      "score": 13
     },
     {
-      "id": "d7f1033b0bb9",
-      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-      "url": "https://huggingface.co/papers/2612.34577",
+      "id": "9ed3fa568185",
+      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
+      "url": "https://huggingface.co/papers/2612.35160",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models repr…",
-      "score": 19
-    },
-    {
-      "id": "a5e00952d27f",
-      "title": "Keep Moving, Robot",
-      "url": "https://huggingface.co/papers/2612.35234",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a l…",
-      "score": 12
-    },
-    {
-      "id": "9a569ba1734d",
-      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
-      "url": "https://huggingface.co/papers/2612.33947",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently …",
+      "summary": "In academic writing, researchers use large language models to draft new passages and revise existing prose. These diver…",
       "score": 6
     },
     {
-      "id": "c494a53de15e",
-      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
-      "url": "https://huggingface.co/papers/2612.35146",
+      "id": "18d7c95f1b54",
+      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "url": "https://huggingface.co/papers/2612.35038",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text comm…",
-      "score": 5
+      "summary": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reason…",
+      "score": 6
     },
     {
-      "id": "2c20e6f23798",
-      "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation",
-      "url": "https://huggingface.co/papers/2612.31544",
-      "publishedAt": "2026-11-23T00:00:00.000Z",
-      "summary": "Recent advances in generative models and agentic workflows make it increasingly feasible to automate game creation. Exi…",
-      "score": 2
+      "id": "6d93195890d4",
+      "title": "Large language models tailor political information to users' stated and inferred beliefs",
+      "url": "https://huggingface.co/papers/2612.29217",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We eva…",
+      "score": 4
     },
     {
-      "id": "b30cf94b0685",
-      "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
-      "url": "https://huggingface.co/papers/2612.33102",
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "summary": "Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of…",
-      "score": 2
+      "id": "4ff311fbdad4",
+      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "url": "https://huggingface.co/papers/2612.30011",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives…",
+      "score": 4
     },
     {
-      "id": "6a1a9533654a",
-      "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
-      "url": "https://huggingface.co/papers/2612.35187",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a singl…",
-      "score": 2
-    },
-    {
-      "id": "55edaa8239e7",
-      "title": "Reframing GUI Grounding as Intent-Level Object Detection",
-      "url": "https://huggingface.co/papers/2612.32063",
+      "id": "36eb4b242af7",
+      "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+      "url": "https://huggingface.co/papers/2612.31817",
       "publishedAt": "2026-12-19T00:00:00.000Z",
-      "summary": "Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model…",
+      "summary": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruct…",
       "score": 2
     },
     {
-      "id": "bbc25b11afbd",
-      "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
-      "url": "https://huggingface.co/papers/2612.33907",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI's Skydive). We u…",
-      "score": 1
+      "id": "e861f990a663",
+      "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+      "url": "https://huggingface.co/papers/2612.32383",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "summary": "End-to-end full-duplex speech models continuously process incoming audio and autonomously decide when to listen and spe…",
+      "score": 2
     },
     {
-      "id": "4f9e8729fa66",
-      "title": "The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
-      "url": "https://huggingface.co/papers/2612.32296",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "summary": "A growing share of AI-generated video is produced not by sampling pixels from a visual generative model, but by having …",
+      "id": "0eaab57ce955",
+      "title": "ITDRBench: An Agent in a China Shop",
+      "url": "https://huggingface.co/papers/2612.18871",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keepin…",
+      "score": 0
+    },
+    {
+      "id": "4049bb88ba83",
+      "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+      "url": "https://huggingface.co/papers/2612.24815",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with loo…",
+      "score": 0
+    },
+    {
+      "id": "847fa4aa05a7",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "url": "https://huggingface.co/papers/2612.35519",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although pr…",
+      "score": 0
+    },
+    {
+      "id": "e28d3e722f09",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "url": "https://huggingface.co/papers/2612.33998",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expande…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-22T10:00:14.376Z",
+  "fetchedAt": "2026-12-22T17:29:31.487Z",
   "stale": false,
   "error": null
 }
