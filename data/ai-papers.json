@@ -6,36 +6,28 @@
   "category": "ai",
   "items": [
     {
-      "id": "b53e99436a16",
-      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-      "url": "https://huggingface.co/papers/2612.30946",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we …",
-      "score": 10
-    },
-    {
-      "id": "c8137544af07",
-      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
-      "url": "https://huggingface.co/papers/2612.25872",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit mod…",
-      "score": 9
-    },
-    {
       "id": "6045e88385e8",
       "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
       "url": "https://huggingface.co/papers/2612.08468",
       "publishedAt": "2026-12-05T00:00:00.000Z",
       "summary": "Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborativ…",
-      "score": 7
+      "score": 8
     },
     {
-      "id": "6460c5ac48eb",
-      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
-      "url": "https://huggingface.co/papers/2612.30467",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it p…",
-      "score": 5
+      "id": "7a017c7c8312",
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "url": "https://huggingface.co/papers/2612.18102",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is li…",
+      "score": 6
+    },
+    {
+      "id": "340fddaad745",
+      "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+      "url": "https://huggingface.co/papers/2612.19105",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "Omni models possess diverse perceptual capabilities, yet whether they can jointly use the evidence required by a questi…",
+      "score": 3
     },
     {
       "id": "fcb2f024a1c3",
@@ -46,20 +38,36 @@
       "score": 3
     },
     {
-      "id": "1c358fb4f883",
-      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
-      "url": "https://huggingface.co/papers/2612.30317",
+      "id": "9dbd69e11273",
+      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+      "url": "https://huggingface.co/papers/2612.31221",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-sav…",
+      "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-mo…",
       "score": 3
     },
     {
-      "id": "ffc74594f4f2",
-      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-      "url": "https://huggingface.co/papers/2612.31328",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running R…",
+      "id": "5a9e4ccae064",
+      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+      "url": "https://huggingface.co/papers/2612.25624",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "summary": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usu…",
       "score": 2
+    },
+    {
+      "id": "f0c7822b0b63",
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "url": "https://huggingface.co/papers/2612.29448",
+      "publishedAt": "2026-12-17T18:59:58.000Z",
+      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extendi…",
+      "score": 2
+    },
+    {
+      "id": "701bac5eed19",
+      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.26994",
+      "publishedAt": "2026-12-16T17:18:49.000Z",
+      "summary": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired th…",
+      "score": 1
     },
     {
       "id": "d3824f5a7b0e",
@@ -67,14 +75,6 @@
       "url": "https://huggingface.co/papers/2612.29654",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "summary": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import…",
-      "score": 1
-    },
-    {
-      "id": "9dbd69e11273",
-      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
-      "url": "https://huggingface.co/papers/2612.31221",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-mo…",
       "score": 1
     },
     {
@@ -86,23 +86,23 @@
       "score": 1
     },
     {
-      "id": "f0c7822b0b63",
-      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-      "url": "https://huggingface.co/papers/2612.29448",
-      "publishedAt": "2026-12-17T18:59:58.000Z",
-      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extendi…",
-      "score": 1
+      "id": "b49678049991",
+      "title": "Waifu2D: We Animate Illustrations For You",
+      "url": "https://huggingface.co/papers/2612.20310",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "summary": "In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the…",
+      "score": 0
     },
     {
-      "id": "a89d1ed96414",
-      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
-      "url": "https://huggingface.co/papers/2612.04365",
+      "id": "4d7d8e39f533",
+      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+      "url": "https://huggingface.co/papers/2612.30218",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-ho…",
-      "score": 1
+      "summary": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any enviro…",
+      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-21T21:51:50.889Z",
+  "fetchedAt": "2026-12-22T03:00:21.295Z",
   "stale": false,
   "error": null
 }
