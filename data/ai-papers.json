@@ -14,12 +14,20 @@
       "score": 16
     },
     {
-      "id": "8bf067245633",
-      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
-      "url": "https://huggingface.co/papers/2612.37516",
+      "id": "73462577bb0c",
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "url": "https://huggingface.co/papers/2612.36623",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative…",
+      "summary": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? …",
       "score": 9
+    },
+    {
+      "id": "208c3f72fff1",
+      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+      "url": "https://huggingface.co/papers/2612.23584",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "summary": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more clos…",
+      "score": 4
     },
     {
       "id": "41acb75c9e8f",
@@ -30,12 +38,20 @@
       "score": 4
     },
     {
-      "id": "e0fc22439427",
-      "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
-      "url": "https://huggingface.co/papers/2612.37715",
+      "id": "add65b0fcfc0",
+      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+      "url": "https://huggingface.co/papers/2612.37736",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory…",
-      "score": 4
+      "summary": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination …",
+      "score": 3
+    },
+    {
+      "id": "9fd82726af07",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "url": "https://huggingface.co/papers/2612.35528",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those…",
+      "score": 2
     },
     {
       "id": "28b8b737acdc",
@@ -46,19 +62,19 @@
       "score": 2
     },
     {
-      "id": "add65b0fcfc0",
-      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
-      "url": "https://huggingface.co/papers/2612.37736",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination …",
-      "score": 2
-    },
-    {
       "id": "de781de8fa16",
       "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
       "url": "https://huggingface.co/papers/2612.18237",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "summary": "Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-s…",
+      "score": 1
+    },
+    {
+      "id": "16fdbd776268",
+      "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
+      "url": "https://huggingface.co/papers/2612.25545",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data…",
       "score": 1
     },
     {
@@ -78,31 +94,15 @@
       "score": 1
     },
     {
-      "id": "73462577bb0c",
-      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-      "url": "https://huggingface.co/papers/2612.36623",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? …",
-      "score": 1
-    },
-    {
-      "id": "87c503391835",
-      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
-      "url": "https://huggingface.co/papers/2612.30107",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect …",
-      "score": 1
-    },
-    {
-      "id": "16fdbd776268",
-      "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
-      "url": "https://huggingface.co/papers/2612.25545",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data…",
+      "id": "f0f237b52e0c",
+      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+      "url": "https://huggingface.co/papers/2612.32866",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "summary": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, s…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-23T16:36:58.711Z",
+  "fetchedAt": "2026-12-23T21:35:59.305Z",
   "stale": false,
   "error": null
 }
