@@ -6,44 +6,12 @@
   "category": "ai",
   "items": [
     {
-      "id": "6909d5d95b9f",
-      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-      "url": "https://huggingface.co/papers/2612.35410",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard su…",
-      "score": 24
-    },
-    {
-      "id": "d71887ddc6db",
-      "title": "VOVR: Effective Vision-Only Video Restoration",
-      "url": "https://huggingface.co/papers/2612.37737",
+      "id": "72353a675fdd",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "url": "https://huggingface.co/papers/2612.37522",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image …",
-      "score": 17
-    },
-    {
-      "id": "10fdbb9b7a0a",
-      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
-      "url": "https://huggingface.co/papers/2612.36271",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), whic…",
-      "score": 13
-    },
-    {
-      "id": "da6a687f8a7d",
-      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-      "url": "https://huggingface.co/papers/2612.31345",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the rec…",
-      "score": 12
-    },
-    {
-      "id": "b4ebbb16e0bb",
-      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
-      "url": "https://huggingface.co/papers/2612.36757",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired…",
-      "score": 9
+      "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can re…",
+      "score": 16
     },
     {
       "id": "8bf067245633",
@@ -51,58 +19,90 @@
       "url": "https://huggingface.co/papers/2612.37516",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "summary": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative…",
-      "score": 6
+      "score": 9
     },
     {
-      "id": "ddb8cb1cec3d",
-      "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
-      "url": "https://huggingface.co/papers/2612.36561",
+      "id": "41acb75c9e8f",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "url": "https://huggingface.co/papers/2612.37697",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outco…",
+      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and …",
       "score": 4
     },
     {
-      "id": "6ae1e085daeb",
-      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
-      "url": "https://huggingface.co/papers/2612.37754",
+      "id": "e0fc22439427",
+      "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+      "url": "https://huggingface.co/papers/2612.37715",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently c…",
+      "summary": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory…",
       "score": 4
     },
     {
-      "id": "22341de3d685",
-      "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
-      "url": "https://huggingface.co/papers/2612.36354",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that…",
+      "id": "28b8b737acdc",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "url": "https://huggingface.co/papers/2612.29375",
+      "publishedAt": "2026-12-17T18:47:30.000Z",
+      "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditio…",
       "score": 2
     },
     {
-      "id": "e47d6bdc36d4",
-      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
-      "url": "https://huggingface.co/papers/2612.34425",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-t…",
-      "score": 1
-    },
-    {
-      "id": "f15cb82b7ea7",
-      "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
-      "url": "https://huggingface.co/papers/2612.37373",
+      "id": "add65b0fcfc0",
+      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+      "url": "https://huggingface.co/papers/2612.37736",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Specialized video agents tell multi-shot stories through structured production workflows, and general-purpose agent har…",
+      "summary": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination …",
+      "score": 2
+    },
+    {
+      "id": "de781de8fa16",
+      "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
+      "url": "https://huggingface.co/papers/2612.18237",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-s…",
       "score": 1
     },
     {
-      "id": "fa07a494ccd2",
-      "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
-      "url": "https://huggingface.co/papers/2612.30616",
+      "id": "47c066e866c4",
+      "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient",
+      "url": "https://huggingface.co/papers/2612.36984",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "NeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons …",
+      "score": 1
+    },
+    {
+      "id": "62d005875d47",
+      "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
+      "url": "https://huggingface.co/papers/2612.34680",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judg…",
+      "score": 1
+    },
+    {
+      "id": "73462577bb0c",
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "url": "https://huggingface.co/papers/2612.36623",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? …",
+      "score": 1
+    },
+    {
+      "id": "87c503391835",
+      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+      "url": "https://huggingface.co/papers/2612.30107",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using tex…",
+      "summary": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect …",
+      "score": 1
+    },
+    {
+      "id": "16fdbd776268",
+      "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
+      "url": "https://huggingface.co/papers/2612.25545",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-23T09:09:03.995Z",
+  "fetchedAt": "2026-12-23T16:36:58.711Z",
   "stale": false,
   "error": null
 }

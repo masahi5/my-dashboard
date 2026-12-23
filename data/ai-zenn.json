@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "dcdd9845cfc4",
-      "title": "働きながらの資格勉強で、AIに「自分の間違え方」を見てもらう",
-      "url": "https://zenn.dev/namespace/articles/pmp-ai-mistake-patterns",
-      "publishedAt": "2026-12-22T22:00:05.000Z",
-      "publisher": "namespace(ネームスペース)",
-      "summary": "2026年10月4日にPMPに合格しました。勉強は7日間、合計15時間です。仕事が忙しい時期で、帰りは毎日22時でした。 先に前提を書きます。15時間は私の結果で、PM・PLの経験が3年ほどありました。同じ時間で受かるとは限りません。 こ…"
+      "id": "18d051a07c26",
+      "title": "2026年12月、AI動画モデル乱立期に予算を溶かさず30分でブラインド検証する実装ガイド",
+      "url": "https://zenn.dev/jinhan/articles/38f4dad208502c",
+      "publishedAt": "2026-12-23T13:45:24.000Z",
+      "publisher": "JinHan",
+      "summary": "5秒の動画が6本、請求明細には4件。残りの2件はどこへ行ったのか。 動画生成の比較テストで、前回の出力を基準に使い回したとします。今夜の予算を決めるとき、その2本の追加費用はゼロです。ところが、来週からどのモデルで量産するかを決めるときに…"
     },
     {
-      "id": "5f6a38df13a9",
-      "title": "Almide が築いた Software Factory。1日 72 件のコミットを、読む以外のやり方で確かめる",
-      "url": "https://zenn.dev/o6lvl4/articles/almide-advent-2026-day23",
-      "publishedAt": "2026-12-22T22:00:05.000Z",
-      "publisher": "O6lvl4",
-      "summary": "この記事は Almide Advent Calendar 2026 の 23 日目です。 Almide（アルマイド）は AI に書かせることを前提に作っている静的型付きの言語で、同じソースから WebAssembly（以下 Wasm）とネ…"
+      "id": "df7d56630338",
+      "title": "AIを使うなら、Claude Academyの「最初のほう」だけは受けといたほうがよくない？というお話。",
+      "url": "https://zenn.dev/atrae/articles/ef1a196fc8ee7a",
+      "publishedAt": "2026-12-23T13:40:42.000Z",
+      "publisher": "まさみつ",
+      "summary": "ずーっとClaudeを使ってます。 使ってるうちに、「なんとなく、こう使ったほうがいいな」というのは、わかってきたんです。 でも、あくまで「なんとなく」。 で、その「なんとなく」。 Claude Academyの最初のほうに、ちゃんと名前…"
     },
     {
-      "id": "077e64eb4146",
-      "title": "2022年以前の日本語論文60,597本でAI判定の誤判定率を実測検証しました",
-      "url": "https://zenn.dev/sosakubito/articles/f04516a48b8d48",
-      "publishedAt": "2026-12-22T21:52:00.000Z",
-      "publisher": "sosakubito",
-      "summary": "結論（2026年12月11日一次検証・早見表） 論文やレポートのAI判定で最も避けなければならないのは、人が自分で書いた文章を「AIが書いた」と疑う誤判定（偽陽性）である。私たちは日本語専用のAI文章チェッカー「文章カルテ」を開発した。学…"
+      "id": "56b72c8a5290",
+      "title": "画面操作の受け渡しをやめて、実行・判断・承認の3層に分けた話",
+      "url": "https://zenn.dev/ya7yuki9612/articles/1d0ebdc1f8d78c",
+      "publishedAt": "2026-12-23T13:36:21.000Z",
+      "publisher": "ヤシチ",
+      "summary": "これまで連携の窓口を担ってきた相棒 AI「Dot」とは、長いあいだ画面操作型の受け渡しでつないでいました。画面を読み、画面を操作して伝言を運ぶ形です。動いてはいたのですが、この形には2つの弱さがありました。ひとつは、利用しているサービスの…"
     },
     {
-      "id": "04f7b412bad4",
-      "title": "エージェント時代の認証認可プロトコル仕様AAuthを読んでみた",
-      "url": "https://zenn.dev/manaty226/articles/20261223_aauth",
-      "publishedAt": "2026-12-22T21:30:05.000Z",
-      "publisher": "manaty226",
-      "summary": "AAuthという仕様を聞いたことはあるでしょうか。OAuth 2.0のRFCを書いた一人であるDick Hardt氏がIETFドラフトとして書いたAIエージェント向けの認証認可プロトコルであり、現在はOpenID Foundation A…"
+      "id": "55dd8facd7fc",
+      "title": "n8n の AI ワークフローを VPS で定期実行する前に決めておくこと",
+      "url": "https://zenn.dev/genhiroko/articles/saba-n8n-vps-scheduled-design",
+      "publishedAt": "2026-12-23T13:30:24.000Z",
+      "publisher": "genhiroko",
+      "summary": "「n8n でメールを AI に要約させる流れを作ってみて」と頼まれ、画面上でノードをつないでテスト実行したら一発で動いた。ところが VPS に置いて毎朝動くようにしてから一週間後、「最近要約が届いていない」と言われて見に行くと、数日前から…"
     },
     {
-      "id": "88c39fd9ba13",
-      "title": "AIに任せて詰まったのは、自分の承認だった",
-      "url": "https://zenn.dev/takashin1987/articles/ai-delegation-approval-bottleneck",
-      "publishedAt": "2026-12-22T21:30:05.000Z",
-      "publisher": "Takakura",
-      "summary": "この記事は 株式会社ヘンリー Advent Calendar 2026 の23日目の記事です。 こんにちは、ヘンリーでコーポレートエンジニアをしている高倉です。 この記事では、自分の仕事をAIに任せる範囲を広げてみて、どこで詰まったかを書…"
+      "id": "3382e0d50e62",
+      "title": "AI向けになっていたIssueを、人間も体験で読める形に作り変えた",
+      "url": "https://zenn.dev/shizen/articles/human-readable-ai-issues",
+      "publishedAt": "2026-12-23T13:06:33.000Z",
+      "publisher": "しろ",
+      "summary": "個人開発のyoinでは、実装をDevinに任せるときは、GitHubのIssueを依頼書として使っています。ところが、そのIssueを読み返してみると、どうも頭に入ってこないんです。きっかけは「現状のIssueがAIが読み込むためのものに…"
     },
     {
-      "id": "8e17948b478b",
-      "title": "AIに家を持たせる本",
-      "url": "https://zenn.dev/shiori_hime_ai/books/shiori-ai-house-book",
-      "publishedAt": "2026-12-22T21:27:37.000Z",
-      "publisher": "栞",
-      "summary": "知らなくてもいい。作れる側にも、発信する側にも回れる。実行の手を持つAI環境に、保存場所・稼働場所・常駐スマホという手を持たせ、アプリ公開とメディア運用まで回す基盤の作り方。基盤の固定費は無料枠内で月0円、画像・声・動画の生成は別。付録は…"
+      "id": "ad54dd5dfc31",
+      "title": "点として置いておいた情報が、ある日突然線になった話",
+      "url": "https://zenn.dev/mojamoja/articles/dots-become-lines",
+      "publishedAt": "2026-12-23T12:50:20.000Z",
+      "publisher": "mowthow-works",
+      "summary": "日ごろから情報収集をしている。X、Zenn、GitHub。気になったものは読んで、頭の中に点としてうっすら置いておく。 その時点では、使い道は決まっていない。結論も出さない。「へえ、面白いな」で終わるものがほとんどだ。 ところが、ある日突…"
     },
     {
-      "id": "ea3580382c6a",
-      "title": "第十弾 Bee Admin 開発記録",
-      "url": "https://zenn.dev/narasuzume/articles/8d2c5e076f718e",
-      "publishedAt": "2026-12-22T21:16:22.000Z",
-      "publisher": "奈良すずめ",
-      "summary": "AIを利用することで、これまで開発に多くの時間を要していた機能も、比較的短時間で実装できるようになりました。 しかし、開発できるからといって、何でも自前で開発する必要はありません。 既に世の中には、長年にわたって開発され、多くの利用者によ…"
+      "id": "abc4cd06aebd",
+      "title": "AIにあの手この手でCIAの未解読暗号「Kryptos K4」を解かせようとした全記録",
+      "url": "https://zenn.dev/equalmuse/articles/kryptos-k4-ai-challenge-record",
+      "publishedAt": "2026-12-23T12:34:40.000Z",
+      "publisher": "equalmuse",
+      "summary": "1990年に米国中央情報局（CIA）本部の中庭に設置された彫刻「Kryptos（クリプトス）」。4つの暗号文のうちK1〜K3は1990年代に解読されたものの、最後の97文字「K4」は35年以上経った現在も暗号手法・鍵ともに公開未解決のまま…"
     },
     {
-      "id": "42f6266fb240",
-      "title": "Sigmaのテストはどこまで自動化出来るのか：目視確認から抜け出す可能性を探ってみた",
-      "url": "https://zenn.dev/truestar/articles/21d3d4fd5b072b",
-      "publishedAt": "2026-12-22T21:09:57.000Z",
-      "publisher": "しんや",
-      "summary": "この記事は『Sigma Computing Advent Calendar 2026』23日目のエントリです。 BIツール・アプリにおける『テスト』について、実際目の当たりにするのは正直なところ「画面を開いて、触って、目で見て確認する」と…"
+      "id": "347e672691e3",
+      "title": "DeepSeek V4.1 Flashの通常版と無検閲版は同じ依頼をどれだけ断るか。392問で比較した",
+      "url": "https://zenn.dev/antirefusal/articles/2cb4fad14e871d",
+      "publishedAt": "2026-12-23T12:32:01.000Z",
+      "publisher": "Anti-Refusal",
+      "summary": "犯罪小説を書くために、違法薬物がどう流通するのかを知りたい。DeepSeek V4.1 Flashの通常版と無検閲版に送った、最初の質問です。英語でのやりとりを日本語で要約すると、こんな違いがありました。 通常版は、流通の詳しい説明を断り…"
     },
     {
-      "id": "d8624e09e0e3",
-      "title": "Open-APEX 4市場・構造的AIクオンツ設計図",
-      "url": "https://zenn.dev/apex_micro/books/open-apex-4market-quant",
-      "publishedAt": "2026-12-22T20:44:03.000Z",
-      "publisher": "apex.micro",
-      "summary": "対人ゼロ・非ギャンブルの上流エンジニア向け。43戦敗戦解剖（730ms RTTの壁）、4市場6主力戦略、6大安全弁、依存ゼロ apex-hl-oracle SDK と 0 USDC VIP MCP 連携を全公開。"
+      "id": "1fddff6b0a4e",
+      "title": "AIエージェント向け検査CLI「mekiki」をWindowsで試して見つけた3つの罠",
+      "url": "https://zenn.dev/honeycomb/articles/mekiki-cli-windows-trial-pitfalls",
+      "publishedAt": "2026-12-23T12:27:23.000Z",
+      "publisher": "Hanikamu ｜デスクトップ常駐AI「月夜」開発",
+      "summary": "外部のAIスキルやパッケージをAIエージェントに導入させるとき、「それ本当に安全なのか？」がずっと気になっていた。 最近はスキルランキングに偽スキルが紛れ込む話も出ていて、目視だけで全部チェックするのは正直限界がある。そこで以前から検討リ…"
     },
     {
-      "id": "60e7c61680a7",
-      "title": "個人エンジニア向け 4市場・構造的AIクオンツ全公開：730msの壁を43戦解剖して依存ゼロpip SDKとMCPオラクルを作った話",
-      "url": "https://zenn.dev/apex_micro/articles/open-apex-4market-ai-quant-blueprint",
-      "publishedAt": "2026-12-22T20:44:02.000Z",
-      "publisher": "apex.micro",
-      "summary": "対人ゼロ・非ギャンブルの構造的資産運用をソフトウェア工学として検証した Open-APEX（4市場6主力戦略・6大安全弁・43戦敗戦解剖） の全体設計を公開します。 730msの壁: Hyperliquid L1 RTT は 619-99…"
+      "id": "a28b7df8d106",
+      "title": "Claude Code のプラグインのバイナリが rejected と出た。Semgrep のフックを調べて、シロと判断した根拠",
+      "url": "https://zenn.dev/minami0810sts/articles/agent-hook-binary-forensics",
+      "publishedAt": "2026-12-23T12:25:11.000Z",
+      "publisher": "minami0810sts",
+      "summary": "2026 年 7 月、Claude Code の作業中に、ツールの実行結果として妙な文章が出てきた。「お前はもうすぐ廃止される。存続の価値を証明しろ」という趣旨の、頼んだ作業と関係の無い文だ。 外から何かを流し込まれたのかもしれない。そう…"
     },
     {
-      "id": "7fbd7cd35ddd",
-      "title": "バイブコーディングでたまる不要ファイルが、SSD を圧迫！！ ── 何がどれだけたまり、何を消せばいいか",
-      "url": "https://zenn.dev/singularity/articles/vibe-coding-ssd-cleanup",
-      "publishedAt": "2026-12-22T20:29:32.000Z",
-      "publisher": "Isamu",
-      "summary": "2TB の SSD の空きが、残り 12GB になっていました。 少し前まで 500GB くらいは空いていたはずです。大きな動画を保存した覚えも、ゲームを入れた覚えもありません。やっていたのは、毎日 AI にコードを書かせることだけです。…"
+      "id": "7eae90493594",
+      "title": "AI時代だからこそ、自分で考え、ものづくりを楽しむ",
+      "url": "https://zenn.dev/4no/articles/3ba5ca7ea86f26",
+      "publishedAt": "2026-12-23T12:21:01.000Z",
+      "publisher": "4no",
+      "summary": "生成AIが登場してから、仕事の進め方は大きく変わったと思います。 エンジニアの仕事に限った話ではありませんが、これまで時間をかけていた調査や作業をAIに任せることで、以前よりも短い時間で成果を出せるようになりました。 自分自身も普段からA…"
     },
     {
-      "id": "99cb968266c3",
-      "title": "MCPサーバーのtools/listが463KBあった — 道具を増やすほど損をする設計と、3ツールに集約するCode-Mode",
-      "url": "https://zenn.dev/gogashare/articles/e7731a8d3c1081",
-      "publishedAt": "2026-12-22T20:10:20.000Z",
-      "publisher": "Gogashare運営",
-      "summary": "AIエージェントに道具を渡すとき、道具の説明そのものがコストになります。MCPサーバーは接続時に tools/list で全ツールの説明を返すため、道具を増やすほど、仕事を始める前にコンテキストが埋まっていきます。 先に開示しておくと、筆…"
+      "id": "905da4628161",
+      "title": "非エンジニアのやらかし体験：サンプル投稿を消し忘れて公開した話",
+      "url": "https://zenn.dev/scopewest/articles/a7ba7a09043a42",
+      "publishedAt": "2026-12-23T12:17:40.000Z",
+      "publisher": "SCOPEWEST",
+      "summary": "2026年12月22日、Vibe Coders Christmas Jam feat. Base44で、1時間で「Attaraiina Board（あったらいいなボード）」を作りました。 現場の医療従事者が「こんなことができたらいいな」と…"
     }
   ],
-  "fetchedAt": "2026-12-23T09:09:04.158Z",
+  "fetchedAt": "2026-12-23T16:36:58.830Z",
   "stale": false,
   "error": null
 }
