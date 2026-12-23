@@ -6,20 +6,12 @@
   "category": "ai",
   "items": [
     {
-      "id": "ba87149febea",
-      "title": "Intellect-4",
-      "url": "https://huggingface.co/papers/2612.35428",
+      "id": "87d5113829cc",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "url": "https://huggingface.co/papers/2612.35527",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, …",
-      "score": 23
-    },
-    {
-      "id": "6d93195890d4",
-      "title": "Large language models tailor political information to users' stated and inferred beliefs",
-      "url": "https://huggingface.co/papers/2612.29217",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We eva…",
-      "score": 5
+      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintainin…",
+      "score": 10
     },
     {
       "id": "3b54e1cdaf7c",
@@ -27,15 +19,47 @@
       "url": "https://huggingface.co/papers/2612.35377",
       "publishedAt": "2026-11-07T00:00:00.000Z",
       "summary": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral ass…",
-      "score": 4
+      "score": 5
     },
     {
-      "id": "847fa4aa05a7",
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "url": "https://huggingface.co/papers/2612.35519",
+      "id": "da1c781c4c20",
+      "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
+      "url": "https://huggingface.co/papers/2612.31846",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "summary": "Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is …",
+      "score": 2
+    },
+    {
+      "id": "41fe9de8ea1d",
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "url": "https://huggingface.co/papers/2612.35476",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although pr…",
-      "score": 3
+      "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when f…",
+      "score": 1
+    },
+    {
+      "id": "18027ebe424f",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, …",
+      "score": 1
+    },
+    {
+      "id": "e1428950f85c",
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "url": "https://huggingface.co/papers/2612.30173",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from fai…",
+      "score": 1
+    },
+    {
+      "id": "af7835656e41",
+      "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
+      "url": "https://huggingface.co/papers/2612.34022",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely …",
+      "score": 1
     },
     {
       "id": "ce9dde4457f1",
@@ -54,28 +78,12 @@
       "score": 1
     },
     {
-      "id": "da1c781c4c20",
-      "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
-      "url": "https://huggingface.co/papers/2612.31846",
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "summary": "Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is …",
-      "score": 1
-    },
-    {
-      "id": "0eaab57ce955",
-      "title": "ITDRBench: An Agent in a China Shop",
-      "url": "https://huggingface.co/papers/2612.18871",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keepin…",
-      "score": 1
-    },
-    {
-      "id": "4049bb88ba83",
-      "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
-      "url": "https://huggingface.co/papers/2612.24815",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with loo…",
-      "score": 1
+      "id": "ba2fff4183c3",
+      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+      "url": "https://huggingface.co/papers/2612.29884",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch c…",
+      "score": 0
     },
     {
       "id": "3fe54574a4d9",
@@ -92,17 +100,9 @@
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "summary": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture…",
       "score": 0
-    },
-    {
-      "id": "e28d3e722f09",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "url": "https://huggingface.co/papers/2612.33998",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expande…",
-      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-22T22:20:12.587Z",
+  "fetchedAt": "2026-12-23T02:42:47.050Z",
   "stale": false,
   "error": null
 }
