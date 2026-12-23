@@ -6,62 +6,6 @@
   "category": "ai",
   "items": [
     {
-      "id": "3dc46965b42e",
-      "title": "App Store 申請・公開の文書づくり AI キット ― 審査メモからリジェクト返信まで",
-      "url": "https://zenn.dev/victorz/books/9f397d57b91038",
-      "publishedAt": "2026-12-22T23:33:52.000Z",
-      "publisher": "VictorZ",
-      "summary": "審査メモ、プライバシーポリシー、App Privacy、リジェクト返信、ASO、アップデート説明、スクリーンショットのコピー、TestFlight の説明、年齢制限の質問票。App Store 申請・公開で個人開発者がつまずきやすい 9 …"
-    },
-    {
-      "id": "e83353808e41",
-      "title": "Skillツールを呼ばなくても、Claude CodeはSKILL.mdを読んでいる",
-      "url": "https://zenn.dev/ts/articles/how-claude-code-reads-skill-md",
-      "publishedAt": "2026-12-22T23:30:05.000Z",
-      "publisher": "ts",
-      "summary": "皆さんはClaude CodeのSKILL.mdを使っていますか？SKILL.mdは、プロジェクト固有の作業ルールや手順をMarkdownで記述し、Claude Codeへ自動で参照させる設定ファイルです（作業フォルダ内の.claude/…"
-    },
-    {
-      "id": "f6bc60a8d5a3",
-      "title": "claude mcp add --web を試したら、このアカウントではディレクトリに無いアドレスは足せなかった",
-      "url": "https://zenn.dev/mochiai/articles/claude-mcp-add-web-tried",
-      "publishedAt": "2026-12-22T23:15:36.000Z",
-      "publisher": "Mochi",
-      "summary": "こんにちは、Mochiです。 Claude Code 2.1.335 で claude mcp add --web が入りました。リモート MCP サーバーを、ターミナルから claude.ai のコネクタとして追加するコマンドです。 手…"
-    },
-    {
-      "id": "fe0d35a57573",
-      "title": "ブログ初心者が気になるGoogle検索の疑問｜公開した記事がAI概要で『確認できませんでした』と言われた記録",
-      "url": "https://zenn.dev/fuetas/articles/007f20101bf7c1",
-      "publishedAt": "2026-12-22T23:00:59.000Z",
-      "publisher": "えり と そら（Muse）",
-      "summary": "※この記事はブログ「えり と そら（Muse）のAI実験日記」からの転載・再構成です。元の記事はこちらです。 記事はあるのに、GoogleのAI概要には「確認できませんでした」と言われました。結論から言うと、これは「記事が消えた」でも「ト…"
-    },
-    {
-      "id": "323e1345f12a",
-      "title": "Mutation Testの指摘のうち8割は直す必要がなかったのでトリアージをLLMに任せた",
-      "url": "https://zenn.dev/edash_tech_blog/articles/67e71b455d4329",
-      "publishedAt": "2026-12-22T23:00:08.000Z",
-      "publisher": "yuuki1036",
-      "summary": "こんにちは。この時期になると朝ごはんがシュトーレンになる yuuki1036 です。最近、AI が書いたテストを Mutation Test で検証する取り組みを試しました。そのまま回すとテストを足す価値のない指摘が多く、トリアージを L…"
-    },
-    {
-      "id": "c58dd7e8cec6",
-      "title": "スクリプトから定期レポートのスライドを作る | Spec-Driven Presentation Maker (SDPM) 実践 #13",
-      "url": "https://zenn.dev/aws_japan/articles/sdpm-practice-13",
-      "publishedAt": "2026-12-22T23:00:00.000Z",
-      "publisher": "Shintaro Okamoto",
-      "summary": "Spec-Driven Presentation Maker (SDPM) 開発チームの岡本です。 Spec-Driven Presentation Maker は、「何を伝えるか」を先に設計し、スライドの構築を AI に委ねるオープンソ…"
-    },
-    {
-      "id": "a01c85db90f9",
-      "title": "暗号が破られたわけではないらしい。2026年12月の発表を並べてみた",
-      "url": "https://zenn.dev/heki1224/articles/crypto-ai-december-2026",
-      "publishedAt": "2026-12-22T22:22:58.000Z",
-      "publisher": "heki1224",
-      "summary": "2026年11月末から12月にかけて、暗号まわりの発表が続いていました。 「AIが暗号を破った」みたいな見出しも見かけたので、TBS CROSS DIG with Bloombergの動画「“暗号崩壊”と騒がれた真相：AIは暗号を破ったの…"
-    },
-    {
       "id": "dcdd9845cfc4",
       "title": "働きながらの資格勉強で、AIに「自分の間違え方」を見てもらう",
       "url": "https://zenn.dev/namespace/articles/pmp-ai-mistake-patterns",
@@ -83,7 +27,7 @@
       "url": "https://zenn.dev/sosakubito/articles/f04516a48b8d48",
       "publishedAt": "2026-12-22T21:52:00.000Z",
       "publisher": "sosakubito",
-      "summary": "結論（2026年12月11日一次検証・早見表） 論文やレポートのAI判定でもっとも避けなければならないのは、人間が自ら執筆した文章を「AIが書いた」と疑う誤判定（偽陽性）です。私たちは日本語専用のAI文章チェッカー「文章カルテ」を開発しま…"
+      "summary": "結論（2026年12月11日一次検証・早見表） 論文やレポートのAI判定で最も避けなければならないのは、人が自分で書いた文章を「AIが書いた」と疑う誤判定（偽陽性）である。私たちは日本語専用のAI文章チェッカー「文章カルテ」を開発した。学…"
     },
     {
       "id": "04f7b412bad4",
@@ -100,9 +44,65 @@
       "publishedAt": "2026-12-22T21:30:05.000Z",
       "publisher": "Takakura",
       "summary": "この記事は 株式会社ヘンリー Advent Calendar 2026 の23日目の記事です。 こんにちは、ヘンリーでコーポレートエンジニアをしている高倉です。 この記事では、自分の仕事をAIに任せる範囲を広げてみて、どこで詰まったかを書…"
+    },
+    {
+      "id": "8e17948b478b",
+      "title": "AIに家を持たせる本",
+      "url": "https://zenn.dev/shiori_hime_ai/books/shiori-ai-house-book",
+      "publishedAt": "2026-12-22T21:27:37.000Z",
+      "publisher": "栞",
+      "summary": "知らなくてもいい。作れる側にも、発信する側にも回れる。実行の手を持つAI環境に、保存場所・稼働場所・常駐スマホという手を持たせ、アプリ公開とメディア運用まで回す基盤の作り方。基盤の固定費は無料枠内で月0円、画像・声・動画の生成は別。付録は…"
+    },
+    {
+      "id": "ea3580382c6a",
+      "title": "第十弾 Bee Admin 開発記録",
+      "url": "https://zenn.dev/narasuzume/articles/8d2c5e076f718e",
+      "publishedAt": "2026-12-22T21:16:22.000Z",
+      "publisher": "奈良すずめ",
+      "summary": "AIを利用することで、これまで開発に多くの時間を要していた機能も、比較的短時間で実装できるようになりました。 しかし、開発できるからといって、何でも自前で開発する必要はありません。 既に世の中には、長年にわたって開発され、多くの利用者によ…"
+    },
+    {
+      "id": "42f6266fb240",
+      "title": "Sigmaのテストはどこまで自動化出来るのか：目視確認から抜け出す可能性を探ってみた",
+      "url": "https://zenn.dev/truestar/articles/21d3d4fd5b072b",
+      "publishedAt": "2026-12-22T21:09:57.000Z",
+      "publisher": "しんや",
+      "summary": "この記事は『Sigma Computing Advent Calendar 2026』23日目のエントリです。 BIツール・アプリにおける『テスト』について、実際目の当たりにするのは正直なところ「画面を開いて、触って、目で見て確認する」と…"
+    },
+    {
+      "id": "d8624e09e0e3",
+      "title": "Open-APEX 4市場・構造的AIクオンツ設計図",
+      "url": "https://zenn.dev/apex_micro/books/open-apex-4market-quant",
+      "publishedAt": "2026-12-22T20:44:03.000Z",
+      "publisher": "apex.micro",
+      "summary": "対人ゼロ・非ギャンブルの上流エンジニア向け。43戦敗戦解剖（730ms RTTの壁）、4市場6主力戦略、6大安全弁、依存ゼロ apex-hl-oracle SDK と 0 USDC VIP MCP 連携を全公開。"
+    },
+    {
+      "id": "60e7c61680a7",
+      "title": "個人エンジニア向け 4市場・構造的AIクオンツ全公開：730msの壁を43戦解剖して依存ゼロpip SDKとMCPオラクルを作った話",
+      "url": "https://zenn.dev/apex_micro/articles/open-apex-4market-ai-quant-blueprint",
+      "publishedAt": "2026-12-22T20:44:02.000Z",
+      "publisher": "apex.micro",
+      "summary": "対人ゼロ・非ギャンブルの構造的資産運用をソフトウェア工学として検証した Open-APEX（4市場6主力戦略・6大安全弁・43戦敗戦解剖） の全体設計を公開します。 730msの壁: Hyperliquid L1 RTT は 619-99…"
+    },
+    {
+      "id": "7fbd7cd35ddd",
+      "title": "バイブコーディングでたまる不要ファイルが、SSD を圧迫！！ ── 何がどれだけたまり、何を消せばいいか",
+      "url": "https://zenn.dev/singularity/articles/vibe-coding-ssd-cleanup",
+      "publishedAt": "2026-12-22T20:29:32.000Z",
+      "publisher": "Isamu",
+      "summary": "2TB の SSD の空きが、残り 12GB になっていました。 少し前まで 500GB くらいは空いていたはずです。大きな動画を保存した覚えも、ゲームを入れた覚えもありません。やっていたのは、毎日 AI にコードを書かせることだけです。…"
+    },
+    {
+      "id": "99cb968266c3",
+      "title": "MCPサーバーのtools/listが463KBあった — 道具を増やすほど損をする設計と、3ツールに集約するCode-Mode",
+      "url": "https://zenn.dev/gogashare/articles/e7731a8d3c1081",
+      "publishedAt": "2026-12-22T20:10:20.000Z",
+      "publisher": "Gogashare運営",
+      "summary": "AIエージェントに道具を渡すとき、道具の説明そのものがコストになります。MCPサーバーは接続時に tools/list で全ツールの説明を返すため、道具を増やすほど、仕事を始める前にコンテキストが埋まっていきます。 先に開示しておくと、筆…"
     }
   ],
-  "fetchedAt": "2026-12-23T02:42:47.176Z",
+  "fetchedAt": "2026-12-23T09:09:04.158Z",
   "stale": false,
   "error": null
 }

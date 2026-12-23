@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "87d5113829cc",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "url": "https://huggingface.co/papers/2612.35527",
+      "id": "6909d5d95b9f",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "url": "https://huggingface.co/papers/2612.35410",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintainin…",
-      "score": 10
+      "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard su…",
+      "score": 24
     },
     {
-      "id": "3b54e1cdaf7c",
-      "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
-      "url": "https://huggingface.co/papers/2612.35377",
-      "publishedAt": "2026-11-07T00:00:00.000Z",
-      "summary": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral ass…",
-      "score": 5
+      "id": "d71887ddc6db",
+      "title": "VOVR: Effective Vision-Only Video Restoration",
+      "url": "https://huggingface.co/papers/2612.37737",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image …",
+      "score": 17
     },
     {
-      "id": "da1c781c4c20",
-      "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
-      "url": "https://huggingface.co/papers/2612.31846",
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "summary": "Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is …",
+      "id": "10fdbb9b7a0a",
+      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+      "url": "https://huggingface.co/papers/2612.36271",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), whic…",
+      "score": 13
+    },
+    {
+      "id": "da6a687f8a7d",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "url": "https://huggingface.co/papers/2612.31345",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the rec…",
+      "score": 12
+    },
+    {
+      "id": "b4ebbb16e0bb",
+      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+      "url": "https://huggingface.co/papers/2612.36757",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired…",
+      "score": 9
+    },
+    {
+      "id": "8bf067245633",
+      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.37516",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative…",
+      "score": 6
+    },
+    {
+      "id": "ddb8cb1cec3d",
+      "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+      "url": "https://huggingface.co/papers/2612.36561",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outco…",
+      "score": 4
+    },
+    {
+      "id": "6ae1e085daeb",
+      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+      "url": "https://huggingface.co/papers/2612.37754",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently c…",
+      "score": 4
+    },
+    {
+      "id": "22341de3d685",
+      "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+      "url": "https://huggingface.co/papers/2612.36354",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that…",
       "score": 2
     },
     {
-      "id": "41fe9de8ea1d",
-      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-      "url": "https://huggingface.co/papers/2612.35476",
+      "id": "e47d6bdc36d4",
+      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+      "url": "https://huggingface.co/papers/2612.34425",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when f…",
+      "summary": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-t…",
       "score": 1
     },
     {
-      "id": "18027ebe424f",
-      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-      "url": "https://huggingface.co/papers/2612.35514",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, …",
+      "id": "f15cb82b7ea7",
+      "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
+      "url": "https://huggingface.co/papers/2612.37373",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Specialized video agents tell multi-shot stories through structured production workflows, and general-purpose agent har…",
       "score": 1
     },
     {
-      "id": "e1428950f85c",
-      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-      "url": "https://huggingface.co/papers/2612.30173",
+      "id": "fa07a494ccd2",
+      "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+      "url": "https://huggingface.co/papers/2612.30616",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from fai…",
-      "score": 1
-    },
-    {
-      "id": "af7835656e41",
-      "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
-      "url": "https://huggingface.co/papers/2612.34022",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely …",
-      "score": 1
-    },
-    {
-      "id": "ce9dde4457f1",
-      "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
-      "url": "https://huggingface.co/papers/2612.32299",
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "summary": "Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now dist…",
-      "score": 1
-    },
-    {
-      "id": "f0824afce26b",
-      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
-      "url": "https://huggingface.co/papers/2612.31683",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "If two theorems have similar representations in Lean, do their English descriptions also have similar representations? …",
-      "score": 1
-    },
-    {
-      "id": "ba2fff4183c3",
-      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
-      "url": "https://huggingface.co/papers/2612.29884",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch c…",
-      "score": 0
-    },
-    {
-      "id": "3fe54574a4d9",
-      "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
-      "url": "https://huggingface.co/papers/2612.34617",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundane…",
-      "score": 0
-    },
-    {
-      "id": "6c2d2df1ebf4",
-      "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
-      "url": "https://huggingface.co/papers/2612.31735",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture…",
+      "summary": "We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using tex…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-23T02:42:47.050Z",
+  "fetchedAt": "2026-12-23T09:09:03.995Z",
   "stale": false,
   "error": null
 }
