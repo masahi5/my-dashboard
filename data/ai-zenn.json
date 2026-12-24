@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "544abe84d5be",
-      "title": "Amazonが門を開けた招待制ベータのAIエージェントInstinctを試した",
-      "url": "https://zenn.dev/tokusan/articles/instinct-ai-agent",
-      "publishedAt": "2026-12-23T11:39:47.000Z",
+      "id": "2b5ca096f2fb",
+      "title": "Z-Image Pro Studio: 二つの心臓を1つのワークフローへ (Base x Turbo Cross-World)",
+      "url": "https://zenn.dev/kamaprostudio/articles/zimage-v3-two-hearts-guide",
+      "publishedAt": "2026-12-24T00:39:49.000Z",
+      "publisher": "Kama Pro Studio",
+      "summary": "Base学習のLoRAをZ-Image Turboに載せたのに、思ったように画風が変わらなくて戸惑ったことはありませんか。私たちも同じ現象に出くわし、実際に条件をそろえて計測しました。Base用・Turbo用・GGUF用とファイルを分ける…"
+    },
+    {
+      "id": "f9629a76a7cc",
+      "title": "AndroidエンジニアがMuseでサービスを公開しクラウドの理解が深まった話",
+      "url": "https://zenn.dev/tokusan/articles/android-cloud-muse",
+      "publishedAt": "2026-12-24T00:28:09.000Z",
       "publisher": "osushi",
-      "summary": "今朝、ITmediaの記事でInstinctを知りました。Amazonが12月21日に外部のパーソナルエージェントInstinctとの連携を発表した、という内容です。米国向けの商品提案の連携で、購入はAmazon側で行います。日本ではIn…"
+      "summary": "私はAndroidエンジニアです。サーバ側のことは正直よく知りませんでした。S3がファイルサーバみたいなものなのは知ってたし、Lambdaという名前も聞いたことはある。でも、実際に何をどう組み合わせるのかは「誰かがやってるもの」で止まって…"
     },
     {
-      "id": "1801c6fe24c1",
-      "title": "The Bitter Lessonを2026年に読む：トークンを節約するより、投入するほど強くなる仕組みを作る",
-      "url": "https://zenn.dev/heki1224/articles/bitter-lesson-token-self-sufficiency",
-      "publishedAt": "2026-12-23T11:16:40.000Z",
-      "publisher": "heki1224",
-      "summary": "Rich Suttonの「The Bitter Lesson」を読み直していました。2019年の短いエッセイです。 主張はシンプルで、人間の知識をシステムに埋め込む方法は短期的には効くけれど、長期的には計算をスケールさせる汎用的な方法に負…"
+      "id": "74615a65a296",
+      "title": "AWS・Databricks・Google Cloudの業務コンテキスト層を比較した",
+      "url": "https://zenn.dev/ts/articles/business-context-layers-compared",
+      "publishedAt": "2026-12-24T00:18:14.000Z",
+      "publisher": "ts",
+      "summary": "AIエージェントを実務へ組み込む際、社内の用語定義・指標計算ルール・業務制約をどう正確に伝えるかが課題になります。この業務知識を構造化して渡す基盤が「業務コンテキスト層」です。 2026年12月、AWS・Databricks・Google…"
     },
     {
-      "id": "2e6f383b2da8",
-      "title": "PCとスマホのAIを「Googleドキュメント1枚」で繋ぐ。API代0円の個人共有脳エコシステム設計図",
-      "url": "https://zenn.dev/quiet_ops_lab/articles/c464ffdf261671",
-      "publishedAt": "2026-12-23T11:07:41.000Z",
-      "publisher": "個人自動化ラボ",
-      "summary": "最近、PC側のAIコーディングツールとスマホ側のGeminiを両方使うようになりました。 めちゃくちゃ便利なのですが、すぐにある壁にぶつかりました。 「PCで延々と詰めた前提や今の論点を、外出先のスマホAIが1ミリも知らない」問題です。 …"
+      "id": "43a2f4525407",
+      "title": "その「はい」、同意じゃありません — 音声AIが相づちと同意を間違える話",
+      "url": "https://zenn.dev/coresmithlab/articles/823fea68117155",
+      "publishedAt": "2026-12-24T00:16:57.000Z",
+      "publisher": "Core-Smith（音声基盤の鍛冶屋）",
+      "summary": "Core-Smith（音声基盤の鍛冶屋）です。作る側の話として状態はモデルに持たせないを書きました。今回は、日本語の音声AIにとって最も重要な言葉の話です。 「はい」です。 すべて一般論です。特定の企業や製品の内部情報は含みません。投稿は…"
     },
     {
-      "id": "ad200e23844e",
-      "title": "AIが書いたPython・GASを本番前に0.3msで診断＆伏せ字化する静的チェッカー【外部送信ゼロ】",
-      "url": "https://zenn.dev/ochioyoutube/articles/485d1c5c3ba0c4",
-      "publishedAt": "2026-12-23T11:03:48.000Z",
-      "publisher": "AI Auto Lab｜月額0円の業務自動化＆AIツール",
-      "summary": "ChatGPT・Claude・Gemini で Google Apps Script（GAS）や Python の自動化スクリプトを書かせるのは速い一方、本番投入前や「エラーが出たので別のAIに貼って直してもらう」段階で次の2つの事故がよ…"
+      "id": "f9235bc65f57",
+      "title": "Cortex Agent の色々なアーキテクチャを試してみた (Cortex Sense / Business Ontology 含む)",
+      "url": "https://zenn.dev/snowflakejp/articles/988897432ce3c3",
+      "publishedAt": "2026-12-24T00:16:52.000Z",
+      "publisher": "keishima",
+      "summary": "本サイトおよび対応するコメントにおいて表明される意見は、投稿者本人の個人的意見であり、Snowflakeの意見ではありません。本サイトの内容は、情報の提供のみを目的として掲載されており、Snowflakeや他の関係者による推奨や表明を目的…"
     },
     {
-      "id": "e1ab04172aba",
-      "title": "AIエージェントの「完了しました」を検証する｜読み戻し・状態遷移・再実行制御",
-      "url": "https://zenn.dev/vectorpxworks/articles/agent-output-verification",
-      "publishedAt": "2026-12-23T10:46:55.000Z",
-      "publisher": "Vector PX Works",
-      "summary": "AIエージェントに作業を任せると、「完了しました」「投稿しました」という報告が返ってきます。問題は、その報告が実行結果そのものではないことです。報告は主張であり、完了は読み戻して初めて数える、という原則を置かないと、壊れた成果物や実際には…"
+      "id": "f5f63eb34111",
+      "title": "AIコーディングのためのドメイン駆動設計のすすめ",
+      "url": "https://zenn.dev/techbiz/articles/db36e1372e7cdb",
+      "publishedAt": "2026-12-24T00:13:50.000Z",
+      "publisher": "Naoki Okayama",
+      "summary": "QuickAGENTというサービスの開発をしている岡山です。 今回はQuickAGENTでAIを使ってどうドメイン駆動設計（DDD）をしているかを紹介します。 コーディングはAIへ任せられる時代になり、AIをどう効率的に使うかの話題が目立…"
     },
     {
-      "id": "857d923c3c23",
-      "title": "agent manager で複数の AI コーディング CLI を並列運用する",
-      "url": "https://zenn.dev/agentmanagerdev/articles/5861e83060abde",
-      "publishedAt": "2026-12-23T10:41:10.000Z",
-      "publisher": "agent manager",
-      "summary": "agent manager は、手元のサブスクリプションやツールにそのままつながるローカルのターミナルアプリです。 agent-manager を作っている側から書いています。今回はインストール手順の解説ではなく、Claude Code、…"
+      "id": "3853b43c7d16",
+      "title": "Claude Code を自分のプログラムから動かす最小のコードを ACP で書く",
+      "url": "https://zenn.dev/kkawa/articles/acp-minimal-client-typescript",
+      "publishedAt": "2026-12-24T00:13:48.000Z",
+      "publisher": "kkawa",
+      "summary": "社内の管理画面のボタンから、Claude Code に「このテストが落ちる理由を調べて」と依頼したくなることがあります。この記事では TypeScript で書いた 60 行ほどの ACP（Agent Client Protocol）のク…"
     },
     {
-      "id": "ad21c0b03c59",
-      "title": "Claude Code の「終わりました」を1人でどう確かめるか ― 7つの場面と、その後に作った確かめ方",
-      "url": "https://zenn.dev/hakarukuon/articles/claude-code-verify-done-alone",
-      "publishedAt": "2026-12-23T10:39:10.000Z",
-      "publisher": "久遠　図",
-      "summary": "この記事は「Claude Code Advent Calendar 2026」の23日目の記事です。 Claude Code に、調べ物を頼みました。一覧にした手段について、公開されている情報を集めてもらう仕事です。 しばらくして、「残り…"
+      "id": "ed130b8733d5",
+      "title": "国産LLM Noetra 110Bと226B、強いモデルと使えるモデルは別である",
+      "url": "https://zenn.dev/azally/articles/8df884e69752dc",
+      "publishedAt": "2026-12-24T00:11:39.000Z",
+      "publisher": "AZALLY",
+      "summary": "2026年12月18日、Noetraは大規模言語モデル（LLM）2種、Noetra-110BとNoetra-226B-A20Bの提供を始めた。名前の数字はモデルの規模を表し、110Bは約1,100億、226Bは約2,260億のパラメータ（…"
     },
     {
-      "id": "243ec89fed56",
-      "title": "Muse AI トークン 料金の比べ方｜週の不足分から計算する",
-      "url": "https://zenn.dev/museaiinvite/articles/c6b3dedfdd8099",
-      "publishedAt": "2026-12-23T10:36:48.000Z",
-      "publisher": "Muse AI Invite",
-      "summary": "Muse AI トークン 料金は、月額ではなく「週に何トークン足りないか」で比べると判断しやすくなります。プランの枠は毎週リセットされ、追加のトークンには有効期限がないためです。 PowerとMaximumは公式の説明に基づく価格です。 …"
+      "id": "a4114f3d4395",
+      "title": "Orca内蔵ブラウザの便利機能 5選",
+      "url": "https://zenn.dev/deepgroove_blog/articles/f64640564af405",
+      "publishedAt": "2026-12-24T00:00:13.000Z",
+      "publisher": "川",
+      "summary": "この記事は Deep Groove Product & Tech アドベントカレンダー 2026 の24日目の記事です。 株式会社Deep GrooveでQAエンジニアをしている川です。普段は、AI を活用したテスト設計やテスト実施をして…"
     },
     {
-      "id": "3db7b8300be7",
-      "title": "45秒あるはずなのに、30秒しかなかった ― AI動画生成の制約を物語に変えた短編『15 Seconds Short』の作り方",
-      "url": "https://zenn.dev/semjin/articles/afd189603bc8f0",
-      "publishedAt": "2026-12-23T10:22:58.000Z",
-      "publisher": "セムジン",
-      "summary": "AI動画生成サービス SandBase のコンテスト「HappyWan Video Challenge」に、39秒の短編『15 Seconds Short』を提出しました。 作品の映像はすべて SandBase 上の動画生成モデル Hap…"
+      "id": "d4a984a7b808",
+      "title": "2027年以降のAIと社会の変化をざっくり予測",
+      "url": "https://zenn.dev/headwaters/articles/4220f505ff1ebf",
+      "publishedAt": "2026-12-24T00:00:12.000Z",
+      "publisher": "Keita Sakashita",
+      "summary": "以下の予測は、AIを使用せず、筆者の見聞きした内容を元に独断と偏見で作成した内容ですので、1部事実と異なる内容が含まれている可能性があります。あらかじめご了承ください。 AIモデルの開発にAIが活用されるようになり、モデルのリリース頻度が…"
     },
     {
-      "id": "d6615528123a",
-      "title": "pstack と TanStack Oracles を比べてみた",
-      "url": "https://zenn.dev/gken3/articles/pstack-vs-tanstack-oracles",
-      "publishedAt": "2026-12-23T10:21:28.000Z",
-      "publisher": "gken3",
-      "summary": "コーディングエージェント向けのスキル集 pstack が流行っています。 次のような Zenn の記事で詳しく解説されています。 最近は TanStack Oracles というツールも出てきたので、pstack と比較する形で調べてみま…"
+      "id": "e9a5b1a8b2f5",
+      "title": "OpenSREによる障害ハンドリング",
+      "url": "https://zenn.dev/sboai_tech/articles/bcef68527b0635",
+      "publishedAt": "2026-12-24T00:00:11.000Z",
+      "publisher": "Masato Nagashima",
+      "summary": "こんにちは、SB OAI JapanでSROをしている永島です。 SROは、AIを活用したシステムの本番運用設計を管理するロールです。 ただ、どれだけ運用体制を整えても障害は避けられません。 起きたらまず原因を調べることになり、ここが一番…"
     },
     {
-      "id": "20979c9063db",
-      "title": "Claude の prompt-audit や harness-audit とはなんなのか",
-      "url": "https://zenn.dev/gken3/articles/claude-opus-5-6-audit-commands",
-      "publishedAt": "2026-12-23T10:21:28.000Z",
-      "publisher": "gken3",
-      "summary": "Opus 5.6 が出て、X で次のようなコマンドの実行を勧める投稿をよく見かけました。 /doctor prompt-audit /claude-api migrate /claude-api prompt-audit /claude-…"
-    },
-    {
-      "id": "0ce674355024",
-      "title": "AIエージェントを6時間走らせてハッカソンに出した話 ― VM再起動と監査FAILと「開示」という判断",
-      "url": "https://zenn.dev/semjin/articles/aa61260c74e4c1",
-      "publishedAt": "2026-12-23T10:21:16.000Z",
-      "publisher": "セムジン",
-      "summary": "WeMakeDevs のハッカソン「Night Shift」に参加しました。 このハッカソンの条件は少し変わっていて、AI コーディングツール Tirion と、エージェント実行基盤 Omega を使って作品を作り、コードの品質ゲートとし…"
+      "id": "458d927a6970",
+      "title": "AI MVのカットを拍に合わせる工程設計 — BPMグリッド、秒単位ショットリスト、編集側スナップの3段構えを実測した",
+      "url": "https://zenn.dev/gogashare/articles/feb4a75e825ce1",
+      "publishedAt": "2026-12-23T23:58:35.000Z",
+      "publisher": "Gogashare運営",
+      "summary": "※筆者は、作りかけのゲームを作り手どうしで遊び合う場所「Gogashare」を運営する会社の関係者です。自社サービスに触れる部分は、その前提で読んでください。 AI動画生成でミュージックビデオを作ると、音楽と映像のずれがそのまま「気持ちよ…"
     }
   ],
-  "fetchedAt": "2026-12-23T21:35:59.444Z",
+  "fetchedAt": "2026-12-24T01:56:16.074Z",
   "stale": false,
   "error": null
 }

@@ -6,20 +6,20 @@
   "category": "ai",
   "items": [
     {
-      "id": "72353a675fdd",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "url": "https://huggingface.co/papers/2612.37522",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can re…",
-      "score": 16
+      "id": "42e93ebcc0e1",
+      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+      "url": "https://huggingface.co/papers/2612.30987",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable acro…",
+      "score": 5
     },
     {
-      "id": "73462577bb0c",
-      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-      "url": "https://huggingface.co/papers/2612.36623",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? …",
-      "score": 9
+      "id": "6832cfe2cfab",
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "url": "https://huggingface.co/papers/2612.15424",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce Omni…",
+      "score": 4
     },
     {
       "id": "208c3f72fff1",
@@ -38,20 +38,12 @@
       "score": 4
     },
     {
-      "id": "add65b0fcfc0",
-      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
-      "url": "https://huggingface.co/papers/2612.37736",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination …",
-      "score": 3
-    },
-    {
       "id": "9fd82726af07",
       "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
       "url": "https://huggingface.co/papers/2612.35528",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those…",
-      "score": 2
+      "score": 3
     },
     {
       "id": "28b8b737acdc",
@@ -60,6 +52,22 @@
       "publishedAt": "2026-12-17T18:47:30.000Z",
       "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditio…",
       "score": 2
+    },
+    {
+      "id": "d48f37aee780",
+      "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
+      "url": "https://huggingface.co/papers/2605.10764",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or n…",
+      "score": 1
+    },
+    {
+      "id": "01a396f05fcc",
+      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+      "url": "https://huggingface.co/papers/2612.37124",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models…",
+      "score": 1
     },
     {
       "id": "de781de8fa16",
@@ -86,14 +94,6 @@
       "score": 1
     },
     {
-      "id": "62d005875d47",
-      "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
-      "url": "https://huggingface.co/papers/2612.34680",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judg…",
-      "score": 1
-    },
-    {
       "id": "f0f237b52e0c",
       "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
       "url": "https://huggingface.co/papers/2612.32866",
@@ -102,7 +102,7 @@
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-23T21:35:59.305Z",
+  "fetchedAt": "2026-12-24T01:56:16.022Z",
   "stale": false,
   "error": null
 }
