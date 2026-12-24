@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "42e93ebcc0e1",
-      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-      "url": "https://huggingface.co/papers/2612.30987",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable acro…",
-      "score": 5
-    },
-    {
-      "id": "6832cfe2cfab",
-      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
-      "url": "https://huggingface.co/papers/2612.15424",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce Omni…",
-      "score": 4
-    },
-    {
-      "id": "208c3f72fff1",
-      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
-      "url": "https://huggingface.co/papers/2612.23584",
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "summary": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more clos…",
-      "score": 4
-    },
-    {
-      "id": "41acb75c9e8f",
-      "title": "VoxWM: A Self-Evolving Voxel World Model",
-      "url": "https://huggingface.co/papers/2612.37697",
+      "id": "f63c5b10cc99",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "url": "https://huggingface.co/papers/2612.37079",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and …",
-      "score": 4
+      "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsi…",
+      "score": 23
     },
     {
-      "id": "9fd82726af07",
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "url": "https://huggingface.co/papers/2612.35528",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those…",
+      "id": "fe16bf926de5",
+      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "https://huggingface.co/papers/2612.39200",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real…",
+      "score": 17
+    },
+    {
+      "id": "b9a58a616fea",
+      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "url": "https://huggingface.co/papers/2612.38455",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and late…",
+      "score": 17
+    },
+    {
+      "id": "7826334d62c0",
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.38446",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model…",
+      "score": 12
+    },
+    {
+      "id": "802540702ded",
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "url": "https://huggingface.co/papers/2612.38570",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and fa…",
+      "score": 12
+    },
+    {
+      "id": "54411c09a198",
+      "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+      "url": "https://huggingface.co/papers/2612.39604",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion acro…",
+      "score": 6
+    },
+    {
+      "id": "5dfb2d3a5c84",
+      "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+      "url": "https://huggingface.co/papers/2612.38632",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a l…",
       "score": 3
     },
     {
-      "id": "28b8b737acdc",
-      "title": "WAMology: What Matters in World Action Modeling",
-      "url": "https://huggingface.co/papers/2612.29375",
-      "publishedAt": "2026-12-17T18:47:30.000Z",
-      "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditio…",
+      "id": "e8f3a9753ce6",
+      "title": "Roll-JEPA: Compressing the World Without Losing Control",
+      "url": "https://huggingface.co/papers/2612.37438",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving…",
+      "score": 3
+    },
+    {
+      "id": "dba4903f2bcd",
+      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+      "url": "https://huggingface.co/papers/2612.39464",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approac…",
       "score": 2
     },
     {
-      "id": "d48f37aee780",
-      "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
-      "url": "https://huggingface.co/papers/2605.10764",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or n…",
+      "id": "07d20cca61c7",
+      "title": "ALBUM: Asset Localization By Unified Matching",
+      "url": "https://huggingface.co/papers/2612.39740",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point …",
+      "score": 2
+    },
+    {
+      "id": "8ef7ac20ecf3",
+      "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+      "url": "https://huggingface.co/papers/2612.39286",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment face…",
       "score": 1
     },
     {
-      "id": "01a396f05fcc",
-      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
-      "url": "https://huggingface.co/papers/2612.37124",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models…",
+      "id": "5fdff2f11831",
+      "title": "The Geometry of Action-Induced Change in World Models",
+      "url": "https://huggingface.co/papers/2612.39633",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while …",
       "score": 1
-    },
-    {
-      "id": "de781de8fa16",
-      "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
-      "url": "https://huggingface.co/papers/2612.18237",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-s…",
-      "score": 1
-    },
-    {
-      "id": "16fdbd776268",
-      "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
-      "url": "https://huggingface.co/papers/2612.25545",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data…",
-      "score": 1
-    },
-    {
-      "id": "47c066e866c4",
-      "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient",
-      "url": "https://huggingface.co/papers/2612.36984",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "NeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons …",
-      "score": 1
-    },
-    {
-      "id": "f0f237b52e0c",
-      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
-      "url": "https://huggingface.co/papers/2612.32866",
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "summary": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, s…",
-      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-24T01:56:16.022Z",
+  "fetchedAt": "2026-12-24T08:16:02.499Z",
   "stale": false,
   "error": null
 }
