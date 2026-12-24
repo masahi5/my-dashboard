@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "f63c5b10cc99",
-      "title": "Parallelizing Flows for One-Pass Action Generation",
-      "url": "https://huggingface.co/papers/2612.37079",
+      "id": "46e195e82770",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "https://huggingface.co/papers/2612.39766",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack …",
+      "score": 84
+    },
+    {
+      "id": "7f249aed5e2f",
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "url": "https://huggingface.co/papers/2612.32044",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this…",
+      "score": 61
+    },
+    {
+      "id": "200121e29e5a",
+      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+      "url": "https://huggingface.co/papers/2612.34004",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but…",
+      "score": 33
+    },
+    {
+      "id": "6b04ccae1048",
+      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "url": "https://huggingface.co/papers/2612.38888",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through…",
+      "score": 11
+    },
+    {
+      "id": "1a9198239269",
+      "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+      "url": "https://huggingface.co/papers/2612.28568",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source,…",
+      "score": 1
+    },
+    {
+      "id": "977f89ed0a75",
+      "title": "Meta-Learning Adaptations for Pretrained Language Models",
+      "url": "https://huggingface.co/papers/2612.23287",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Can a language model learn a classification task from examples once and then classify new cases without reading those e…",
+      "score": 1
+    },
+    {
+      "id": "fb046626b753",
+      "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+      "url": "https://huggingface.co/papers/2612.33904",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, l…",
+      "score": 1
+    },
+    {
+      "id": "ebf2672d29f1",
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "url": "https://huggingface.co/papers/2612.39690",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its co…",
+      "score": 1
+    },
+    {
+      "id": "50a06e78c8f6",
+      "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
+      "url": "https://huggingface.co/papers/2612.39322",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet…",
+      "score": 1
+    },
+    {
+      "id": "5b141d19bed2",
+      "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+      "url": "https://huggingface.co/papers/2612.36801",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsi…",
-      "score": 23
+      "summary": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-comm…",
+      "score": 0
     },
     {
-      "id": "fe16bf926de5",
-      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-      "url": "https://huggingface.co/papers/2612.39200",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real…",
-      "score": 17
+      "id": "922f2eb5fc57",
+      "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+      "url": "https://huggingface.co/papers/2612.37769",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players …",
+      "score": 0
     },
     {
-      "id": "b9a58a616fea",
-      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
-      "url": "https://huggingface.co/papers/2612.38455",
+      "id": "7e5829ae4cf1",
+      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+      "url": "https://huggingface.co/papers/2612.39004",
       "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and late…",
-      "score": 17
-    },
-    {
-      "id": "7826334d62c0",
-      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-      "url": "https://huggingface.co/papers/2612.38446",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model…",
-      "score": 12
-    },
-    {
-      "id": "802540702ded",
-      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
-      "url": "https://huggingface.co/papers/2612.38570",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and fa…",
-      "score": 12
-    },
-    {
-      "id": "54411c09a198",
-      "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
-      "url": "https://huggingface.co/papers/2612.39604",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion acro…",
-      "score": 6
-    },
-    {
-      "id": "5dfb2d3a5c84",
-      "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
-      "url": "https://huggingface.co/papers/2612.38632",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a l…",
-      "score": 3
-    },
-    {
-      "id": "e8f3a9753ce6",
-      "title": "Roll-JEPA: Compressing the World Without Losing Control",
-      "url": "https://huggingface.co/papers/2612.37438",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving…",
-      "score": 3
-    },
-    {
-      "id": "dba4903f2bcd",
-      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
-      "url": "https://huggingface.co/papers/2612.39464",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approac…",
-      "score": 2
-    },
-    {
-      "id": "07d20cca61c7",
-      "title": "ALBUM: Asset Localization By Unified Matching",
-      "url": "https://huggingface.co/papers/2612.39740",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point …",
-      "score": 2
-    },
-    {
-      "id": "8ef7ac20ecf3",
-      "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
-      "url": "https://huggingface.co/papers/2612.39286",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment face…",
-      "score": 1
-    },
-    {
-      "id": "5fdff2f11831",
-      "title": "The Geometry of Action-Induced Change in World Models",
-      "url": "https://huggingface.co/papers/2612.39633",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while …",
-      "score": 1
+      "summary": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing t…",
+      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-24T08:16:02.499Z",
+  "fetchedAt": "2026-12-24T15:45:35.841Z",
   "stale": false,
   "error": null
 }
