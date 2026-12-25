@@ -11,15 +11,7 @@
       "url": "https://huggingface.co/papers/2612.41450",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats…",
-      "score": 20
-    },
-    {
-      "id": "06e3fd180a95",
-      "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
-      "url": "https://huggingface.co/papers/2612.31909",
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "summary": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the Pand…",
-      "score": 6
+      "score": 98
     },
     {
       "id": "8285996eac5a",
@@ -27,7 +19,15 @@
       "url": "https://huggingface.co/papers/2612.38130",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimizat…",
-      "score": 5
+      "score": 9
+    },
+    {
+      "id": "06e3fd180a95",
+      "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+      "url": "https://huggingface.co/papers/2612.31909",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "summary": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the Pand…",
+      "score": 8
     },
     {
       "id": "9432ffcf7a37",
@@ -35,7 +35,7 @@
       "url": "https://huggingface.co/papers/2612.40749",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large langua…",
-      "score": 4
+      "score": 6
     },
     {
       "id": "de2439778656",
@@ -43,7 +43,7 @@
       "url": "https://huggingface.co/papers/2612.37946",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payloa…",
-      "score": 2
+      "score": 5
     },
     {
       "id": "45fc33d020e8",
@@ -51,31 +51,7 @@
       "url": "https://huggingface.co/papers/2612.41229",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewe…",
-      "score": 1
-    },
-    {
-      "id": "4aa4ed802a98",
-      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
-      "url": "https://huggingface.co/papers/2612.35130",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent bu…",
-      "score": 1
-    },
-    {
-      "id": "8205666d6a69",
-      "title": "Knowledge Distillation as Conditional Generation",
-      "url": "https://huggingface.co/papers/2507.14503",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or pre…",
-      "score": 0
-    },
-    {
-      "id": "81943615871b",
-      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-      "url": "https://huggingface.co/papers/2612.34295",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see …",
-      "score": 0
+      "score": 3
     },
     {
       "id": "26872bad6876",
@@ -83,7 +59,31 @@
       "url": "https://huggingface.co/papers/2612.34280",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "summary": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendenc…",
-      "score": 0
+      "score": 2
+    },
+    {
+      "id": "4aa4ed802a98",
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+      "url": "https://huggingface.co/papers/2612.35130",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent bu…",
+      "score": 2
+    },
+    {
+      "id": "8205666d6a69",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "url": "https://huggingface.co/papers/2507.14503",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or pre…",
+      "score": 1
+    },
+    {
+      "id": "81943615871b",
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "url": "https://huggingface.co/papers/2612.34295",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see …",
+      "score": 1
     },
     {
       "id": "ddb1c490546b",
@@ -91,7 +91,7 @@
       "url": "https://huggingface.co/papers/2612.41084",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to …",
-      "score": 0
+      "score": 1
     },
     {
       "id": "e5a3cecdbfab",
@@ -99,10 +99,10 @@
       "url": "https://huggingface.co/papers/2612.37025",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "summary": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. …",
-      "score": 0
+      "score": 1
     }
   ],
-  "fetchedAt": "2026-12-25T15:13:02.009Z",
+  "fetchedAt": "2026-12-25T20:35:07.607Z",
   "stale": false,
   "error": null
 }

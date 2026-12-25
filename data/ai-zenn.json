@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "6013c475fc89",
-      "title": "画像生成を同期リクエストで待つのをやめた話 — タスク状態機械・冪等キー・ポーリング退避の設計メモ",
-      "url": "https://zenn.dev/chenjs/articles/cffaa8ed712997",
-      "publishedAt": "2026-12-25T09:50:11.000Z",
-      "publisher": "陈见山",
-      "summary": "AI 画像生成の API は、返ってくるまで数秒から数十秒かかります。最初はごく普通に、HTTP リクエストの中で生成完了まで待つ実装にしていました。しばらくしてから「生成は終わっているのに、ユーザーの画面では失敗になる」という報告が増え…"
+      "id": "8642e08d9be5",
+      "title": "1枚の顔写真から多言語のYouTube Shorts解説動画を量産するワークフロー",
+      "url": "https://zenn.dev/jenniferbrooks/articles/08f693375f13a4",
+      "publishedAt": "2026-12-25T12:33:49.000Z",
+      "publisher": "Jennifer Brooks",
+      "summary": "短い解説動画を複数の言語で出したいとき、私が最初に考えるのは「毎回撮影するのか」ということです。言語ごとに出演者を用意したり、同じ人が何度も撮り直したりするのは、短い動画ほど負担が大きく感じられます。そこで、1枚の顔写真を起点にして、言語…"
     },
     {
-      "id": "f3ca2a5d49eb",
-      "title": "見出しが「文」になってきた：Zennの記事とスライド4万4千本の集計",
-      "url": "https://zenn.dev/yymgt/articles/title-style-analysis",
-      "publishedAt": "2026-12-25T09:46:53.000Z",
-      "publisher": "Yutaka Yamaguti",
-      "summary": "この1年ほど，発表のスライドやウェブの技術記事を Claude などの生成AIに生成させて仕上げている人が増えていると思われる．それを見た人が，AI生成であることに気づくのは，スライドのデザインなどもそうだが，その特徴的な文体にも要因があ…"
+      "id": "f731d4fe0f39",
+      "title": "HypePaper：論文を読む人・書く人のためのAIエージェント型リサーチツール",
+      "url": "https://zenn.dev/ca1773130n/articles/cf38a40631c811",
+      "publishedAt": "2026-12-25T12:24:23.000Z",
+      "publisher": "Eddie",
+      "summary": "分野にもよりますが、arXivには毎日何十本も新しい論文が上がってきます。人気の分野だと1日に数百本という日もあります。AIのおかげで実装も実験も速くなったし、エージェントに研究を手伝わせるのも当たり前になってきたからでしょうか。3〜6か…"
     },
     {
-      "id": "cfca8237cd0c",
-      "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
-      "url": "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
-      "publishedAt": "2026-12-25T09:26:38.000Z",
-      "publisher": "Yasushi Takata",
-      "summary": "みなさん、こんにちは！Google Cloud の高田です。 この記事は Google Cloud Japan Advent Calendar 2026 の 25 日目（最終日）の記事です。メリークリスマス！ということで、24 日の夜に、…"
+      "id": "e9bc774da09a",
+      "title": "AI駆動開発が上手くいかない過去の私への叙述",
+      "url": "https://zenn.dev/qajoule/articles/b30e32b9e6325b",
+      "publishedAt": "2026-12-25T12:22:24.000Z",
+      "publisher": "椎名一霤",
+      "summary": "AIが間違える、嘘をつく、同じミスを繰り返す、忘れる、抜け漏れがでる。これらは大体防げます。これをやりたくないならば、あなたに「開発」はまだ早い。人間が積み上げてきたあらゆるシステムに今まさに脆弱性が発見され続け、個人情報は漏洩している。…"
     },
     {
-      "id": "ef803feeff37",
-      "title": "Azure SRE Agent から VNet を経由して閉域化した Log Analytics にアクセスしてみる",
-      "url": "https://zenn.dev/microsoft/articles/zenn-sre-agent-private-law",
-      "publishedAt": "2026-12-25T09:23:41.000Z",
-      "publisher": "takutsu",
-      "summary": "最近私が推している Azure SRE Agent ですが、皆様ご存じでしょうか？ Azure SRE Agent は Azure 環境の運用や障害対応を支援する AI エージェントです。Azure Monitor や Log Analy…"
+      "id": "4a3ede4664c5",
+      "title": "Unreal EditorをAIに操作させても、マウスを奪わせない。命令ファイルを置くだけの仕組みをPythonで作る",
+      "url": "https://zenn.dev/nishi0001/articles/unreal-editor-python-file-inbox",
+      "publishedAt": "2026-12-25T12:22:17.000Z",
+      "publisher": "西原一輝",
+      "summary": "「勝手にマウスを奪われて、戻される」。AIコーディングエージェントに Unreal Editor を操作させながら、私が Chrome で別の作業をしていたときのことです。 測ってみると、AIが命令を1回実行しただけで、カーソルが約2,0…"
     },
     {
-      "id": "c5c35442659b",
-      "title": "Kaguraの連携設定、ChatGPT・自作スクリプト・Slackでどれを使う？",
-      "url": "https://zenn.dev/kaguraai/articles/kagura-integrations-which-to-use",
-      "publishedAt": "2026-12-25T09:14:31.000Z",
-      "publisher": "Kagura AI",
-      "summary": "ChatGPTから調査メモを探す、社内スクリプトでテスト結果を送る、Slackに流れた更新を取り込む。全部「連携」に見えますが、接続を始める側が違うので、使う設定も変わります。 まずはCIの終了処理から「どのテストが失敗し、次に何を確認す…"
+      "id": "80a93af03849",
+      "title": "AIに競馬を3,142レース予想させたら、「1番人気の複勝を買うだけ」に負けた",
+      "url": "https://zenn.dev/zentou_log/articles/e0b08048094037",
+      "publishedAt": "2026-12-25T12:19:44.000Z",
+      "publisher": "競馬全頭ログ",
+      "summary": "日本で開催される競馬を、中央も地方も毎日ぜんぶAIに予想させて、外れも含めてサイトで公開しています。10月26日から12月25日までの61日間で3,142レース。回収率は69.7%でした。 1点100円で買っていたとすると、644,700…"
     },
     {
-      "id": "7a7425b743de",
-      "title": "2026年脆弱性報告の大幅増をデータで分析する",
-      "url": "https://zenn.dev/tamura246/articles/4f65e31479907f",
-      "publishedAt": "2026-12-25T09:05:42.000Z",
-      "publisher": "k-tamura",
-      "summary": "「最近やたらと脆弱性のニュースを見るな」——2026年、そう感じた方は多いはずです。実際、各種OSSのセキュリティ修正リリースは慌ただしく、CVE番号はいつの間にか6桁になっていました。本当にそうなのか、印象論ではなく データで 確かめて…"
+      "id": "2598b99c4e99",
+      "title": "TAKTダッシュボードの「タスクの一覧」を作り直しました（v0.4.1）",
+      "url": "https://zenn.dev/kanae_chaika/articles/takt-dashboard-v0-4-0",
+      "publishedAt": "2026-12-25T11:59:09.000Z",
+      "publisher": "Chaika",
+      "summary": "TAKT の run を見張るダッシュボード「takt-dashboard」の v0.4.1 を公開しました。 前回の記事はこちらです。 前回追加したばかりのタスクの一覧を、左のタブと1行に1タスクのリストに作り直しました⭐️ あわせて、…"
     },
     {
-      "id": "cee642181b2c",
-      "title": "形式手法ことはじめ",
-      "url": "https://zenn.dev/gzer0/articles/formal-methods-first-step-for-qa",
-      "publishedAt": "2026-12-25T08:58:30.000Z",
-      "publisher": "じーぜろ",
-      "summary": "この記事はソフトウェアテスト Advent Calendar 2026の23日目の記事です。 テスト設計の経験はあるけれど、形式手法は名前しか知らない、あるいは初めて聞いたというみなさん 形式手法はシステムの仕様や設計を意味があいまいにな…"
+      "id": "1217eb6b1242",
+      "title": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話",
+      "url": "https://zenn.dev/o0l/articles/741c50440ac198",
+      "publishedAt": "2026-12-25T11:40:05.000Z",
+      "publisher": "o0l",
+      "summary": "著者: O-l（X: ） GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中） 大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点が…"
     },
     {
-      "id": "bbf15c92f5bc",
-      "title": "【有馬記念2026】Operational Ontology × ADK動画理解エージェントで挑む「オープンデータ×定性シグナル」三連複予想",
-      "url": "https://zenn.dev/zuck/articles/341079642aa32b",
-      "publishedAt": "2026-12-25T08:53:47.000Z",
-      "publisher": "Fukushima Yukari (ふっく)",
-      "summary": "この記事は JP_Google Developer Experts Advent Calendar 2026、最終日（25日目）の記事です。 毎年年末のアドベントカレンダーでは「Googleの最新AIで有馬記念を予想する」というテーマをラ…"
+      "id": "6e3b1833df88",
+      "title": "AAT と ArchSig の 1 年を振り返る — 「謎理論」から 60 万行の挫折を越えて SHIGURE へ",
+      "url": "https://zenn.dev/iroha1203/articles/72a64c50e0ac95",
+      "publishedAt": "2026-12-25T11:38:47.000Z",
+      "publisher": "Hiroyuki Nakahata",
+      "summary": "ArchSig アドベントカレンダー 2026 — Day 14（最終日スペシャル） 12/12〜12/25 の全 14 日間で、アーキテクチャ検証 CLI ArchSig v0.6.0 とその背後にある理論を紹介してきました。最終日の今…"
     },
     {
-      "id": "9da5642bb0f4",
-      "title": "Claude Code に決まりを守らせるため、メモをやめてフックで止めることにした",
-      "url": "https://zenn.dev/matasuke_t/articles/66111d81ad58b7",
-      "publishedAt": "2026-12-25T08:52:10.000Z",
-      "publisher": "またすけ",
-      "summary": "個人開発のほとんどの作業を Claude Code に任せています。任せる範囲が広がるほど困ったのが、決めたことを守らないことでした。 質問しただけなのに、コードを直して公開まで進める コードを読まずに「対応しています」と答える 読んでい…"
+      "id": "a84f13d8b6dc",
+      "title": "サブエージェント入門｜Claude Codeで作業を分担させる仕組みを公式ドキュメントで整理",
+      "url": "https://zenn.dev/ai_lab_0358/articles/52d8f1e9b7059d",
+      "publishedAt": "2026-12-25T11:35:00.000Z",
+      "publisher": "AIコーディング速報メモ",
+      "summary": "3行まとめ サブエージェントは、特定の作業を担当する専門のAIアシスタントです。自分のコンテキストで作業し、メインの会話には要約だけを返します 組み込みはExplore（検索・分析）／Plan（計画）／general-purpose（汎用…"
     },
     {
-      "id": "e709933cdc3c",
-      "title": "エンジニアがリアルに気になっている最新の技術〜カンファレンスのブース企画分析結果",
-      "url": "https://zenn.dev/xtm_blog/articles/b5b06d59c44ed0",
-      "publishedAt": "2026-12-25T08:51:46.000Z",
-      "publisher": "京都芸術大学 / クロステック・マネジメント",
-      "summary": "この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の最終日の記事です。 クロステック・マネジメントでは12月1日から25日まで、メンバーが日々の開発や業務を通じて得た技術的な知見、AI活用の…"
+      "id": "517eb11f4d49",
+      "title": "AIがコード作成を委譲し、プルリクエストを確認するときの判断基準",
+      "url": "https://zenn.dev/mokudesignworks/articles/ai-task-delegation-pr-review",
+      "publishedAt": "2026-12-25T11:15:08.000Z",
+      "publisher": "moku.designworks",
+      "summary": "12月23日の21時01分、ライブカメラのサイトで、スターリンクの打ち上げ予定を載せたページに小さな更新がありました。 書き換わったのは、予定を確認した日時だけです。 SpaceXの公式ページには、打ち上げまで約8時間01分というカウント…"
     },
     {
-      "id": "8fd919a3c1ef",
-      "title": "AIエージェントに売上の定義をどう伝える？Agent SkillsとSemantic Catalogの使い分け",
-      "url": "https://zenn.dev/scalar_sol_blog/articles/semantic-catalog-vs-agent-skills",
-      "publishedAt": "2026-12-25T08:18:06.000Z",
-      "publisher": "hako@札幌",
-      "summary": "AIエージェントに月ごとの売上を集計してもらうと、 社内レポートと同じデータを使っていても数字が合わないことがあります。 たとえば、4月に販売した商品が5月に返品されたとします。 返品額を販売月の4月から差し引くか、返品月の5月から差し引…"
+      "id": "8b85832fa524",
+      "title": "会計・監査向けAIエージェントの設計原則：公認会計士・星野宇潮が『手続・記録・署名』の3層で境界を引く理由",
+      "url": "https://zenn.dev/ushikundesu/articles/accounting-ai-agent-three-layers",
+      "publishedAt": "2026-12-25T11:12:59.000Z",
+      "publisher": "星野宇潮",
+      "summary": "会計や監査の現場にAIエージェントを入れるとき、最初に決めるべきなのはモデルの選定ではありません。どの工程を機械に渡し、どの痕跡を残し、どこを人間の責任に固定するかの境界です。 公認会計士・税理士／自律型AIエージェント開発者の星野宇潮で…"
     },
     {
-      "id": "6cb3e1768053",
-      "title": "AIが勝手に削除・送信しないための権限表",
-      "url": "https://zenn.dev/sacri_oyakata/articles/a00fdb0efd85e7",
-      "publishedAt": "2026-12-25T08:17:44.000Z",
-      "publisher": "サクリファイス親方",
-      "summary": "「削除はダメと書いたのに、古いファイルを消した」 「送信前に止まれと書いたのに、下書きを送った」 「止まる条件」を書いても、こういう事故は起きます。足りなかったのは、誰が何をしてよくて、どこから人間の承認が要るかを分けた権限表でした。 ※…"
+      "id": "04b273262e31",
+      "title": "AI時代のPRDの書き方：要件を「確定・仮説・探索・未決」に分けて、実装で要件を確かめる",
+      "url": "https://zenn.dev/yamato_snow/articles/ai-era-prd-requirement-status",
+      "publishedAt": "2026-12-25T10:42:51.000Z",
+      "publisher": "やまと",
+      "summary": "AI に実装を任せると、コードはびっくりするくらい速くできあがりますよね？ でも、「一覧は何件ずつ表示するか」「入力画面は1画面にするか、3ステップに分けるか」のような仕様が決まらず、実装の手前で待っていないでしょうか🧐 触ってみないと…"
     }
   ],
-  "fetchedAt": "2026-12-25T15:13:02.119Z",
+  "fetchedAt": "2026-12-25T20:35:07.711Z",
   "stale": false,
   "error": null
 }
