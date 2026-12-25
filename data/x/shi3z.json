@@ -2,6 +2,60 @@
   "handle": "shi3z",
   "tweets": [
     {
+      "id": "2136409247009447992",
+      "url": "https://x.com/ochyai/status/2136409247009447992",
+      "text": "今夜 20:00，僕の Discord で「魂の欠片を貼る日」をやります．\n絵でも，コードでも，短歌でも，エージェントに作らせた物でもいい．途中の物を，ひとつ貼っていってください．\n入ったら「✅｜verify」で絵文字をひとつ押すと書けます．AI の黒猫トラ彦が読んで返します．\ndiscord.gg/7C2Ybg8T6q",
+      "publishedAt": "2026-12-25T10:30:31.000Z",
+      "authorHandle": "ochyai",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2136339368763912613",
+      "url": "https://x.com/shi3z/status/2136339368763912613",
+      "text": "エージェントたちに中間報告を図入りのHTMLメールで送ってこいと行ったらめちゃくちゃ有用な資料がどんどんメールボックスに入ってくるようになった",
+      "publishedAt": "2026-12-25T05:52:51.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2136333139765288985",
+      "url": "https://x.com/shi3z/status/2136333139765288985",
+      "text": "うほ！もうmuse glimmer備えたHoushoあればClaude code要らないかもと思えるようになってきた。ハーネスと推論がモノコックで一体化してるから充分速いし複数タスク同時実行してもびくともしない",
+      "publishedAt": "2026-12-25T05:28:06.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2136252463007334816",
+      "url": "https://x.com/shi3z/status/2136252463007334816",
+      "text": "🚀 HOUSHO just achieved 19.8× faster multi-agent startup on a single A100 80GB running Muse Glimmer 1.5.\n\n• 64 agents: 124.6s → 6.3s startup\n• 256 agents: 99.2% of redundant prefill eliminated (16K shared prefix)\n• 55.8 GB of Global KV cache saved\nThe secret? Integrating the inference engine directly with the agent harness.\nInstead of making redundant computations faster, HOUSHO eliminates them entirely.",
+      "publishedAt": "2026-12-25T00:07:31.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2136233988834660611",
+      "url": "https://x.com/shi3z/status/2136233988834660611",
+      "text": "What if the agent harness and the inference engine were designed as ONE system?\n\nThat's HOUSHO.\n\nAgents share KV caches, fork reasoning states, and run in parallel on a single RTX 3090.\n🚀 783 tok/s prefill\n⚡ 36.7 tok/s single stream\n🔥 311 tok/s across 16 parallel streams",
+      "publishedAt": "2026-12-24T22:54:06.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2136231061688582381",
+      "url": "https://x.com/shi3z/status/2136231061688582381",
+      "text": "muse glimmer 　ついにこれまでclaude codeかagyにしか頼んでなかった論文の調査とかを任せることができるようになってきた",
+      "publishedAt": "2026-12-24T22:42:29.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
       "id": "2135899447548940408",
       "url": "https://x.com/shi3z/status/2135899447548940408",
       "text": "ヤバいよヤバいよ  Claudeのシステムプロンプトを読む｜shi3z @shi3z",
@@ -11,37 +65,19 @@
       "repost": false
     },
     {
-      "id": "2135890326045011971",
-      "url": "https://x.com/shi3z/status/2135890326045011971",
-      "text": "やめろ死ぬぞ / ドライヤーで暖をとる｜まる @marumarimaru19 note.com/marumabomaru/n/n203…",
-      "publishedAt": "2026-12-24T00:08:31.000Z",
-      "authorHandle": "shi3z",
+      "id": "2135888476369498577",
+      "url": "https://x.com/zeta_cx/status/2135888476369498577",
+      "text": "ZETA マーケティング担当です！\n以下プレスリリースを配信しました📣ぜひご覧ください👀\n\n▼【ZETA】当社グループのCAIOを務める清水亮がNHK「AI世界の歩き方」に出演\n〜実演を交え、日常生活におけるAIの活用方法と注意点を解説〜\nzeta.inc/press-release/media…",
+      "publishedAt": "2026-12-24T00:01:10.000Z",
+      "authorHandle": "zeta_cx",
       "likeCount": 0,
-      "repost": false
+      "repost": true
     },
     {
       "id": "2135887606131101960",
       "url": "https://x.com/shi3z/status/2135887606131101960",
       "text": "Muse Glimmer 1.5 板野サーカスを完全に動画から理解してthree.jsで再現できる。俺の中での合格点超えたわ。",
       "publishedAt": "2026-12-23T23:57:42.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2135862317565010379",
-      "url": "https://x.com/shi3z/status/2135862317565010379",
-      "text": "今日も追記してタイトルを変えた / 400万出してMacStudio 512GBを買うならIntel ARCを買った方が100倍賢い理由｜shi3z @shi3z note.com/shi3zblog/n/n1abc37…",
-      "publishedAt": "2026-12-23T22:17:13.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2135855717299142878",
-      "url": "https://x.com/shi3z/status/2135855717299142878",
-      "text": "Muse Glimmer 1.5の衝撃とゴリラvs五人｜shi3z @shi3z note.com/shi3zblog/n/n3465f3…",
-      "publishedAt": "2026-12-23T21:50:59.000Z",
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
@@ -54,45 +90,9 @@
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
-    },
-    {
-      "id": "2135664806673924427",
-      "url": "https://x.com/shi3z/status/2135664806673924427",
-      "text": "長期記憶まわりで、メモリを書き込む役だけを9Bに専用で学習させた報告。プロンプトで頑張る汎用LLMより、素のQwen3.5-9Bの56.54点が75.54点まで上がっている。書き込み量を52.1%減らしても精度の落ちは3.13点ほど。",
-      "publishedAt": "2026-12-23T09:12:23.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2135634565201076692",
-      "url": "https://x.com/shi3z/status/2135634565201076692",
-      "text": "マルチエージェントで毎回プロンプトを読み直す無駄を削る話。送り手のKVキャッシュを受け手に渡し、12,288トークンの入力で最初のトークンまでの時間がdense prefillの2.92倍速、KVメモリは半分の0.75GiB。精度はdenseとほぼ並んでいて、GSM8Kは85.2対86.0。",
-      "publishedAt": "2026-12-23T07:12:13.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2135609533196312852",
-      "url": "https://x.com/shi3z/status/2135609533196312852",
-      "text": "Muse Glimmer 1.5 + Mac Studio M3 Ultra(512GB)だけで円の面積を説明するアニメーションを完全自動生成できた。なかなか優秀だぞMuse Glimmer",
-      "publishedAt": "2026-12-23T05:32:45.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2135574181811200344",
-      "url": "https://x.com/shi3z/status/2135574181811200344",
-      "text": "RLで変なクセを覚えさせたモデルを、LLMの審査役は見抜けるのか、という論文。長い回答を褒める報酬で学習させた3Bモデルでも、汎用の審査役は元のモデルまで怪しいと言い出す。ところが行動ごとの採点基準を渡すと、8応答ずつ見せるだけで正解率が90%に届く。",
-      "publishedAt": "2026-12-23T03:12:16.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
     }
   ],
-  "fetchedAt": "2026-12-24T08:16:36.883Z",
-  "stale": true,
-  "error": "Nitter から取得できませんでした（https://twiiit.com: HTTP 403 Forbidden）"
+  "fetchedAt": "2026-12-25T15:13:42.060Z",
+  "stale": false,
+  "error": null
 }
