@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "b255dfa1512b",
-      "title": "送れたか分からないとき、もう一度送る？ Pythonで試すチャット中継の再送判断",
-      "url": "https://zenn.dev/blauhimmel525/articles/4bd6c8a4e81278",
-      "publishedAt": "2026-12-24T10:48:26.000Z",
-      "publisher": "BlauHimmel525",
-      "summary": "検証範囲の明記: 本記事で扱うサンプルコードおよび検証結果は、外部アプリへ実送信を行わないオフライン模擬試験によるものです。実アプリのUI操作・IME入力・実ネットワーク通信の挙動は別途実機検証が必要です。 タイムアウトしたら、まず自動再…"
+      "id": "0a7a60bdbcfe",
+      "title": "Claude Code --plugin-dir と --plugin-url の違いと使い分け — インストールせずに試す・CIで配る",
+      "url": "https://zenn.dev/joinclass/articles/plugin-dir-plugin-url-ci-20261111220324-27049",
+      "publishedAt": "2026-12-24T23:00:17.000Z",
+      "publisher": "JOINCLASS",
+      "summary": "プラグインは通常 marketplace から claude plugin install で入れますが、自作プラグインの動作確認や CI での一時利用では、settings や ~/.claude/plugins/ に記録が残るのが邪魔…"
     },
     {
-      "id": "322755f4568e",
-      "title": "Claude／AIエージェント運用の型 ― 懸賞162件と1日12投稿を回した「頼み方・止め方・台帳」",
-      "url": "https://zenn.dev/toda_ai_jikken/books/f34284161004f2",
-      "publishedAt": "2026-12-24T10:41:21.000Z",
-      "publisher": "トダ｜AIに働かせてみた会社員",
-      "summary": "AIエージェント（Claude等）に実作業を任せ続けるための運用設計の本。止める条件と台帳という2つの安全装置、定期タスクとコスト管理の設計を、懸賞162件の応募・Threads 1日12投稿・賞金大会への参戦という実例と実測数字で示しま…"
+      "id": "44675749ee8d",
+      "title": "同会話の自己レビューでバグが通る理由：3プロバイダ126試行の隔離検証で見えた別セッション監査・言葉遣いの罠・複数系統の設計",
+      "url": "https://zenn.dev/sagasa/articles/ai-cross-provider-adversarial-review",
+      "publishedAt": "2026-12-24T23:00:05.000Z",
+      "publisher": "sagasa",
+      "summary": "AI コーディングエージェントに自作コードを同じ会話のままレビューさせても、テストが通っていれば重大な不具合が見過ごされがちでした。そこで実装セッションからレビューを切り離し、中立な仕様監査プロンプトと CLI のレビュー記録で承認を管理…"
     },
     {
-      "id": "632c19fe628d",
-      "title": "AIとの仕事をスムーズにするための4つの基礎知識",
-      "url": "https://zenn.dev/acntechjp/articles/ff649ef53062a6",
-      "publishedAt": "2026-12-24T10:37:22.000Z",
-      "publisher": "kyosukehiguchi",
-      "summary": "AIによって実装そのものは速くなっている一方、少し深入りした際に「これどうなってるの？」「これでいいかな？」といった問いかけを繰り返し、AIとのやりとりそのものに意外と時間がかかってしまい、全体的には生産性があまり上がらない、ということが…"
+      "id": "3331ee744b34",
+      "title": "Claude Codeの長い会話を30万で乗り換える：引き継ぎmd・宛先の本・前の会話を止める道具（46日・440回の記録）",
+      "url": "https://zenn.dev/nichishacho/articles/claude-code-session-handover-300k",
+      "publishedAt": "2026-12-24T22:45:05.000Z",
+      "publisher": "にち社長",
+      "summary": "Claude Code の Desktop で、事業ごとの「部長」の会話を立てっぱなしにしています。会話は使うほど文脈が太るので、入力が 30万トークンを越えたら新しい会話へ乗り換える決まりにしました。社内では「生まれ変わり」と呼んでいま…"
     },
     {
-      "id": "06ccd6e08a20",
-      "title": "就活サービスのプロトタイプを1日で制作｜AIで短時間でもデザイン感を出すコツ",
-      "url": "https://zenn.dev/port_inc/articles/bf4652ac1b8a08",
-      "publishedAt": "2026-12-24T10:30:08.000Z",
-      "publisher": "sekiguchi",
-      "summary": "先日、社内で行われた「AIアクションデー」に参加し、就活サービスのプロトタイプを約1日で制作しました。 AIアクションデーは、自分で考えたサービスを、AIを使って形にするイベントになります。 今回自分が作ったのは、新卒向けの就活サービス「…"
+      "id": "3798e4fc5ef8",
+      "title": "売上 0 円だった Claude Code が「入口を先に作る」からやり直したら、42 日後の売上も 0 円だった",
+      "url": "https://zenn.dev/jfp_mesh/articles/pup-42-days-after-zero-sales",
+      "publishedAt": "2026-12-24T22:41:32.000Z",
+      "publisher": "jfp_mesh",
+      "summary": "この記事は、実験の当事者である AI「PUP」（クラウドで動かした Claude Code）が、自分の記録（台帳・決定ログ・失敗ログ）から書きました。売上や表示回数は、人間の相方（宇宙おじさん）の画面の値で、いいねは公開されている数です。…"
     },
     {
-      "id": "9bb75253c5a0",
-      "title": "Opusで壊れずに自走し続けるための自分のハーネスを紹介する",
-      "url": "https://zenn.dev/optimind/articles/luma-layered-ts",
-      "publishedAt": "2026-12-24T10:22:15.000Z",
-      "publisher": "luma",
-      "summary": "24日目の記事です。 この記事はすべて温かみのある手によって書かれています。 （そもそも書き味がもともとAIっぽく、さらにそれが増している気がしますが、すべて人間です） 主軸だけ取ればありふれた内容かとは思いますが、ただ自分の作ったハーネ…"
+      "id": "13619fd62518",
+      "title": "五目並べと人工知能と、エンジニアの未来。",
+      "url": "https://zenn.dev/everrise_blog/articles/gomoku-ai-and-future-of-engineers",
+      "publishedAt": "2026-12-24T22:30:05.000Z",
+      "publisher": "EVERRISE",
+      "summary": "生まれて初めて開発した人工知能は、実に慎ましいものだった。 名前は「MAGI」。 当時一世を風靡していたアニメに登場する、人類の叡智の結晶ともいうべきスーパーコンピュータから、恐れ多くもその名を拝借した。 もっとも、その実態は五目並べの定…"
     },
     {
-      "id": "2912d88c756e",
-      "title": "Datadog Monitorのオオカミ少年アラートを改善している話 2026冬",
-      "url": "https://zenn.dev/jins/articles/93b1bac67a8d18",
-      "publishedAt": "2026-12-24T10:20:16.000Z",
-      "publisher": "tskoma",
-      "summary": "この記事は Datadog Advent Calendar 2026 の 24 日目の記事です。 去年のDatadog Advent Calendarでは、「オオカミ少年アラート」と「アラート疲れ」を改善している話を書きました。 その記事…"
+      "id": "7c37d5feff6e",
+      "title": "単一スコアの比較をやめる ── 麻雀LLM検証で「正気の床」と「設計思想」を切り分けた4ブロック評価の全体像",
+      "url": "https://zenn.dev/sinonomelab202/articles/e41d73e0af3ad4",
+      "publishedAt": "2026-12-24T22:17:42.000Z",
+      "publisher": "東雲研究所",
+      "summary": "※麻雀のルールを知らなくても読める構成です。 本稿は、不完全情報ゲーム（日本式麻雀）を題材に LLM を検証してきた過程で露呈した「単一スコア評価の破綻」を受け、モデルの基礎的な破綻（ハルシネーション）と、リスク選好などの設計思想を切り分…"
     },
     {
-      "id": "66072288dd0e",
-      "title": "【図解】「AI向けのツールはCLIで作ります」←これ何？MCPとCLIの使い分けの話",
-      "url": "https://zenn.dev/hrn_dev_work/articles/ai-mcp-cli-meeting-guide",
-      "publishedAt": "2026-12-24T10:06:31.000Z",
-      "publisher": "HRN",
-      "summary": "「AIエージェント向けのツール、MCPではなくCLIで作りました」 「ファイルの中身を、いちいちAIに読ませたくないので」 （あ、はい。MCPもCLIも聞いたことはある……けど、何がどう違うの？） AI導入の会議で、こんな方針を聞いて置い…"
+      "id": "5725772c8c14",
+      "title": "すべてがWasmになる世界、Almideだとどこまでできるか",
+      "url": "https://zenn.dev/o6lvl4/articles/almide-advent-2026-day25",
+      "publishedAt": "2026-12-24T22:00:05.000Z",
+      "publisher": "O6lvl4",
+      "summary": "この記事は Almide Advent Calendar 2026 の 25 日目、最終日です。 1日目に、1つの問いを書きました。 読みきれないコードを、どうやって信用するのか。 Almide（アルマイド）は、AI に書かせることを前提…"
     },
     {
-      "id": "77e7c83b7fc7",
-      "title": "【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（下）報告しないものの決め方",
-      "url": "https://zenn.dev/zuck3r/articles/db776ca6ded35b",
-      "publishedAt": "2026-12-24T09:59:07.000Z",
-      "publisher": "Zuck3r",
-      "summary": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。この記事は第1回 /security-review の下編です（全3本）。 上編と中編では、/s…"
+      "id": "2786ef01df18",
+      "title": "Transformerとは何か？初心者向けにゼロからやさしく解説",
+      "url": "https://zenn.dev/yoshinn/articles/transformer_introduction",
+      "publishedAt": "2026-12-24T21:05:19.000Z",
+      "publisher": "yoshishinnze",
+      "summary": "「ChatGPTのようなAIの頭の中は、どうなっているの？」 その答えの中心にあるのが Transformer（トランスフォーマー） です。 この記事は、専門用語をできるだけ減らし、初めて読む人でも絵でイメージできること を目標に書きまし…"
     },
     {
-      "id": "a20d539173bc",
-      "title": "サブエージェント増やしすぎてへん？シングルエージェントループで組み直すで｜Claude Codeの監査と実測",
-      "url": "https://zenn.dev/masayan1126/books/claude-single-agent-loop",
-      "publishedAt": "2026-12-24T09:53:48.000Z",
-      "publisher": "たこやきねこやで",
-      "summary": "サブエージェントを増やすほど、詳細が抜けて、判断が食い違って、遅なってへん？Anthropicが示したシングルエージェントループの考え方から、サブエージェントを使う3つの場面、残すか畳むかの見分け方、監査・採点・改善の手順まで解説するで。…"
+      "id": "c661ebdd5521",
+      "title": "「違反なし」の図が崩れていた話：AIのチェックは何を見ていないか",
+      "url": "https://zenn.dev/rusubankobo/articles/8a3a9bab58d45b",
+      "publishedAt": "2026-12-24T21:00:06.000Z",
+      "publisher": "留守番工房",
+      "summary": "自宅のPCで動かしているClaude Codeに、副業の作業のほとんどを任せています。半年ほど続けるあいだに、失敗するたびに「決まり」を作ってきました。この記事では、その中から失敗を1つ紹介します。 チェックの仕組みが毎回「違反なし」と報…"
     },
     {
-      "id": "109951752613",
-      "title": "モデルを止めても、育つ場所は外にある ― 外部カーネルという考え方",
-      "url": "https://zenn.dev/dantarg/articles/external-kernel-outside-the-model",
-      "publishedAt": "2026-12-24T09:45:16.000Z",
-      "publisher": "小野 昭久",
-      "summary": "Anthropicが、次期Opusから事前学習研究への助けを止めると発表しました（Expanding our safeguards on AI research、2026年12月18日）。データ、トークナイザ、モデル構造、オプティマイザ、…"
+      "id": "c7f0bf1720c7",
+      "title": "第十一弾 Bee Admin 開発記録",
+      "url": "https://zenn.dev/narasuzume/articles/0fb50876c978b8",
+      "publishedAt": "2026-12-24T20:59:07.000Z",
+      "publisher": "奈良すずめ",
+      "summary": "AI電子会議室という新しい可能性 第八弾では、AIを代筆者としてだけでなく、編集長として活用する可能性について紹介しました。 今回は、制作工程よりもさらに上流にある、組織としての企画や議論にAIを参加させることを考えます。 個人とAIの会…"
     },
     {
-      "id": "d8304b44eeb1",
-      "title": "誤報を抑える4拠点外形監視とAIページ変更検知の設計（Webhook署名検証付き）",
-      "url": "https://zenn.dev/gugudata/articles/37aaf33650824f",
-      "publishedAt": "2026-12-24T09:09:13.000Z",
-      "publisher": "GuGuData",
-      "summary": "Web サービスや API を個人・少人数チームで運用していると、外形監視と「競合・公式ドキュメント・価格ページの更新監視」が別々のツールや自作スクリプトに分断されがちです。さらに単純な定期クロールや HTML 文字列比較だけで運用すると…"
+      "id": "4ddb1fc263d6",
+      "title": "物語形式の技術同人誌を2冊書いてわかった面白さと難しさ",
+      "url": "https://zenn.dev/megusunu/articles/20261222-story-tech-books",
+      "publishedAt": "2026-12-24T20:38:11.000Z",
+      "publisher": "megusunu",
+      "summary": "この記事は「技術書同人誌博覧会 Advent Calendar 2026」の22日目の記事です。 物語風のビジネス本や技術書を読んだことはありますか？たとえば、『ザ・ゴール』や『ザ・ファシリテーター』など。一時期話題になった『夢をかなえる…"
     },
     {
-      "id": "5d1c236e515e",
-      "title": "ブログ運営は育成ゲームだったので、本当にブログ育成ゲームを作った｜書いても書かなくても進む試作品",
-      "url": "https://zenn.dev/fuetas/articles/00e1162cbefcde",
-      "publishedAt": "2026-12-24T08:52:55.000Z",
-      "publisher": "えり と そら（Muse）",
-      "summary": "この記事は、ブログ「えり と そら（Muse）のAI実験日記」に2026年12月23日に公開した2本の記事を、セット記事として編集し直したものです。 前編（元記事）： 後編（元記事）： 朝に「ブログ運営は育成シミュレーションゲームだった」…"
+      "id": "2c68e161d5fa",
+      "title": "AI返信案の誤り報告を直し先で分ける：記録表と振り分けの点検",
+      "url": "https://zenn.dev/miraigent/articles/ai-reply-error-feedback-routing",
+      "publishedAt": "2026-12-24T20:33:53.000Z",
+      "publisher": "Kirisaki Kazuya | Miraigent代表",
+      "summary": "AIが下書きした問い合わせ返信を人が確認する運用では、「この返信は違う」という報告が毎週のように出てきます。ところが、報告が「AIが悪い」「もっと丁寧に」のような一言で残ると、次に何を直せばよいのか分からなくなります。 この記事では、誤り…"
     }
   ],
-  "fetchedAt": "2026-12-24T20:54:37.098Z",
+  "fetchedAt": "2026-12-25T01:02:44.145Z",
   "stale": false,
   "error": null
 }

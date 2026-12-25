@@ -6,20 +6,12 @@
   "category": "ai",
   "items": [
     {
-      "id": "46e195e82770",
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "url": "https://huggingface.co/papers/2612.39766",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack …",
-      "score": 191
-    },
-    {
       "id": "6b04ccae1048",
       "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
       "url": "https://huggingface.co/papers/2612.38888",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through…",
-      "score": 15
+      "score": 18
     },
     {
       "id": "8504c9007624",
@@ -27,7 +19,15 @@
       "url": "https://huggingface.co/papers/2612.39608",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the n…",
-      "score": 5
+      "score": 10
+    },
+    {
+      "id": "0bbf3ae7edf1",
+      "title": "Neural Cellular Automata for Combinatorial Optimization",
+      "url": "https://huggingface.co/papers/2612.37874",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated anneali…",
+      "score": 2
     },
     {
       "id": "1a9198239269",
@@ -38,11 +38,19 @@
       "score": 2
     },
     {
-      "id": "0bbf3ae7edf1",
-      "title": "Neural Cellular Automata for Combinatorial Optimization",
-      "url": "https://huggingface.co/papers/2612.37874",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated anneali…",
+      "id": "977f89ed0a75",
+      "title": "Meta-Learning Adaptations for Pretrained Language Models",
+      "url": "https://huggingface.co/papers/2612.23287",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Can a language model learn a classification task from examples once and then classify new cases without reading those e…",
+      "score": 2
+    },
+    {
+      "id": "856b2b4e6125",
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "url": "https://huggingface.co/papers/2612.39594",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in…",
       "score": 1
     },
     {
@@ -54,11 +62,19 @@
       "score": 1
     },
     {
-      "id": "977f89ed0a75",
-      "title": "Meta-Learning Adaptations for Pretrained Language Models",
-      "url": "https://huggingface.co/papers/2612.23287",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Can a language model learn a classification task from examples once and then classify new cases without reading those e…",
+      "id": "922f2eb5fc57",
+      "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+      "url": "https://huggingface.co/papers/2612.37769",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players …",
+      "score": 1
+    },
+    {
+      "id": "7e5829ae4cf1",
+      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+      "url": "https://huggingface.co/papers/2612.39004",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing t…",
       "score": 1
     },
     {
@@ -84,25 +100,9 @@
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "summary": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-comm…",
       "score": 0
-    },
-    {
-      "id": "922f2eb5fc57",
-      "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
-      "url": "https://huggingface.co/papers/2612.37769",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players …",
-      "score": 0
-    },
-    {
-      "id": "7e5829ae4cf1",
-      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
-      "url": "https://huggingface.co/papers/2612.39004",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing t…",
-      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-24T20:54:36.950Z",
+  "fetchedAt": "2026-12-25T01:02:44.003Z",
   "stale": false,
   "error": null
 }
