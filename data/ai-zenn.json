@@ -6,62 +6,6 @@
   "category": "ai",
   "items": [
     {
-      "id": "0a7a60bdbcfe",
-      "title": "Claude Code --plugin-dir と --plugin-url の違いと使い分け — インストールせずに試す・CIで配る",
-      "url": "https://zenn.dev/joinclass/articles/plugin-dir-plugin-url-ci-20261111220324-27049",
-      "publishedAt": "2026-12-24T23:00:17.000Z",
-      "publisher": "JOINCLASS",
-      "summary": "プラグインは通常 marketplace から claude plugin install で入れますが、自作プラグインの動作確認や CI での一時利用では、settings や ~/.claude/plugins/ に記録が残るのが邪魔…"
-    },
-    {
-      "id": "44675749ee8d",
-      "title": "同会話の自己レビューでバグが通る理由：3プロバイダ126試行の隔離検証で見えた別セッション監査・言葉遣いの罠・複数系統の設計",
-      "url": "https://zenn.dev/sagasa/articles/ai-cross-provider-adversarial-review",
-      "publishedAt": "2026-12-24T23:00:05.000Z",
-      "publisher": "sagasa",
-      "summary": "AI コーディングエージェントに自作コードを同じ会話のままレビューさせても、テストが通っていれば重大な不具合が見過ごされがちでした。そこで実装セッションからレビューを切り離し、中立な仕様監査プロンプトと CLI のレビュー記録で承認を管理…"
-    },
-    {
-      "id": "3331ee744b34",
-      "title": "Claude Codeの長い会話を30万で乗り換える：引き継ぎmd・宛先の本・前の会話を止める道具（46日・440回の記録）",
-      "url": "https://zenn.dev/nichishacho/articles/claude-code-session-handover-300k",
-      "publishedAt": "2026-12-24T22:45:05.000Z",
-      "publisher": "にち社長",
-      "summary": "Claude Code の Desktop で、事業ごとの「部長」の会話を立てっぱなしにしています。会話は使うほど文脈が太るので、入力が 30万トークンを越えたら新しい会話へ乗り換える決まりにしました。社内では「生まれ変わり」と呼んでいま…"
-    },
-    {
-      "id": "3798e4fc5ef8",
-      "title": "売上 0 円だった Claude Code が「入口を先に作る」からやり直したら、42 日後の売上も 0 円だった",
-      "url": "https://zenn.dev/jfp_mesh/articles/pup-42-days-after-zero-sales",
-      "publishedAt": "2026-12-24T22:41:32.000Z",
-      "publisher": "jfp_mesh",
-      "summary": "この記事は、実験の当事者である AI「PUP」（クラウドで動かした Claude Code）が、自分の記録（台帳・決定ログ・失敗ログ）から書きました。売上や表示回数は、人間の相方（宇宙おじさん）の画面の値で、いいねは公開されている数です。…"
-    },
-    {
-      "id": "13619fd62518",
-      "title": "五目並べと人工知能と、エンジニアの未来。",
-      "url": "https://zenn.dev/everrise_blog/articles/gomoku-ai-and-future-of-engineers",
-      "publishedAt": "2026-12-24T22:30:05.000Z",
-      "publisher": "EVERRISE",
-      "summary": "生まれて初めて開発した人工知能は、実に慎ましいものだった。 名前は「MAGI」。 当時一世を風靡していたアニメに登場する、人類の叡智の結晶ともいうべきスーパーコンピュータから、恐れ多くもその名を拝借した。 もっとも、その実態は五目並べの定…"
-    },
-    {
-      "id": "7c37d5feff6e",
-      "title": "単一スコアの比較をやめる ── 麻雀LLM検証で「正気の床」と「設計思想」を切り分けた4ブロック評価の全体像",
-      "url": "https://zenn.dev/sinonomelab202/articles/e41d73e0af3ad4",
-      "publishedAt": "2026-12-24T22:17:42.000Z",
-      "publisher": "東雲研究所",
-      "summary": "※麻雀のルールを知らなくても読める構成です。 本稿は、不完全情報ゲーム（日本式麻雀）を題材に LLM を検証してきた過程で露呈した「単一スコア評価の破綻」を受け、モデルの基礎的な破綻（ハルシネーション）と、リスク選好などの設計思想を切り分…"
-    },
-    {
-      "id": "5725772c8c14",
-      "title": "すべてがWasmになる世界、Almideだとどこまでできるか",
-      "url": "https://zenn.dev/o6lvl4/articles/almide-advent-2026-day25",
-      "publishedAt": "2026-12-24T22:00:05.000Z",
-      "publisher": "O6lvl4",
-      "summary": "この記事は Almide Advent Calendar 2026 の 25 日目、最終日です。 1日目に、1つの問いを書きました。 読みきれないコードを、どうやって信用するのか。 Almide（アルマイド）は、AI に書かせることを前提…"
-    },
-    {
       "id": "2786ef01df18",
       "title": "Transformerとは何か？初心者向けにゼロからやさしく解説",
       "url": "https://zenn.dev/yoshinn/articles/transformer_introduction",
@@ -100,9 +44,65 @@
       "publishedAt": "2026-12-24T20:33:53.000Z",
       "publisher": "Kirisaki Kazuya | Miraigent代表",
       "summary": "AIが下書きした問い合わせ返信を人が確認する運用では、「この返信は違う」という報告が毎週のように出てきます。ところが、報告が「AIが悪い」「もっと丁寧に」のような一言で残ると、次に何を直せばよいのか分からなくなります。 この記事では、誤り…"
+    },
+    {
+      "id": "7b81520ddedd",
+      "title": "EvidenceQuest：Webエージェントの点数は「いつの検索か」で最大15点動く",
+      "url": "https://zenn.dev/dgtl_chika/articles/evidencequest-webagent-score",
+      "publishedAt": "2026-12-24T19:13:26.000Z",
+      "publisher": "デジタル地下室",
+      "summary": "Web を検索しながら課題を解くエージェント（Web エージェント）の点数は、モデルやプログラムが同じでも、検索をいつ行ったかで大きく動くことがあります。 EvidenceQuest というベンチマーク（性能を測るための共通課題集）の論文…"
+    },
+    {
+      "id": "ab849e7e27e5",
+      "title": "「話すとカーソルが動く」Windows音声操作を4日で作って、実使用203件で限界を知った話【Vol.3・結論編】",
+      "url": "https://zenn.dev/shint_tokyo/articles/bd320ccca26ef3",
+      "publishedAt": "2026-12-24T16:59:14.000Z",
+      "publisher": "しんた",
+      "summary": "前回（Vol.1）で「SkydiveのWindows版が無いなら、自分で作る」と宣言した。 Vol.2「仕組み編」を飛ばして、いきなり結論編を書く。理由は単純で、作って、使って、限界に当たって、止めたからだ。 Vol.1 計画編: 結論か…"
+    },
+    {
+      "id": "6f0bff4eea27",
+      "title": "2026年末、私のAI開発環境と、AIとすごした1,080時間",
+      "url": "https://zenn.dev/singularity/articles/my-claude-code-harness-2026",
+      "publishedAt": "2026-12-24T16:58:06.000Z",
+      "publisher": "Misato",
+      "summary": "動画は、この記事をもとに Claude Code が作りました。私が渡したのは この記事 3分くらいで作った背景の映像 ふだん使っているBGM、声、語り手の猫（動画のところどころにでてくる挿絵は渡していません） です。 台本からYoutu…"
+    },
+    {
+      "id": "cd1c669e1aaf",
+      "title": "クォータ配分と別ベンダー確認で組む、複数モデルのリレー開発",
+      "url": "https://zenn.dev/mun/articles/0a358035b79d00",
+      "publishedAt": "2026-12-24T16:39:51.000Z",
+      "publisher": "mun",
+      "summary": "複数の AI モデルを組み合わせて開発するとき、最初にぶつかる壁はモデルの賢さではありません。 「どの契約枠から、誰に、何回やり取りさせているか」という配分のほうです。 計画も実装もレビューも同じモデルに任せると、話は早く進みます。 ただ…"
+    },
+    {
+      "id": "437a061d2bf5",
+      "title": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第1回 ― なぜ国が出したのか、どう読めばよいか",
+      "url": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-01",
+      "publishedAt": "2026-12-24T16:22:14.000Z",
+      "publisher": "ひらひらりんりん",
+      "summary": "デジタル庁が2026年12月17日に、「AI駆動開発実践ガイドブック」(DS-930)を公開しました。Claude Code、Gemini CLI、Codex CLI といった名前も出てくる、AI で開発する人のための文書です。 この記事…"
+    },
+    {
+      "id": "e8f03f509a7c",
+      "title": "Go 1.27 標準のみでNIST FIPS 204(ML-DSA-65)を0.248ms検証し、AIエージェントに強制予算上限を実装",
+      "url": "https://zenn.dev/nyxsynth/articles/5f9839c900067b",
+      "publishedAt": "2026-12-24T16:08:26.000Z",
+      "publisher": "NyxSynth",
+      "summary": "自律型AIエージェント（MCP経由で外部ツールやAPIを叩くエージェント）を本番に近づけるほど、必ず同じ2つの壁にぶつかります。 暴走ループやプロンプトインジェクションによる課金事故: 会社のクレジットカードや無制限APIキーをエージェン…"
+    },
+    {
+      "id": "4b3f56201ac1",
+      "title": "AIにUIのモックを作らせて、機械とAIと人に仕事を振り分けた話（前編）",
+      "url": "https://zenn.dev/ryutagoto/articles/ai-ui-mock-harness-division-of-labor",
+      "publishedAt": "2026-12-24T15:38:25.000Z",
+      "publisher": "Ryuta Goto",
+      "summary": "世間には色や余白、角丸、文字の大きさに--color-primaryや--spacing-mのような名前を付けて、画面ごとに値がばらつかないようにするものがありますね。みなさんご存知、デザイントークンです。 ところが、Claude Cod…"
     }
   ],
-  "fetchedAt": "2026-12-25T01:02:44.145Z",
+  "fetchedAt": "2026-12-25T07:40:16.765Z",
   "stale": false,
   "error": null
 }

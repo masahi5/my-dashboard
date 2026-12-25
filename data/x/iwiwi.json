@@ -2,11 +2,38 @@
   "handle": "iwiwi",
   "tweets": [
     {
+      "id": "2136326068600516739",
+      "url": "https://x.com/SakanaAILabs/status/2136326068600516739",
+      "text": "Sakana AIは本日、国内のAI研究開発に関わる2つの取り組みを発表しました。\n\n・国立情報学研究所（NII）と、AIシステムの開発に向けた協定を締結\n・経済産業省・NEDOの研究開発事業を実施する事業者に選定\n\n当社は、事前学習から自社で開発するモデルシリーズ「Sakana Sawara」を打ち出し、 AIエージェント「Sakana Code」や、複数のモデルを協調させる「Sakana Fugu」とあわせて、事前学習からエージェント、オーケストレーションまでのフルスタックの技術をつくっています。NEDOの事業では言語モデルと世界モデルを事前学習から開発し、Sawaraの開発も連携して進めます。\n\nこの技術を、日本の金融や防衛などの分野に加えて、科学研究の重要なインフラとしても、日本の企業として提供していきます。大学や研究機関の研究者が、機密性の高いデータも安全に扱いながらAIで研究の試行錯誤を速め、成果をより早く社会に届けられる環境をつくりたいと考えています。NIIとの共同の取り組みはその一歩となります。\n\n自社でのモデル開発と国内の研究機関との連携を通じて、日本の各産業、公共部門、科学研究コミュニティに貢献してまいります。\n\nsakana.ai/nii-press-release/\nsakana.ai/nedo-sawara/ 🐟",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "authorHandle": "SakanaAILabs",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2135539825520566434",
+      "url": "https://x.com/kosuke_yellow/status/2135539825520566434",
+      "text": "めちゃおもしろかった！iwashi さん仰る通り unknown-unknown を認識出来るのがありがたい。聞くだけでは正直 known-unknown にしか出来ない部分もあったが、今の時代その先は AI に聞いていける\n\n#fukabori 143. 現代の言語モデルはどう作られているのか（前編） / iwiwi",
+      "publishedAt": "2026-12-23T00:55:45.000Z",
+      "authorHandle": "kosuke_yellow",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
       "id": "2135257209324052715",
       "url": "https://x.com/YesThisIsLion/status/2135257209324052715",
       "text": "So AI is now getting so powerful that I have several employees just proving new fundamental computer science, maths and physics theorems... \"as a hobby\"?!(More news coming soon!)\nWhat on earth is 2027 going to bring....",
       "publishedAt": "2026-12-22T06:12:44.000Z",
       "authorHandle": "YesThisIsLion",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2134906041980838323",
+      "url": "https://x.com/mizushika1/status/2134906041980838323",
+      "text": "#fukabori のLLM後半回を聴取。\n事前学習と事後学習の割合、きれいなテキスト判定(圧縮率を見る)など、門外漢にもわかる面白い話を出してくる構成力すごい。\npodcasts.apple.com/jp/podcas…",
+      "publishedAt": "2026-12-21T06:57:19.000Z",
+      "authorHandle": "mizushika1",
       "likeCount": 0,
       "repost": true
     },
@@ -18,6 +45,15 @@
       "authorHandle": "iwiwi",
       "likeCount": 0,
       "repost": false
+    },
+    {
+      "id": "2134121220128075963",
+      "url": "https://x.com/srt_takayuki/status/2134121220128075963",
+      "text": "#fukabori の「現代の言語モデルはどう作られているのか（後編）」が前編に続き面白かったです。データ品質に関わる仕事をしているので、LLMの学習でもデータの質が成果を左右するという話は特に勉強になりました。\n\n事前学習\n- ゲストの秋葉さん(@iwiwi )の見立てでは、データ量はまだ枯渇しきっていない。差がつくのはデータの質\n- 同じ構造のモデルで2019年と2025年のデータを比べると、新しいデータなら約10分の1の学習量で同じくらい賢くなるという結果もある\n- 質の判定には圧縮率も使える。圧縮されすぎる文章は繰り返しが多く、全く圧縮されない文章はノイズに近いので、どちらも除く\n- 言語モデルに同じ内容を別の言い方で書き直させ、それも学習データに加えると、事実を覚えやすくなる\n\n評価\n- OpenAIのチーフサイエンティストが、Perplexity（次の単語をどれだけ正しく予測できるかを示す指標）で知性の進歩を測ろうと提案している\n- OpenAIはこの値を社内の非公開コードで測っている。公開データは学習済みの可能性があるため\n\n事後学習\n- SFT（手本を使う学習）は教科書を読むこと、強化学習は自分で問題を解く実習に近い\n- 強化学習は最終結果で評価できるのが強み。ただ、エージェントが3時間作業しても、得られるのは良かったか悪かったかという1ビットの情報だけ\n\nオープンモデルの構造は公開されるが、学習データの作り方はあまり語られない。秋葉さんによると、そこが一番のノウハウである。\n\nfukabori.fm/episode/144",
+      "publishedAt": "2026-12-19T02:58:43.000Z",
+      "authorHandle": "srt_takayuki",
+      "likeCount": 0,
+      "repost": true
     },
     {
       "id": "2133921032511889775",
@@ -54,45 +90,9 @@
       "authorHandle": "iwiwi",
       "likeCount": 0,
       "repost": false
-    },
-    {
-      "id": "2133336382227788008",
-      "url": "https://x.com/iwashi86/status/2133336382227788008",
-      "text": "#fukabori.fm のep.144を公開しました！\n\n前回に続いて、 @iwiwi さんをゲストに迎え、LLMの事前学習と事後学習の変遷、データ品質や合成データの工夫、Perplexityの再評価、DeepSeek R1以降の強化学習（GRPO等）の仕組みなどについて語っていただいたエピソードです。\n\nご意見・感想などは #fukabori まで！\n\nfukabori.fm/episode/144",
-      "publishedAt": "2026-12-16T23:00:03.000Z",
-      "authorHandle": "iwashi86",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2133335968149385355",
-      "url": "https://x.com/tanat0mo/status/2133335968149385355",
-      "text": "モデル学習でここまで詳しい話ってなかなかないので面白い。\n\n学習データの品質を判定するのに圧縮してみるって考え方があるのか😮\n\nRAGの精度向上にも応用できるのかな🤔\n（FAQツールの品質管理、維持問題…）\n\n#fukaborifm\nopen.spotify.com/episode/2o2…",
-      "publishedAt": "2026-12-16T22:58:24.000Z",
-      "authorHandle": "tanat0mo",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2131948618299081049",
-      "url": "https://x.com/iwiwi/status/2131948618299081049",
-      "text": "新刊『AHC入門』を @thun_c さんよりご恵贈頂きました！\n\n前作に続き、コードや実験結果がしっかり載っており、ちゃんとスコアが出せるところまでやる、というのが実践的でごまかしがなく唯一無二だなと思いました。ぜひ！",
-      "publishedAt": "2026-12-13T03:05:34.000Z",
-      "authorHandle": "iwiwi",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2130503232602653161",
-      "url": "https://x.com/HigurashiAI/status/2130503232602653161",
-      "text": "Haru-122BのAPIを、ウェイトリストに登録いただいた方に無償で開放しました！\n\n122Bを動かすGPUがなくても、Haruの音声対話を自分のアプリやサービスに組み込めます。\n\nAPIでできること\n・WebRTCによる双方向のリアルタイム音声対話\n・キャラクターやそのボイスを登録、指定した通話\n・人物設定、ユーザーとの関係、会話の状況、相づちの多さの指定\n・日本語や英語など9言語から話す言語の選択\n・ユーザーとモデルの発話の文字起こし\n\n開放した方には、メールでお知らせしています。登録済みの方は、メールをご確認ください。",
-      "publishedAt": "2026-12-09T03:22:08.000Z",
-      "authorHandle": "HigurashiAI",
-      "likeCount": 0,
-      "repost": true
     }
   ],
-  "fetchedAt": "2026-12-25T01:03:10.944Z",
+  "fetchedAt": "2026-12-25T07:40:37.869Z",
   "stale": false,
   "error": null
 }

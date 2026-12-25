@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "6b04ccae1048",
-      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-      "url": "https://huggingface.co/papers/2612.38888",
+      "id": "b002c693d722",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "url": "https://huggingface.co/papers/2612.39353",
       "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through…",
-      "score": 18
+      "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward d…",
+      "score": 44
     },
     {
-      "id": "8504c9007624",
-      "title": "Polyphase Looped Language Models",
-      "url": "https://huggingface.co/papers/2612.39608",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the n…",
+      "id": "3de95b163fdf",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding ag…",
+      "score": 23
+    },
+    {
+      "id": "eb7317ff4b39",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interacti…",
+      "score": 21
+    },
+    {
+      "id": "c6e9b3ce5648",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://huggingface.co/papers/2612.41454",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in…",
       "score": 10
     },
     {
-      "id": "0bbf3ae7edf1",
-      "title": "Neural Cellular Automata for Combinatorial Optimization",
-      "url": "https://huggingface.co/papers/2612.37874",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated anneali…",
+      "id": "869935af4760",
+      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+      "url": "https://huggingface.co/papers/2612.41441",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plau…",
+      "score": 9
+    },
+    {
+      "id": "5ddad2d56f96",
+      "title": "Nesterov Policy Optimization",
+      "url": "https://huggingface.co/papers/2612.41057",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language mode…",
+      "score": 6
+    },
+    {
+      "id": "22bb62359834",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "url": "https://huggingface.co/papers/2612.41332",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to eval…",
+      "score": 5
+    },
+    {
+      "id": "ae23f88efa7b",
+      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+      "url": "https://huggingface.co/papers/2612.39173",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increas…",
+      "score": 4
+    },
+    {
+      "id": "9c0e86606276",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "url": "https://huggingface.co/papers/2612.40097",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers …",
       "score": 2
     },
     {
-      "id": "1a9198239269",
-      "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
-      "url": "https://huggingface.co/papers/2612.28568",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source,…",
+      "id": "594f55f63a50",
+      "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+      "url": "https://huggingface.co/papers/2612.33738",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "summary": "General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, a…",
       "score": 2
     },
     {
-      "id": "977f89ed0a75",
-      "title": "Meta-Learning Adaptations for Pretrained Language Models",
-      "url": "https://huggingface.co/papers/2612.23287",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Can a language model learn a classification task from examples once and then classify new cases without reading those e…",
-      "score": 2
-    },
-    {
-      "id": "856b2b4e6125",
-      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-      "url": "https://huggingface.co/papers/2612.39594",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in…",
+      "id": "7d995a9e5b2c",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "url": "https://huggingface.co/papers/2612.40532",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands…",
       "score": 1
     },
     {
-      "id": "90f03e07031c",
-      "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
-      "url": "https://huggingface.co/papers/2612.35372",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker locali…",
+      "id": "69fa5a187537",
+      "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+      "url": "https://huggingface.co/papers/2612.30876",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers e…",
       "score": 1
-    },
-    {
-      "id": "922f2eb5fc57",
-      "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
-      "url": "https://huggingface.co/papers/2612.37769",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players …",
-      "score": 1
-    },
-    {
-      "id": "7e5829ae4cf1",
-      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
-      "url": "https://huggingface.co/papers/2612.39004",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing t…",
-      "score": 1
-    },
-    {
-      "id": "fb046626b753",
-      "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
-      "url": "https://huggingface.co/papers/2612.33904",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, l…",
-      "score": 1
-    },
-    {
-      "id": "ebf2672d29f1",
-      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
-      "url": "https://huggingface.co/papers/2612.39690",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its co…",
-      "score": 1
-    },
-    {
-      "id": "5b141d19bed2",
-      "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
-      "url": "https://huggingface.co/papers/2612.36801",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-comm…",
-      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-25T01:02:44.003Z",
+  "fetchedAt": "2026-12-25T07:40:16.667Z",
   "stale": false,
   "error": null
 }
