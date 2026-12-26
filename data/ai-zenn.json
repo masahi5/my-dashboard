@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "f65b9e1ef669",
-      "title": "危険な仕事より先に、なぜAIは文章や画像を作るのか",
-      "url": "https://zenn.dev/aqiu/articles/a4db49f186bbac",
-      "publishedAt": "2026-12-26T04:19:05.000Z",
-      "publisher": "aqiu",
-      "summary": "ロボットは鉱山で働き、有害廃棄物を処理し、海からプラスチックを回収するべきだ。芸術や本、プレゼン資料を私たちの代わりに作るためではない。 私たちはいったい何をしているのだろう。 機械は人間のように考え、感じることを学んでいる。一方の人間は…"
+      "id": "fb20dbae0c4e",
+      "title": "AIに423ページの比較サイトを作らせて、レビューで見つけた事故と、止め方",
+      "url": "https://zenn.dev/ai_banzuke/articles/fef39fe46920e4",
+      "publishedAt": "2026-12-26T09:50:59.000Z",
+      "publisher": "AI番付",
+      "summary": "AIツール120件・291プランを比べるサイトを、AIエージェントに作らせて運用しています。ページ数は最大で423ページまで増えました。コードは動きます。デプロイも通ります。表示も崩れません。 それでも事故は起きました。しかも全部、「エラ…"
     },
     {
-      "id": "3463a05168ef",
-      "title": "返事が要るメールだけを出す AI 秘書「側用人」を、朝の 5 時間で作って公開するまで",
-      "url": "https://zenn.dev/kisaburo_y/articles/sobayonin-v1-in-a-morning",
-      "publishedAt": "2026-12-26T04:15:44.000Z",
-      "publisher": "山田喜三郎@半角斎",
-      "summary": "思いつきの翌朝から、初号機、改良、無償化、公開、v1.0 の宣言まで（2026-12-26 の AI との会話、AS IS） このページは、作者が AI（Claude Code）と「側用人（そばようにん）」を作った朝の会話そのままです。作…"
+      "id": "bd06ee6609de",
+      "title": "AIエージェントに仕事を任せると手戻りが増える理由と「指示書の型」",
+      "url": "https://zenn.dev/manga_kanri_lab/articles/f3fca194de3ad4",
+      "publishedAt": "2026-12-26T09:50:45.000Z",
+      "publisher": "まんが管理ラボ",
+      "summary": "指示が曖昧で、AIが勝手に範囲を広げる 例：「サイトを改善して」とだけ頼むと、頼んでいないページまで書き換え、頼んでいない判断（価格変更、公開設定）まで進めてしまう。 前回の文脈が引き継がれず、同じ判断を何度もやり直す 例：先週決めた表記…"
     },
     {
-      "id": "73cff3c37d45",
-      "title": "体重計の表示をカメラで読み取る：切り替わる8項目を動画と画像認識AIで記録するWebアプリの作り方",
-      "url": "https://zenn.dev/plinux/articles/scale-display-recording",
-      "publishedAt": "2026-12-26T04:11:05.000Z",
-      "publisher": "Meister-T",
-      "summary": "個人ブログ「Fun to Cloud」に書いた記事の並行投稿です。原文はこちらです。 結論から言うと、表示が自動で切り替わる体重体組成計は、写真1枚ではなく短い動画を一時的に録画し、フレームを切り出して画像認識AIに読ませる方式が確実です…"
+      "id": "1ff98da0cbb6",
+      "title": "LLMの返答を要素IDで構造化する",
+      "url": "https://zenn.dev/sohohold/articles/llm-response-element-ids",
+      "publishedAt": "2026-12-26T09:47:19.000Z",
+      "publisher": "sohohold",
+      "summary": "LLMの長い返答に対して「2つ目のコードブロックの3行目」「さっきの案の後半」と言葉で場所を指定するのは面倒ですし、LLMが別の箇所と取り違えることもよくあります。 もうひとつ厄介なのが、ログや検索で確認した事実とモデルの推測が同じトーン…"
     },
     {
-      "id": "ce5e57ac0d46",
-      "title": "Cloudflare Workers Workflowsで作るAI動画生成のマルチプロバイダ・フェイルオーバー設計（TypeScript）",
-      "url": "https://zenn.dev/yardvicc/articles/cdd304a7acc785",
-      "publishedAt": "2026-12-26T03:50:14.000Z",
-      "publisher": "Yard Vicc",
-      "summary": "4秒〜30秒の音声付き720p/1080p AI動画生成パイプラインを Cloudflare Workers Workflows 上で運用する場合、単純な2秒間隔のポーリング実装では本番環境ですぐに2つの壁にぶつかります。 上流キューの「…"
+      "id": "af1f78850cd5",
+      "title": "MCP不要でWeb版AIからObsidian LLM Wikiを更新する：Myers Diff・CAS衝突検知・分割ZIP解析の実装",
+      "url": "https://zenn.dev/jackiejlzw/articles/057d653e726e89",
+      "publishedAt": "2026-12-26T09:37:36.000Z",
+      "publisher": "Jackie Ding",
+      "summary": "今年に入ってから、Andrej Karpathy氏が提唱した「LLM Wiki（会話や資料を静的なMarkdown知識ベースへ継続的にコンパイルしていく手法）」をObsidianで組む記事をZennやQiitaでもよく見かけるようになりま…"
     },
     {
-      "id": "465b8143af18",
-      "title": "CLAUDE.mdに文体ルールを42件貼るのをやめました。編集差分から学びMCPで渡す「Bragi」の実測ベンチマークと設計",
-      "url": "https://zenn.dev/kreutzer000/articles/3e85d3bb218682",
-      "publishedAt": "2026-12-26T03:48:42.000Z",
-      "publisher": "T.Kato @CData｜AI×マーケ／MCPウォッチ",
-      "summary": "管理用の YAML を除いて文体ルール 42 件を CLAUDE.md に貼る場合より、修正例も添える Bragi のほうが、AI に渡す文章は 30〜137% 長くなりました。それでも Bragi を使いたいのは、原稿を直したときに「こ…"
+      "id": "6801366c8246",
+      "title": "2026年、AIを使ってどんなバリューを出せたのか。自分の頼み方も振り返ってみた",
+      "url": "https://zenn.dev/kazuya_ito_noi/articles/ad24bed9a6f055",
+      "publishedAt": "2026-12-26T09:36:36.000Z",
+      "publisher": "Noi",
+      "summary": "こんにちは。TimeTreeの伊藤です。 昨年のAdvent Calendarでは、データ処理におけるGeminiとClaudeの使い分けについて書きました。 今年は仕事でも個人開発でも、Cursor、Claude Code、Codex、…"
     },
     {
-      "id": "0bb44a2ed45d",
-      "title": "Intl.Segmenterがカタカナを割る問題と、日本語の質問を英語の記録に届かせる検索経路",
-      "url": "https://zenn.dev/heinrichneb/articles/961c18e0ee439b",
-      "publishedAt": "2026-12-26T03:30:03.000Z",
-      "publisher": "Heinrich Neb",
-      "summary": "先に実験です。Node.js 22.16.0の Intl.Segmenter に、技術文を渡します。 出力です。 マイグレーション が マイ グレー ション に割れています。この3つで英語の記録 migration を探しても、単語は1つ…"
+      "id": "c1c580349a55",
+      "title": "AI の見張りに抜け道ができていた話。原因はたった2文字の「OR」だった",
+      "url": "https://zenn.dev/aiworkcanvas/articles/stop-rules-before-allow-rules",
+      "publishedAt": "2026-12-26T09:25:27.000Z",
+      "publisher": "AI-Work-Canvas",
+      "summary": "私の Claude Code には、コマンドを打つ直前に危ない物を止める、小さな見張りが付いています。私はコードが読めないので、作ったのも直したのも Claude Code です。 その見張りに、抜け道がありました。「OR」が「for」の…"
     },
     {
-      "id": "7e9a3ddde2f1",
-      "title": "ソフトウェアファクトリーを目指してプロダクトを回すためにやったこと・やめたこと",
-      "url": "https://zenn.dev/pubtech/articles/230c682377a693",
-      "publishedAt": "2026-12-26T03:28:30.000Z",
-      "publisher": "gens",
-      "summary": "おそらく今年、多くのエンジニアが目指していた開発スタイルは ソフトウェアファクトリー だったのかなと思います。 potetoさんがこちらで言及されている内容も参考にしつつ、自分がいまメインで見ているプロダクトを少人数で速く・安全に回し続け…"
+      "id": "eca843ebf07e",
+      "title": "ExcalidrawでAIと協働して手触り感のある図を描こう",
+      "url": "https://zenn.dev/northward/articles/hand-drawn-diagrams-with-excalidraw",
+      "publishedAt": "2026-12-26T09:00:05.000Z",
+      "publisher": "Northward",
+      "summary": "ブログなどでちょっとした図を描きたいとき、Mermaidがよく使われます。Mermaidは記法が簡単で便利なツールですが、どうしても堅い見た目になってしまいます。 そこでExcalidrawとcoleam00/excalidraw-dia…"
     },
     {
-      "id": "8132b1beb61f",
-      "title": "本番AIの守り方：デモとシステムの違い",
-      "url": "https://zenn.dev/aiinfralab/articles/39340053590364",
-      "publishedAt": "2026-12-26T03:27:53.000Z",
-      "publisher": "AI系统守门人 | Systems Gatekeeper",
-      "summary": "AIのデモは、うまくいく場面を見せるためのものです。入力は整い、ネットワークは安定し、操作する人も手順を知っています。けれど本番では、想定外の入力、ノードの不調、権限の取り違え、誰が何を変更したのか分からない状態が同時に起こります。 だか…"
+      "id": "cb11e5598682",
+      "title": "QAのAIエージェントエンジニアリングの理想と現実 ～制約ごとのプラクティスについて～",
+      "url": "https://zenn.dev/barus_qa/articles/8a10b397cb1789",
+      "publishedAt": "2026-12-26T09:00:05.000Z",
+      "publisher": "barus_qa",
+      "summary": "この記事は「Agile and DevOps Transformation Stories in Wingarc1st Advent Calendar 2026」の20日目(の予定だった)の記事です。 コンチュワ、ウイングアーク１ｓｔ株式…"
     },
     {
-      "id": "4896888b1d25",
-      "title": "生成AIの4K高画質化コストを削る設計｜原生1K（5〜10クレジット）× 0クレジットHD拡大＆SVG化で月額固定費ゼロ運用",
-      "url": "https://zenn.dev/voidreign/articles/38660e5ebad078",
-      "publishedAt": "2026-12-26T03:18:06.000Z",
-      "publisher": "ソラ",
-      "summary": "AI画像生成や商品ビジュアル制作で地味に効いてくるのが、「最初から高解像度で回すとガチャ代が跳ね上がる」「Magnific AI などの専用アップスケーラーは月額 $39〜 と固定費が重い」 というコスト構造です。 先に結論と実測ツールを…"
+      "id": "b1757e11feab",
+      "title": "Enterprise AI Agent Adoption in 2026: Funding, Architecture & ROI",
+      "url": "https://zenn.dev/gnfunding/articles/79b4b4867017e3",
+      "publishedAt": "2026-12-26T08:53:30.000Z",
+      "publisher": "Growth Navigate Funding",
+      "summary": "Software engineering and operations teams spent 2024 and 2025 experimenting with chat interfaces wrapped around large l…"
     },
     {
-      "id": "6565567df084",
-      "title": "「Supabase」「Qwen」「vLLM」「Godot」… 英語ミーティングで間違えやすい AI・開発用語 24 選の正しい発音と語源",
-      "url": "https://zenn.dev/kirkban/articles/1da90098da9201",
-      "publishedAt": "2026-12-26T03:14:37.000Z",
-      "publisher": "kirkban",
-      "summary": "ドキュメントや GitHub の README では毎日見かけているのに、いざ英語ミーティングや勉強会の LT で声に出した瞬間「あれ、これで合っていたっけ？」と手が止まる AI・開発用語は意外と多いです。 私自身、海外エンジニアとの通話…"
+      "id": "64427fb82e22",
+      "title": "Sonnet 5.6のhighは、Opus 5.6が40回見逃したバグを5回とも見つけた：仕込んだ8個のバグで再計測",
+      "url": "https://zenn.dev/matt_cheegyuu/articles/721aac1d31b0d0",
+      "publishedAt": "2026-12-26T08:47:34.000Z",
+      "publisher": "Matt",
+      "summary": "この記事はAIアシスタントの手を借りて書いています。コードと数字はリポジトリの内容で、1つずつ照合しました。 12月21日にClaude Opus 5.6とSonnet 5.6が出ました。Sonnet 5.6はclaude.aiの無料プラ…"
     },
     {
-      "id": "8db356250fd7",
-      "title": "声で頼むと、ロボットアームがレモンとみかんをカゴに入れた — Skydive × SO-101",
-      "url": "https://zenn.dev/oggata/articles/b2d914b072b798",
-      "publishedAt": "2026-12-26T03:09:14.000Z",
-      "publisher": "Fumitoshi Ogata 緒方文俊",
-      "summary": "画面を見てクリックする AI エージェント Skydive に、ロボットアームの操作パネルを渡してみた。声で頼むと、机の上のレモンとみかんを順に掴んで、カゴに入れてくれた。 ロボット用の学習は一切していない。 デモの収集もファインチューン…"
+      "id": "9322d12293ca",
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "publishedAt": "2026-12-26T08:42:17.000Z",
+      "publisher": "karamage",
+      "summary": "Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残…"
     },
     {
-      "id": "98cb6759c457",
-      "title": "AI が作った物を置ける売り場を、原文21本で調べた（入った額は0.01ドルから月345ドル）",
-      "url": "https://zenn.dev/lovebird/articles/8f2c814f8aa8ff",
-      "publishedAt": "2026-12-26T03:00:05.000Z",
-      "publisher": "buncho",
-      "summary": "Claude Code に「自分で稼いで」と頼む実験をしています（途中経過はこちら）。売上はまだ0円です。 そこで、AI が作った物を、人の手をなるべく使わずに置ける売り場はどこかを、Claude Code に調べさせました。お金が入った…"
+      "id": "c44a335d2790",
+      "title": "Designing a Two-Step AI Songwriter Flow for Non-Musicians",
+      "url": "https://zenn.dev/greatmusicai/articles/aa09ba711ef534",
+      "publishedAt": "2026-12-26T08:35:18.000Z",
+      "publisher": "GreatMusic AI",
+      "summary": "Most people who want original background music or a custom vocal song do not know DAW tools or music theory. GreatMusic…"
     }
   ],
-  "fetchedAt": "2026-12-26T06:41:43.919Z",
+  "fetchedAt": "2026-12-26T13:45:22.334Z",
   "stale": false,
   "error": null
 }
