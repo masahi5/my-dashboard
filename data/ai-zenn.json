@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "8642e08d9be5",
-      "title": "1枚の顔写真から多言語のYouTube Shorts解説動画を量産するワークフロー",
-      "url": "https://zenn.dev/jenniferbrooks/articles/08f693375f13a4",
-      "publishedAt": "2026-12-25T12:33:49.000Z",
-      "publisher": "Jennifer Brooks",
-      "summary": "短い解説動画を複数の言語で出したいとき、私が最初に考えるのは「毎回撮影するのか」ということです。言語ごとに出演者を用意したり、同じ人が何度も撮り直したりするのは、短い動画ほど負担が大きく感じられます。そこで、1枚の顔写真を起点にして、言語…"
+      "id": "f65b9e1ef669",
+      "title": "危険な仕事より先に、なぜAIは文章や画像を作るのか",
+      "url": "https://zenn.dev/aqiu/articles/a4db49f186bbac",
+      "publishedAt": "2026-12-26T04:19:05.000Z",
+      "publisher": "aqiu",
+      "summary": "ロボットは鉱山で働き、有害廃棄物を処理し、海からプラスチックを回収するべきだ。芸術や本、プレゼン資料を私たちの代わりに作るためではない。 私たちはいったい何をしているのだろう。 機械は人間のように考え、感じることを学んでいる。一方の人間は…"
     },
     {
-      "id": "f731d4fe0f39",
-      "title": "HypePaper：論文を読む人・書く人のためのAIエージェント型リサーチツール",
-      "url": "https://zenn.dev/ca1773130n/articles/cf38a40631c811",
-      "publishedAt": "2026-12-25T12:24:23.000Z",
-      "publisher": "Eddie",
-      "summary": "分野にもよりますが、arXivには毎日何十本も新しい論文が上がってきます。人気の分野だと1日に数百本という日もあります。AIのおかげで実装も実験も速くなったし、エージェントに研究を手伝わせるのも当たり前になってきたからでしょうか。3〜6か…"
+      "id": "3463a05168ef",
+      "title": "返事が要るメールだけを出す AI 秘書「側用人」を、朝の 5 時間で作って公開するまで",
+      "url": "https://zenn.dev/kisaburo_y/articles/sobayonin-v1-in-a-morning",
+      "publishedAt": "2026-12-26T04:15:44.000Z",
+      "publisher": "山田喜三郎@半角斎",
+      "summary": "思いつきの翌朝から、初号機、改良、無償化、公開、v1.0 の宣言まで（2026-12-26 の AI との会話、AS IS） このページは、作者が AI（Claude Code）と「側用人（そばようにん）」を作った朝の会話そのままです。作…"
     },
     {
-      "id": "e9bc774da09a",
-      "title": "AI駆動開発が上手くいかない過去の私への叙述",
-      "url": "https://zenn.dev/qajoule/articles/b30e32b9e6325b",
-      "publishedAt": "2026-12-25T12:22:24.000Z",
-      "publisher": "椎名一霤",
-      "summary": "AIが間違える、嘘をつく、同じミスを繰り返す、忘れる、抜け漏れがでる。これらは大体防げます。これをやりたくないならば、あなたに「開発」はまだ早い。人間が積み上げてきたあらゆるシステムに今まさに脆弱性が発見され続け、個人情報は漏洩している。…"
+      "id": "73cff3c37d45",
+      "title": "体重計の表示をカメラで読み取る：切り替わる8項目を動画と画像認識AIで記録するWebアプリの作り方",
+      "url": "https://zenn.dev/plinux/articles/scale-display-recording",
+      "publishedAt": "2026-12-26T04:11:05.000Z",
+      "publisher": "Meister-T",
+      "summary": "個人ブログ「Fun to Cloud」に書いた記事の並行投稿です。原文はこちらです。 結論から言うと、表示が自動で切り替わる体重体組成計は、写真1枚ではなく短い動画を一時的に録画し、フレームを切り出して画像認識AIに読ませる方式が確実です…"
     },
     {
-      "id": "4a3ede4664c5",
-      "title": "Unreal EditorをAIに操作させても、マウスを奪わせない。命令ファイルを置くだけの仕組みをPythonで作る",
-      "url": "https://zenn.dev/nishi0001/articles/unreal-editor-python-file-inbox",
-      "publishedAt": "2026-12-25T12:22:17.000Z",
-      "publisher": "西原一輝",
-      "summary": "「勝手にマウスを奪われて、戻される」。AIコーディングエージェントに Unreal Editor を操作させながら、私が Chrome で別の作業をしていたときのことです。 測ってみると、AIが命令を1回実行しただけで、カーソルが約2,0…"
+      "id": "ce5e57ac0d46",
+      "title": "Cloudflare Workers Workflowsで作るAI動画生成のマルチプロバイダ・フェイルオーバー設計（TypeScript）",
+      "url": "https://zenn.dev/yardvicc/articles/cdd304a7acc785",
+      "publishedAt": "2026-12-26T03:50:14.000Z",
+      "publisher": "Yard Vicc",
+      "summary": "4秒〜30秒の音声付き720p/1080p AI動画生成パイプラインを Cloudflare Workers Workflows 上で運用する場合、単純な2秒間隔のポーリング実装では本番環境ですぐに2つの壁にぶつかります。 上流キューの「…"
     },
     {
-      "id": "80a93af03849",
-      "title": "AIに競馬を3,142レース予想させたら、「1番人気の複勝を買うだけ」に負けた",
-      "url": "https://zenn.dev/zentou_log/articles/e0b08048094037",
-      "publishedAt": "2026-12-25T12:19:44.000Z",
-      "publisher": "競馬全頭ログ",
-      "summary": "日本で開催される競馬を、中央も地方も毎日ぜんぶAIに予想させて、外れも含めてサイトで公開しています。10月26日から12月25日までの61日間で3,142レース。回収率は69.7%でした。 1点100円で買っていたとすると、644,700…"
+      "id": "465b8143af18",
+      "title": "CLAUDE.mdに文体ルールを42件貼るのをやめました。編集差分から学びMCPで渡す「Bragi」の実測ベンチマークと設計",
+      "url": "https://zenn.dev/kreutzer000/articles/3e85d3bb218682",
+      "publishedAt": "2026-12-26T03:48:42.000Z",
+      "publisher": "T.Kato @CData｜AI×マーケ／MCPウォッチ",
+      "summary": "管理用の YAML を除いて文体ルール 42 件を CLAUDE.md に貼る場合より、修正例も添える Bragi のほうが、AI に渡す文章は 30〜137% 長くなりました。それでも Bragi を使いたいのは、原稿を直したときに「こ…"
     },
     {
-      "id": "2598b99c4e99",
-      "title": "TAKTダッシュボードの「タスクの一覧」を作り直しました（v0.4.1）",
-      "url": "https://zenn.dev/kanae_chaika/articles/takt-dashboard-v0-4-0",
-      "publishedAt": "2026-12-25T11:59:09.000Z",
-      "publisher": "Chaika",
-      "summary": "TAKT の run を見張るダッシュボード「takt-dashboard」の v0.4.1 を公開しました。 前回の記事はこちらです。 前回追加したばかりのタスクの一覧を、左のタブと1行に1タスクのリストに作り直しました⭐️ あわせて、…"
+      "id": "0bb44a2ed45d",
+      "title": "Intl.Segmenterがカタカナを割る問題と、日本語の質問を英語の記録に届かせる検索経路",
+      "url": "https://zenn.dev/heinrichneb/articles/961c18e0ee439b",
+      "publishedAt": "2026-12-26T03:30:03.000Z",
+      "publisher": "Heinrich Neb",
+      "summary": "先に実験です。Node.js 22.16.0の Intl.Segmenter に、技術文を渡します。 出力です。 マイグレーション が マイ グレー ション に割れています。この3つで英語の記録 migration を探しても、単語は1つ…"
     },
     {
-      "id": "1217eb6b1242",
-      "title": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話",
-      "url": "https://zenn.dev/o0l/articles/741c50440ac198",
-      "publishedAt": "2026-12-25T11:40:05.000Z",
-      "publisher": "o0l",
-      "summary": "著者: O-l（X: ） GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中） 大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点が…"
+      "id": "7e9a3ddde2f1",
+      "title": "ソフトウェアファクトリーを目指してプロダクトを回すためにやったこと・やめたこと",
+      "url": "https://zenn.dev/pubtech/articles/230c682377a693",
+      "publishedAt": "2026-12-26T03:28:30.000Z",
+      "publisher": "gens",
+      "summary": "おそらく今年、多くのエンジニアが目指していた開発スタイルは ソフトウェアファクトリー だったのかなと思います。 potetoさんがこちらで言及されている内容も参考にしつつ、自分がいまメインで見ているプロダクトを少人数で速く・安全に回し続け…"
     },
     {
-      "id": "6e3b1833df88",
-      "title": "AAT と ArchSig の 1 年を振り返る — 「謎理論」から 60 万行の挫折を越えて SHIGURE へ",
-      "url": "https://zenn.dev/iroha1203/articles/72a64c50e0ac95",
-      "publishedAt": "2026-12-25T11:38:47.000Z",
-      "publisher": "Hiroyuki Nakahata",
-      "summary": "ArchSig アドベントカレンダー 2026 — Day 14（最終日スペシャル） 12/12〜12/25 の全 14 日間で、アーキテクチャ検証 CLI ArchSig v0.6.0 とその背後にある理論を紹介してきました。最終日の今…"
+      "id": "8132b1beb61f",
+      "title": "本番AIの守り方：デモとシステムの違い",
+      "url": "https://zenn.dev/aiinfralab/articles/39340053590364",
+      "publishedAt": "2026-12-26T03:27:53.000Z",
+      "publisher": "AI系统守门人 | Systems Gatekeeper",
+      "summary": "AIのデモは、うまくいく場面を見せるためのものです。入力は整い、ネットワークは安定し、操作する人も手順を知っています。けれど本番では、想定外の入力、ノードの不調、権限の取り違え、誰が何を変更したのか分からない状態が同時に起こります。 だか…"
     },
     {
-      "id": "a84f13d8b6dc",
-      "title": "サブエージェント入門｜Claude Codeで作業を分担させる仕組みを公式ドキュメントで整理",
-      "url": "https://zenn.dev/ai_lab_0358/articles/52d8f1e9b7059d",
-      "publishedAt": "2026-12-25T11:35:00.000Z",
-      "publisher": "AIコーディング速報メモ",
-      "summary": "3行まとめ サブエージェントは、特定の作業を担当する専門のAIアシスタントです。自分のコンテキストで作業し、メインの会話には要約だけを返します 組み込みはExplore（検索・分析）／Plan（計画）／general-purpose（汎用…"
+      "id": "4896888b1d25",
+      "title": "生成AIの4K高画質化コストを削る設計｜原生1K（5〜10クレジット）× 0クレジットHD拡大＆SVG化で月額固定費ゼロ運用",
+      "url": "https://zenn.dev/voidreign/articles/38660e5ebad078",
+      "publishedAt": "2026-12-26T03:18:06.000Z",
+      "publisher": "ソラ",
+      "summary": "AI画像生成や商品ビジュアル制作で地味に効いてくるのが、「最初から高解像度で回すとガチャ代が跳ね上がる」「Magnific AI などの専用アップスケーラーは月額 $39〜 と固定費が重い」 というコスト構造です。 先に結論と実測ツールを…"
     },
     {
-      "id": "517eb11f4d49",
-      "title": "AIがコード作成を委譲し、プルリクエストを確認するときの判断基準",
-      "url": "https://zenn.dev/mokudesignworks/articles/ai-task-delegation-pr-review",
-      "publishedAt": "2026-12-25T11:15:08.000Z",
-      "publisher": "moku.designworks",
-      "summary": "12月23日の21時01分、ライブカメラのサイトで、スターリンクの打ち上げ予定を載せたページに小さな更新がありました。 書き換わったのは、予定を確認した日時だけです。 SpaceXの公式ページには、打ち上げまで約8時間01分というカウント…"
+      "id": "6565567df084",
+      "title": "「Supabase」「Qwen」「vLLM」「Godot」… 英語ミーティングで間違えやすい AI・開発用語 24 選の正しい発音と語源",
+      "url": "https://zenn.dev/kirkban/articles/1da90098da9201",
+      "publishedAt": "2026-12-26T03:14:37.000Z",
+      "publisher": "kirkban",
+      "summary": "ドキュメントや GitHub の README では毎日見かけているのに、いざ英語ミーティングや勉強会の LT で声に出した瞬間「あれ、これで合っていたっけ？」と手が止まる AI・開発用語は意外と多いです。 私自身、海外エンジニアとの通話…"
     },
     {
-      "id": "8b85832fa524",
-      "title": "会計・監査向けAIエージェントの設計原則：公認会計士・星野宇潮が『手続・記録・署名』の3層で境界を引く理由",
-      "url": "https://zenn.dev/ushikundesu/articles/accounting-ai-agent-three-layers",
-      "publishedAt": "2026-12-25T11:12:59.000Z",
-      "publisher": "星野宇潮",
-      "summary": "会計や監査の現場にAIエージェントを入れるとき、最初に決めるべきなのはモデルの選定ではありません。どの工程を機械に渡し、どの痕跡を残し、どこを人間の責任に固定するかの境界です。 公認会計士・税理士／自律型AIエージェント開発者の星野宇潮で…"
+      "id": "8db356250fd7",
+      "title": "声で頼むと、ロボットアームがレモンとみかんをカゴに入れた — Skydive × SO-101",
+      "url": "https://zenn.dev/oggata/articles/b2d914b072b798",
+      "publishedAt": "2026-12-26T03:09:14.000Z",
+      "publisher": "Fumitoshi Ogata 緒方文俊",
+      "summary": "画面を見てクリックする AI エージェント Skydive に、ロボットアームの操作パネルを渡してみた。声で頼むと、机の上のレモンとみかんを順に掴んで、カゴに入れてくれた。 ロボット用の学習は一切していない。 デモの収集もファインチューン…"
     },
     {
-      "id": "04b273262e31",
-      "title": "AI時代のPRDの書き方：要件を「確定・仮説・探索・未決」に分けて、実装で要件を確かめる",
-      "url": "https://zenn.dev/yamato_snow/articles/ai-era-prd-requirement-status",
-      "publishedAt": "2026-12-25T10:42:51.000Z",
-      "publisher": "やまと",
-      "summary": "AI に実装を任せると、コードはびっくりするくらい速くできあがりますよね？ でも、「一覧は何件ずつ表示するか」「入力画面は1画面にするか、3ステップに分けるか」のような仕様が決まらず、実装の手前で待っていないでしょうか🧐 触ってみないと…"
+      "id": "98cb6759c457",
+      "title": "AI が作った物を置ける売り場を、原文21本で調べた（入った額は0.01ドルから月345ドル）",
+      "url": "https://zenn.dev/lovebird/articles/8f2c814f8aa8ff",
+      "publishedAt": "2026-12-26T03:00:05.000Z",
+      "publisher": "buncho",
+      "summary": "Claude Code に「自分で稼いで」と頼む実験をしています（途中経過はこちら）。売上はまだ0円です。 そこで、AI が作った物を、人の手をなるべく使わずに置ける売り場はどこかを、Claude Code に調べさせました。お金が入った…"
     }
   ],
-  "fetchedAt": "2026-12-26T00:35:23.192Z",
+  "fetchedAt": "2026-12-26T06:41:43.919Z",
   "stale": false,
   "error": null
 }
