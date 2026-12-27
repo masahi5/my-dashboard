@@ -6,6 +6,38 @@
   "category": "ai",
   "items": [
     {
+      "id": "f659a81aff02",
+      "title": "AIで儲かる仕事、廃れる仕事を1枚の表にした",
+      "url": "https://zenn.dev/nekomimimi/articles/ca8c4736b72a50",
+      "publishedAt": "2026-12-27T13:07:54.000Z",
+      "publisher": "nekomimimi",
+      "summary": "2026年の年末、AIでどのような仕事が儲かって、どのような仕事が廃れていくのか気になった。 それで多くの事例を集めて分類してみた。 1. 作業が減る 仕事そのものが減ればもちろん細る。同じ仕事が半分の時間で終わるときも、時間で請求する人…"
+    },
+    {
+      "id": "e69a5b7612a6",
+      "title": "OpenClaw入門 ― 自分のマシンで動くオープンソースAIエージェント実践ガイド",
+      "url": "https://zenn.dev/mar_kun/books/openclaw-guide-jp",
+      "publishedAt": "2026-12-27T13:02:20.000Z",
+      "publisher": "mar-kun",
+      "summary": "自分のコンピュータで動くオープンソース（MIT）の個人向けAIエージェント「OpenClaw」（旧Clawdbot／Moltbot）の日本語実践ガイド。Gatewayを中心に、Control UI、CLI、Telegramなど複数のチャッ…"
+    },
+    {
+      "id": "25f2464e64d6",
+      "title": "「去年の下書きを片付けて」と頼むと、AI は確認してから消す？ 手順書のあり・なしの比較結果",
+      "url": "https://zenn.dev/itoken_lab/articles/ai-cleanup-permission-ui-operation",
+      "publishedAt": "2026-12-27T12:59:15.000Z",
+      "publisher": "いとけん",
+      "summary": "年末に、社内のお知らせを管理する Web ページを整理するとします。AI エージェントに「去年の下書きを片付けておいて」と依頼すると、数分で「4件を削除しました」と返ってきます。 消えた4件の中には、来年もそのまま使うつもりだった「年末の…"
+    },
+    {
+      "id": "2b0eb368794a",
+      "title": "エージェントと使うターミナル「Argotty」を公開しました",
+      "url": "https://zenn.dev/takaki2/articles/a62f832c689b38",
+      "publishedAt": "2026-12-27T12:45:54.000Z",
+      "publisher": "takaki2",
+      "summary": "エージェントと使うターミナル「Argotty」を公開しました。 ミニマルでシンプルな見た目です。デザインはGhosttyに負けてないと思ってます。 Claude Codeのようなエージェントをターミナルで動かすと、 作業の流れがスクロール…"
+    },
+    {
       "id": "bcd0d4584030",
       "title": "デジタル庁のAIエージェント新方針をSIerは侮っていけない、民間RFPの事実上の標準がここにあるよ",
       "url": "https://zenn.dev/syoshida07/articles/f711b71c52a428",
@@ -68,41 +100,9 @@
       "publishedAt": "2026-12-27T10:38:26.000Z",
       "publisher": "k_saiki",
       "summary": "Claude Desktop のコードタブの右側に、開いている全セッションの状況を並べるパネルを作りました。 別のアプリではなく、Claude Code の mod(プラグイン)です。1行のコマンドで入り、Claude の画面の中にそのま…"
-    },
-    {
-      "id": "0e2fb1cb3f56",
-      "title": "【Claude Code】2026 年、AI で開発効率を上げるためにやった 7 つのこと",
-      "url": "https://zenn.dev/linkedge/articles/24a4a36aebe5dc",
-      "publishedAt": "2026-12-27T10:36:57.000Z",
-      "publisher": "RyoyaOkuma",
-      "summary": "先日、自分が GitHub で作成した PR の数を、年ごとに集計してみました。 2024 年は主に ChatGPT を、2025 年は主に GitHub Copilot を、2026 年は主に Claude Code を使って開発してい…"
-    },
-    {
-      "id": "eb023d258ebb",
-      "title": "危機感を持とう",
-      "url": "https://zenn.dev/suzumiya3190/articles/64c87ff894c8bb",
-      "publishedAt": "2026-12-27T10:35:00.000Z",
-      "publisher": "takamiya3190",
-      "summary": "この記事の対象はITエンジニア、あるいはその周辺の知的労働者です。今後どの程度の事に備えていけば良いのか、自分なりの考えがあるっちゃあるんで雑に（本当に雑に）書きます。大体は勘で言っています。自己責任で参考にして下さい 以下のような指摘が…"
-    },
-    {
-      "id": "47f33273a393",
-      "title": "エージェントを作る前に、手順書を作る ― 目的・手順・形式・例外・禁止事項を固定する5つの書き方",
-      "url": "https://zenn.dev/ai_secretary/articles/13d4c95be0cad8",
-      "publishedAt": "2026-12-27T10:26:57.000Z",
-      "publisher": "AI秘書ラボ",
-      "summary": "定型業務は、目的・手順・形式・例外・禁止事項まで固定してから任せる。 市場調査のメモに残した記事の整理が、ずっと頭に残っている。「エージェントを作るな、スキルを作れ」という考え方で、定型業務を目的・手順・形式・例外・禁止事項まで固定した手…"
-    },
-    {
-      "id": "08170cd2b1b1",
-      "title": "AI活用の前に、データの品質。デジタルスキル標準ver.2.0が「データマネジメント類型」を新設した意味",
-      "url": "https://zenn.dev/ai_hr_edi/articles/fc72e80f36ca9a",
-      "publishedAt": "2026-12-27T10:20:00.000Z",
-      "publisher": "AI×HR編集部",
-      "summary": "経済産業省とIPAは2026年4月、デジタルスキル標準（DSS）のver.2.0を公表しました。今回の改訂で目を引くのは、AI実装・運用に関するスキルの追加と並んで、「データマネジメント類型」が新しく作られたことです。 IPAの発表による…"
     }
   ],
-  "fetchedAt": "2026-12-27T19:56:27.760Z",
+  "fetchedAt": "2026-12-27T23:28:53.233Z",
   "stale": false,
   "error": null
 }
