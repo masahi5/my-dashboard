@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "53987369bd22",
-      "title": "Claude / Cursor から PDF・Word・Excel を扱う：OmniDoc MCP & REST API 実装ガイド",
-      "url": "https://zenn.dev/omnidoc/articles/7a420448e93406",
-      "publishedAt": "2026-12-26T12:20:26.000Z",
-      "publisher": "OmniDoc",
-      "summary": "PDF 論文・仕様書・スキャン契約書を翻訳したり、Markdown / JSON に構造化抽出したりする作業を AI エージェントに任せると、元のレイアウトや表・数式が崩れる問題がよく起きます。 本記事では、レイアウト保持型の AI 文書…"
+      "id": "e19fd55f775f",
+      "title": "Claude Codeで着手は14%増、完成は増えず：960人のRCTを一次情報から読む",
+      "url": "https://zenn.dev/miyan/articles/coding-agents-rct-social-sciences",
+      "publishedAt": "2026-12-26T15:24:26.000Z",
+      "publisher": "dtakamiya",
+      "summary": "「コーディングエージェントを入れると速くなる」という話は、たいてい体感か観察データに基づいています。観察データには弱点があります。もともと生産的な人ほど新しい道具を早く採用するので、「使っている人の成果が高い」ことが、道具の効果なのか人の…"
     },
     {
-      "id": "5bb660378ef6",
-      "title": "国産の LLM-jp-4.2 8B は 36GB の Mac で使えるか：20.8 tok/s、メモリ 10GB、3 回ずつ測った結果",
-      "url": "https://zenn.dev/ryoushi_s/articles/6f15c9ef81a08c",
-      "publishedAt": "2026-12-26T12:06:43.000Z",
-      "publisher": "漁師S",
-      "summary": "国立情報学研究所（NII）の LLM-jp-4.2 8B を、メモリ 36GB の M3 Pro の Mac で動かしました。答える前に考える thinking 版です。日本語・ツール呼び出し・コードの問いを、同じ設定で 3 回ずつ解かせ…"
+      "id": "1105748a1a80",
+      "title": "Muse AI トークンの見積もりで平均と中央値がずれる理由を Python で試す",
+      "url": "https://zenn.dev/museaiinvite/articles/7d978068ecde87",
+      "publishedAt": "2026-12-26T14:58:11.000Z",
+      "publisher": "Muse AI Invite",
+      "summary": "Muse AI トークンの消費量を見積もるとき、いつもの1回を知りたいのか、同じ作業をまとめてもう一度実行したいのかで、使う数字が変わります。仮の5件を集計すると、中央値は 10M、平均は 26M になりました。 以下は生成AIを執筆に利…"
     },
     {
-      "id": "d72e0a43ed91",
-      "title": "Opus 5.6に規則を足すな、事情を渡せ。史上最もcensoredで、いちばん話が通じるモデルの使い方",
-      "url": "https://zenn.dev/kongyokongyo/articles/18916fa5acde6a",
-      "publishedAt": "2026-12-26T12:01:52.000Z",
-      "publisher": "kongyo2",
-      "summary": "リファクタリングだけ頼んだのに、バグ修正が混ざって返ってくる。ついでに書いた一言が、いつの間にか鉄の掟になっている。Opus 5.6 を使っていて、こういう目に遭ったことはないだろうか。 ところが同じモデルが、教科書的な作法から外れた相談…"
+      "id": "dba2d654893e",
+      "title": "2026年のDAW・オーディオプラグイン関連技術動向 雑感",
+      "url": "https://zenn.dev/atsushieno/articles/1a64f02f939d17",
+      "publishedAt": "2026-12-26T14:38:43.000Z",
+      "publisher": "Atsushi Eno",
+      "summary": "2024年にいろいろ書いたオーディオ・音楽関連技術のトレンドに関する覚書を踏襲して、2026年版も残しておこうと思う。ただトピックはDAW・オーディオプラグイン関連技術を中心としておきたい。ハードウェア（特にFM-1が起爆剤となった公開フ…"
     },
     {
-      "id": "7afb2f3bdb65",
-      "title": "Devin Desktop（旧Windsurf）入門｜CascadeからDevin Localへの移行と基本を公式ドキュメントで整理",
-      "url": "https://zenn.dev/ai_lab_0358/articles/devin-desktop-intro",
-      "publishedAt": "2026-12-26T11:43:03.000Z",
-      "publisher": "AIコーディング速報メモ",
-      "summary": "3行まとめ Windsurfは2026年6月2日にDevin Desktopへ改名されました。同じIDEで、計画・料金・設定はそのまま引き継がれます エージェントの中心はCascadeではなくDevin Localです。Cascadeはレ…"
+      "id": "0703919f9eab",
+      "title": "Claude Code / Antigravity ですぐ利用上限に達する 3 つの原因と、コンテキストを長持ちさせる実践対策",
+      "url": "https://zenn.dev/warifu_dev/articles/4c36006be851c7",
+      "publishedAt": "2026-12-26T14:26:34.000Z",
+      "publisher": "NanoVec",
+      "summary": "Claude Code や Antigravity を使っていて、こんな経験はないでしょうか。 ちょっとした修正を頼んだだけなのに、すぐ利用上限（レート制限）が来る 会話が少し長くなると、さっきまで優秀だった AI が急に雑なミスをし始め…"
     },
     {
-      "id": "9915727144e0",
-      "title": "AI エージェントに任せる操作と人が承認する操作の境界をどう決めるか",
-      "url": "https://zenn.dev/aidocs/articles/82bdc032a99ccf",
-      "publishedAt": "2026-12-26T11:01:19.000Z",
-      "publisher": "aidocs",
-      "summary": "2026年12月、AI エージェントに関する発表が続きました。OpenAI はパソコンの画面を見て操作する「Skydive」を発表し、NEC は約200体の「AI社員」を統治する運用拠点を新設しました。Anthropic は社内で動くエー…"
+      "id": "f40ff4561672",
+      "title": "AIが10秒で書いた「動くコード」が本番で落ちる3つの構造と、防御設計での直し方",
+      "url": "https://zenn.dev/ritsu_nakagami/articles/17a20252e23035",
+      "publishedAt": "2026-12-26T14:16:53.000Z",
+      "publisher": "仲神 律",
+      "summary": "生成AIに仕様を伝えると、わずか十数秒でエラーのないコードが返ってきます。手元の環境で動かすと、画面もデータベース更新も一発で通ります。 しかし、この「手元で綺麗に動くコード」をそのまま本番環境へ出すと、深夜に静かな障害を引き起こすことが…"
     },
     {
-      "id": "1d1aff982121",
-      "title": "900km先から、工場の機械を動かせるか",
-      "url": "https://zenn.dev/dwdm/articles/28-iown-factory-900km",
-      "publishedAt": "2026-12-26T10:59:47.000Z",
-      "publisher": "みかん先輩（jkmikan）",
-      "summary": "最終更新日: 2026年12月26日 ルミの3行まとめ NTT と東芝は、900km 離れた条件でも、工場の機械を20ミリ秒以内に制御できたと発表しました その時間の半分近くは、光がファイバの中を進む時間です。ここは減らせません AI の…"
+      "id": "3e7e12aafd2f",
+      "title": "GitHub Trendingの「GPU不要・完全無料」AI動画生成アプリを動かしてみた",
+      "url": "https://zenn.dev/matsushima_a/articles/day-087-agnes-video-generator-api-key",
+      "publishedAt": "2026-12-26T14:10:42.000Z",
+      "publisher": "matsu",
+      "summary": "海外AIネタ100日チャレンジ Day 087。 今回取り上げるのは、GitHub Trending(Python)に上がっていた lcy362/agnes-video-generator というセルフホスト型のAI動画生成アプリである。…"
     },
     {
-      "id": "d5d4c0f49cbb",
-      "title": "2026年後半のPhysical AIをざっくり振り返る",
-      "url": "https://zenn.dev/headwaters/articles/26520265dd194f",
-      "publishedAt": "2026-12-26T10:59:06.000Z",
-      "publisher": "koki takeishi",
-      "summary": "39秒が、6分53秒になった。 2026年12月16日、Physical Intelligenceが新しいロボット基盤モデルπ1を発表しました。同社の指標では、1つのモデルが続けられる作業の長さが、前のモデルπ0.7の39秒から約6分53…"
+      "id": "1dfde773ca7d",
+      "title": "さいきょうのパーソナルエージェント環境を考えるぞ！【2026年12月最新】",
+      "url": "https://zenn.dev/nayus/articles/df170723660055",
+      "publishedAt": "2026-12-26T14:05:18.000Z",
+      "publisher": "なゆた",
+      "summary": "私は主にGrok BotとMuseを使っていて、Macの中にHermesも入れている。 Grok BotはCursor経由の20ドルプランを使っていて、Museは無料枠+招待の枠でだいぶ潤沢に使える。 Museも使ってはいるが、Grok …"
     },
     {
-      "id": "0eb9e5f19d2b",
-      "title": "AIの利用量は測っても、PRに載せるかは別の判断",
-      "url": "https://zenn.dev/yusuke_shiki/articles/metrics-publication-opt-in",
-      "publishedAt": "2026-12-26T10:45:52.000Z",
-      "publisher": "志岐勇介 / Yusuke Shiki",
-      "summary": "年末に開発ツールの運用を見直すなら、計測できる情報の種類だけでなく、その情報がどこへ行くのかも確かめておきたいところです。 AI コーディングに使ったトークン数や推定コストを PR に残せば、あとからダッシュボードで集計できます。便利な仕…"
+      "id": "afd29adcc0af",
+      "title": "IssueからClaude CodeがPRを出してmergeまで進める仕組みを作った話",
+      "url": "https://zenn.dev/oosuke3/articles/5576ecca47ad5e",
+      "publishedAt": "2026-12-26T13:59:07.000Z",
+      "publisher": "oosuke",
+      "summary": "Issue の操作だけで開発を進められる環境がほしい、というのが始まりでした。PC を起動していなくても、作業が進む状態にしたかったのです。もう1つ、契約している Claude のサブスクリプションの範囲内で、追加の費用をかけずにどこまで…"
     },
     {
-      "id": "39987b03be71",
-      "title": "デジタル庁「AI駆動開発実践ガイドブック」を読んで、実際の業務に当てはめた",
-      "url": "https://zenn.dev/shoyomayabot/articles/ds930-ai-driven-dev-guide",
-      "publishedAt": "2026-12-26T10:08:44.000Z",
-      "publisher": "mayabot",
-      "summary": "2026年12月17日に、デジタル庁が「AI駆動開発実践ガイドブック（DS-930）」を公表しました。政府の情報システムを、AIコーディングエージェントを使って開発するときの考え方と実践例をまとめた文書です。PDFで96ページあります。 …"
+      "id": "8c5e6a047260",
+      "title": "言語から自作して、日本語IMEと3Dオーディオが動くGUI OS『Chrox 1.0』を作ってみました。",
+      "url": "https://zenn.dev/superclutch/articles/bfc2c7f9ee112e",
+      "publishedAt": "2026-12-26T13:55:47.000Z",
+      "publisher": "super-clutch lab",
+      "summary": "BIOS も既存 OS も一切使わず、自作のシステムプログラミング言語「Fascon 1.0」だけでゼロから書いたベアメタル GUI OS『Chrox 1.0』を作りました。 画面に映っている日本語IME、ファイヤーウォールさらにはターミ…"
     },
     {
-      "id": "fb20dbae0c4e",
-      "title": "AIに423ページの比較サイトを作らせて、レビューで見つけた事故と、止め方",
-      "url": "https://zenn.dev/ai_banzuke/articles/fef39fe46920e4",
-      "publishedAt": "2026-12-26T09:50:59.000Z",
-      "publisher": "AI番付",
-      "summary": "AIツール120件・291プランを比べるサイトを、AIエージェントに作らせて運用しています。ページ数は最大で423ページまで増えました。コードは動きます。デプロイも通ります。表示も崩れません。 それでも事故は起きました。しかも全部、「エラ…"
+      "id": "25d5affe92c9",
+      "title": "AI定期タスクをGoogle Drive上で毎日回して踏んだ4つの罠と安定化の型",
+      "url": "https://zenn.dev/honeycomb/articles/ai-scheduled-tasks-drive-obsidian-pitfalls",
+      "publishedAt": "2026-12-26T13:55:14.000Z",
+      "publisher": "Hanikamu ｜デスクトップ常駐AI「月夜」開発",
+      "summary": "AIに毎日決まった作業を自動実行させる「定期タスク」って、設定した瞬間はめちゃくちゃ夢が広がる。寝ている間に開発ログを整理してくれたり、記事の下書きを積んでくれたり、失敗パターンをまとめてくれたりするわけだから。 自分もGoogle Dr…"
     },
     {
-      "id": "bd06ee6609de",
-      "title": "AIエージェントに仕事を任せると手戻りが増える理由と「指示書の型」",
-      "url": "https://zenn.dev/manga_kanri_lab/articles/f3fca194de3ad4",
-      "publishedAt": "2026-12-26T09:50:45.000Z",
-      "publisher": "まんが管理ラボ",
-      "summary": "指示が曖昧で、AIが勝手に範囲を広げる 例：「サイトを改善して」とだけ頼むと、頼んでいないページまで書き換え、頼んでいない判断（価格変更、公開設定）まで進めてしまう。 前回の文脈が引き継がれず、同じ判断を何度もやり直す 例：先週決めた表記…"
+      "id": "a9246c322542",
+      "title": "Claude Code・Codex・Gemini CLIに2分で画像・動画生成機能を追加する方法【Nano Banana 3 & Seeda",
+      "url": "https://zenn.dev/cnych/articles/73a4eeb5275b45",
+      "publishedAt": "2026-12-26T13:29:07.000Z",
+      "publisher": "阳明",
+      "summary": "要点まとめ（TL;DR）： フロントエンド開発者や個人開発者がターミナル型コーディングエージェントで開発しているとき、ヒーロー画像、透過RGBA PNGアイコン、文字崩れしないOGPバナー、短いローンチ動画を作るために別タブのWebスタジ…"
     },
     {
-      "id": "1ff98da0cbb6",
-      "title": "LLMの返答を要素IDで構造化する",
-      "url": "https://zenn.dev/sohohold/articles/llm-response-element-ids",
-      "publishedAt": "2026-12-26T09:47:19.000Z",
-      "publisher": "sohohold",
-      "summary": "LLMの長い返答に対して「2つ目のコードブロックの3行目」「さっきの案の後半」と言葉で場所を指定するのは面倒ですし、LLMが別の箇所と取り違えることもよくあります。 もうひとつ厄介なのが、ログや検索で確認した事実とモデルの推測が同じトーン…"
+      "id": "a0be72f41e31",
+      "title": "2027年版 動くAIエージェント実務自動化レシピ",
+      "url": "https://zenn.dev/gitbook/books/ai-agent-workflow-2027",
+      "publishedAt": "2026-12-26T13:18:03.000Z",
+      "publisher": "GitBook",
+      "summary": "Gemini 4・Gemini Task・Antigravity・Meta Museを安全に使い分ける実践ガイド。2026年12月時点の公式一次情報にもとづき、Gemini 4・Gemini Task・Google Antigravity…"
     }
   ],
-  "fetchedAt": "2026-12-26T22:16:30.255Z",
+  "fetchedAt": "2026-12-27T01:46:38.300Z",
   "stale": false,
   "error": null
 }

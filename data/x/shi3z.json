@@ -2,19 +2,64 @@
   "handle": "shi3z",
   "tweets": [
     {
-      "id": "2136590489117942039",
-      "url": "https://x.com/shi3z/status/2136590489117942039",
-      "text": "ブログが生まれる前にあったメガ日記！",
-      "publishedAt": "2026-12-25T22:30:43.000Z",
+      "id": "2136982611696496712",
+      "url": "https://x.com/shi3z/status/2136982611696496712",
+      "text": "AIエージェントハーネスをメールサーバーとして書き直したら劇的に使いやすくなった",
+      "publishedAt": "2026-12-27T00:28:52.000Z",
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
     },
     {
-      "id": "2136585355793224103",
-      "url": "https://x.com/shi3z/status/2136585355793224103",
-      "text": "GPUを速くするのをやめたら20倍速くなった。A100一枚で256個のAIエージェントを動かすHOUSHOの開発記録｜shi3z @shi3z note.com/shi3zblog/n/nddef49…",
-      "publishedAt": "2026-12-25T22:10:19.000Z",
+      "id": "2136963457899708847",
+      "url": "https://x.com/shi3z/status/2136963457899708847",
+      "text": "2bit量子化でMistral-7B-v0.3が13.5GiBから2.1GiBまで縮むのに、WikiText-2のperplexityは5.35から8.6で踏みとどまっている。DuetQという後処理量子化の手法で、同じ条件のGPTQは完全に崩壊している。2bitでここまで保つのは、ローカルで大きいモデルを回したい人には気になる結果だと思う。",
+      "publishedAt": "2026-12-26T23:12:45.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2136945485642715411",
+      "url": "https://x.com/shi3z/status/2136945485642715411",
+      "text": "loopedモデル Dory2.0-4BをM3 Ultraで回したら、「考える回数」を選ぶだけで速さと賢さが交換された｜shi3z @shi3z note.com/shi3zblog/n/n8dd997…",
+      "publishedAt": "2026-12-26T22:01:20.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2136866820111933564",
+      "url": "https://x.com/ylecun/status/2136866820111933564",
+      "text": "Not sure why I would spend any time responding to this ridiculous post, but its Saturday and I have a weekend hobby using X trolls for teaching moments.\nSo here we go.\nYou're probably too stupid to understand, but others will find it useful.\n\nThe statements I have made about limitations, which you cut out of context (a pretty dick move, if you ask me), were specifically about auto-regressive LLMs.\nMuch of the progress we've seen over the last couple of years (e.g. in mathematics and coding) have been brought about by incorporating inference-by-search (what some call \"test-time compute\") and harnesses around LLMs that allow them to escape the limitations of auto-refressive token prediction. Nothing wrong with that. It's actually one of the things I've been advocating for.\n\nThe statements I made about the unsuitability of discrete token prediction for understanding the real world still stand. If LLM-based AI systems understood the real world, we would have practical domestic robots by now. And we don't.\nThere is no question we will have practical domestic robots in the future.\nThey simply will not be based on LLMs (just like autonomous driving and protein structure prediction are not based on LLMs). They may use LLMs, but merely as a language interface.\n\nAnyway, I'm wondering why you don't have better ways to spend your time than making a fool of yourself by cutting quotes you did not understand out of context (removing the part where I describe what I'm talking about). You should seriously reconsider your life choices.\nIn the meantime go back to the primordial slime I should never have extracted you from with this comment.",
+      "publishedAt": "2026-12-26T16:48:45.000Z",
+      "authorHandle": "ylecun",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
+      "id": "2136655818645000295",
+      "url": "https://x.com/shi3z/status/2136655818645000295",
+      "text": "まだ単純な手だね",
+      "publishedAt": "2026-12-26T02:50:18.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2136655455300792510",
+      "url": "https://x.com/shi3z/status/2136655455300792510",
+      "text": "期待",
+      "publishedAt": "2026-12-26T02:48:52.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2136647897722876006",
+      "url": "https://x.com/shi3z/status/2136647897722876006",
+      "text": "これは全人類必読だ",
+      "publishedAt": "2026-12-26T02:18:50.000Z",
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
@@ -45,54 +90,9 @@
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
-    },
-    {
-      "id": "2136252463007334816",
-      "url": "https://x.com/shi3z/status/2136252463007334816",
-      "text": "🚀 HOUSHO just achieved 19.8× faster multi-agent startup on a single A100 80GB running Muse Glimmer 1.5.\n\n• 64 agents: 124.6s → 6.3s startup\n• 256 agents: 99.2% of redundant prefill eliminated (16K shared prefix)\n• 55.8 GB of Global KV cache saved\nThe secret? Integrating the inference engine directly with the agent harness.\nInstead of making redundant computations faster, HOUSHO eliminates them entirely.",
-      "publishedAt": "2026-12-25T00:07:31.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2136233988834660611",
-      "url": "https://x.com/shi3z/status/2136233988834660611",
-      "text": "What if the agent harness and the inference engine were designed as ONE system?\n\nThat's HOUSHO.\n\nAgents share KV caches, fork reasoning states, and run in parallel on a single RTX 3090.\n🚀 783 tok/s prefill\n⚡ 36.7 tok/s single stream\n🔥 311 tok/s across 16 parallel streams",
-      "publishedAt": "2026-12-24T22:54:06.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2135899447548940408",
-      "url": "https://x.com/shi3z/status/2135899447548940408",
-      "text": "ヤバいよヤバいよ  Claudeのシステムプロンプトを読む｜shi3z @shi3z",
-      "publishedAt": "2026-12-24T00:44:46.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2135888476369498577",
-      "url": "https://x.com/zeta_cx/status/2135888476369498577",
-      "text": "ZETA マーケティング担当です！\n以下プレスリリースを配信しました📣ぜひご覧ください👀\n\n▼【ZETA】当社グループのCAIOを務める清水亮がNHK「AI世界の歩き方」に出演\n〜実演を交え、日常生活におけるAIの活用方法と注意点を解説〜\nzeta.inc/press-release/media…",
-      "publishedAt": "2026-12-24T00:01:10.000Z",
-      "authorHandle": "zeta_cx",
-      "likeCount": 0,
-      "repost": true
-    },
-    {
-      "id": "2135887606131101960",
-      "url": "https://x.com/shi3z/status/2135887606131101960",
-      "text": "Muse Glimmer 1.5 板野サーカスを完全に動画から理解してthree.jsで再現できる。俺の中での合格点超えたわ。",
-      "publishedAt": "2026-12-23T23:57:42.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
     }
   ],
-  "fetchedAt": "2026-12-26T00:36:09.858Z",
-  "stale": true,
-  "error": "Nitter から取得できませんでした（https://twiiit.com: HTTP 403 Forbidden）"
+  "fetchedAt": "2026-12-27T01:47:06.680Z",
+  "stale": false,
+  "error": null
 }
