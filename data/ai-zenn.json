@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "8c9eebc2a81d",
-      "title": "AI の採点役に止める権限を持たせた記録24件。不合格10件と送らなかった物を数える",
-      "url": "https://zenn.dev/crossclub_lab/articles/llm-reviewer-stop-authority-24-records",
-      "publishedAt": "2026-12-28T00:35:54.000Z",
-      "publisher": "crossclub",
-      "summary": "LLM に別の LLM の成果物を採点させ、不合格なら先へ進めない決まりを置くと、「どこで差し戻されるのか」「止めた物はその後どうなったか」が気になります。筆者の自動運用に残った採点の記録を、1行ずつ数え直しました。 この記事で分かること…"
+      "id": "1f1850e70bed",
+      "title": "Google Lyria 4 構造化プロンプト設計と音声リファレンス（Style vs Direct Arrangement）の実践メモ",
+      "url": "https://zenn.dev/yanliuvoce/articles/f9be144b030e7f",
+      "publishedAt": "2026-12-28T12:47:40.000Z",
+      "publisher": "Yan Liu",
+      "summary": "Google DeepMind の公式音楽生成モデル lyria-4（v1beta/interactions、2026年12月15日公開）を Web スタジオに組み込む中で見えてきた、Turn 1 の構造化プロンプト設計と**インストゥル…"
     },
     {
-      "id": "60095e7a61f9",
-      "title": "司令塔はOrca Bots。手元もリモートもBot経由でAIエージェントを動かす",
-      "url": "https://zenn.dev/redamoon/articles/article59-orca-bots-multi-machine",
-      "publishedAt": "2026-12-28T00:31:09.000Z",
-      "publisher": "redamoon",
-      "summary": "AIエージェントで並列開発をしていると、エージェント同士やセッション同士が互いに見えないことに困ります。さらに端末が2台、3台と増えると、それぞれの端末に指示を出して回ることになります。 最近の私は、すべての司令塔を Orca の Bot…"
+      "id": "d6382c6e9f00",
+      "title": "【診断スキル解剖 #2】AI ペンテストツール Strix の診断エンジンを読む（その1）結論と全体像",
+      "url": "https://zenn.dev/zuck3r/articles/a22b4661363d77",
+      "publishedAt": "2026-12-28T12:45:41.000Z",
+      "publisher": "Zuck3r",
+      "summary": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。第2回は、オープンソースの AI ペンテストツール Strix の診断エンジンで、4本に分けてい…"
     },
     {
-      "id": "33aa539eb1c2",
-      "title": "2027年のPhysical AIはどうなる？ 7つの予測",
-      "url": "https://zenn.dev/headwaters/articles/39180d131c9c7c",
-      "publishedAt": "2026-12-28T00:29:01.000Z",
-      "publisher": "koki takeishi",
-      "summary": "2027/1/20にEUで、「学習して振る舞いが変わる安全部品」が、第三者審査の対象に。 EU機械規則の適用が始まります。VLAのように学習で動きが変わる制御を、機械の安全にかかわる部分に使うなら、その説明が求められるようになります。 P…"
+      "id": "95c62983ea1f",
+      "title": "チーム展開と安全 ― 権限・レビュー・秘密情報(Kiro SDD × ハーネス構築 第9回)",
+      "url": "https://zenn.dev/rhirahira/articles/kiro-sdd-harness-09-team-safety",
+      "publishedAt": "2026-12-28T12:37:37.000Z",
+      "publisher": "ひらひらりんりん",
+      "summary": "AWS の AI IDE「Kiro」で仕様駆動開発(SDD)を行う開発者向けの講座「Kiro SDD × ハーネス構築」(全10回)の第9回を、記事にまとめました。 テーマは、作ったハーネスを、安全にチームへ配ることです。第1回の5つの層…"
     },
     {
-      "id": "b22f922964b0",
-      "title": "【合格体験記】非エンジニアがG検定に約1か月で合格した勉強法。本で覚えられず、問題集を自分で作った",
-      "url": "https://zenn.dev/miyubi/articles/6aebe946905679",
-      "publishedAt": "2026-12-28T00:24:32.000Z",
-      "publisher": "ナマケモノみゆび",
-      "summary": "文系・非エンジニアの私が、約1か月の勉強で、2026年5月のG検定に合格しました。 順調ではありませんでした。本を3冊買ったのに、読んでも頭に入らない。覚えたはずの用語が抜けていく。AIに質問しても、勉強が積み上がっていかない。最後は、自…"
+      "id": "c658acc17347",
+      "title": "Claude Code の Skill を MCP サーバーから配る｜正式提供で変わったことと、手元の Skill との使い分け",
+      "url": "https://zenn.dev/yamato_snow/articles/claude-code-skills-from-mcp-server",
+      "publishedAt": "2026-12-28T12:31:08.000Z",
+      "publisher": "やまと",
+      "summary": "同じ Skill を、いくつものリポジトリにコピーしていませんか？🧐 1つ直すたびに全部を直して回るのは、少し面倒ですよね。 2026年12月18日の Claude Code 2.1.353 で、MCP サーバーから Skill を配る…"
     },
     {
-      "id": "fe2a3ebe4055",
-      "title": "Claude Codeのハーネス設計に共通する8つのプラクティス",
-      "url": "https://zenn.dev/tackman/articles/2f58184ce66a98",
-      "publishedAt": "2026-12-28T00:14:00.000Z",
-      "publisher": "westlag114",
-      "summary": "Claude Codeの使い方やハーネス設計については、すでに多くの資料があります。ただ、「指示ファイルは何行がよいか」「失敗したらルールを足すべきか」といった点は、資料によって言うことが違います。 そこで、次の3つを読み比べ、共通する点…"
+      "id": "e865ce00411e",
+      "title": "長い資料をAIに渡す前にやる、下ごしらえ3点",
+      "url": "https://zenn.dev/ai_kowaza_lab/articles/aeb9fb1fa68935",
+      "publishedAt": "2026-12-28T12:21:05.000Z",
+      "publisher": "AI小技ラボ",
+      "summary": "会議メモ、議事録、長いメール、調べものの資料。AIに「これ読んで要約して」と丸ごと渡すのは手軽ですが、渡し方次第で答えの質はかなり変わります。長ければ長いほど、AIは大事な所とどうでもいい所の区別がつきにくくなるからです。 渡す前に1分だ…"
     },
     {
-      "id": "735de604546b",
-      "title": "Claude Code作者のBoris Chernyは、もうCLIをほとんど使っていない",
-      "url": "https://zenn.dev/tackman/articles/f264afe470ba75",
-      "publishedAt": "2026-12-28T00:12:04.000Z",
-      "publisher": "westlag114",
-      "summary": "Claude Codeの作者であるBoris Cherny氏（@bcherny）が、2026年12月24日（日本時間）に、現在のClaude Codeの使い方を12個のTipsとしてXに投稿しました。 この記事では、スレッド本体と、会話欄…"
+      "id": "632fde13bcec",
+      "title": "AIを組み込む側の実況。メインはClaude、レビューとチェックはCodex",
+      "url": "https://zenn.dev/78k/articles/9b458d6a72a43a",
+      "publishedAt": "2026-12-28T12:20:31.000Z",
+      "publisher": "78k",
+      "summary": "仕事でAIを日常的に組み込んで使っている側の実況です。 メインの作業相手：Claude レビュー・コーディングのチェック：Codex 1つのAIに全部任せるより、役割を分けた方が手戻りが減りました。大事なのは「AIに任せる前に、任せる単位…"
     },
     {
-      "id": "47057bf79d90",
-      "title": "10種の動物に調査・並行作業・レビューを手伝ってもらうAgent Skill「animals」",
-      "url": "https://zenn.dev/tetradice/articles/animals-ja-introduction-revised",
-      "publishedAt": "2026-12-28T00:11:31.000Z",
-      "publisher": "ポン",
-      "summary": "Claude Code、Codex、Antigravityで使える自作Agent Skill「animals」を紹介します。 ※Webブラウザ版のClaude、ChatGPT、Geminiでも使えます 動物たち（ペルソナ）を呼び出して調査…"
+      "id": "954ac4625446",
+      "title": "CLAUDE.mdはいつ読まれるのか。親・直下・サブフォルダに合言葉を書いて確かめた",
+      "url": "https://zenn.dev/kuma_reborn_dev/articles/17937b23096e23",
+      "publishedAt": "2026-12-28T12:05:34.000Z",
+      "publisher": "くま | Claude Codeで何でも作る",
+      "summary": "Claude Codeは、作業フォルダより上にあるCLAUDE.mdも起動時に全部読みます。自分は複数のプロジェクトを入れた親フォルダのCLAUDE.mdに「テストはまだ無い」と書いたまま、テストを入れたあとも22日間気づいていませんでし…"
     },
     {
-      "id": "0eaff5aecafd",
-      "title": "AIセッションを並行させるとき、worktreeで分けられるものと分けられないもの",
-      "url": "https://zenn.dev/ryuyanishino/articles/4b5b06a8784e4546814bf5167ddace2e",
-      "publishedAt": "2026-12-28T00:11:17.000Z",
-      "publisher": "Ryuya Nishino",
-      "summary": "機能追加を頼んだセッションを動かしている間に、別のバグ修正も頼みたくなることがあります。同じ作業ディレクトリで2つ目を動かすと、同じファイルを両方が書き換えて、どちらの変更か分からなくなりかねません。この衝突を避ける手段が git wor…"
+      "id": "7fe7fc8b22de",
+      "title": "Muse Glimmer 15とフロンティアモデルの比較検証",
+      "url": "https://zenn.dev/mamezou/articles/muse-glimmer-15-frontier-showdown",
+      "publishedAt": "2026-12-28T12:04:08.000Z",
+      "publisher": "まめ",
+      "summary": "TODO: この下書きは骨子です。根拠資料のresearch/muse-glimmer-15-frontier-showdown/がこのブランチに存在しないため、性能値、バージョン、検証条件、モデル名の正式表記はすべてTODOにしています…"
     },
     {
-      "id": "86edaa29eff8",
-      "title": "オープンソース AI 音声入力を Mac と Windows で：清語 v0.11.3 の構成と導入",
-      "url": "https://zenn.dev/deveric_ai/articles/2a9fbae2b73959",
-      "publishedAt": "2026-12-28T00:09:32.000Z",
-      "publisher": "Eric",
-      "summary": "オープンソース AI 音声入力を探している開発者向けに、Mac と Windows の両方で動くローカルファーストの音声入力アプリ 清語（TaroVoice） の内部構成と導入手順をまとめます。清語は Apache-2.0 で公開されてお…"
+      "id": "eae3fe67919a",
+      "title": "重い腰を上げてAIを勉強する",
+      "url": "https://zenn.dev/fujishu/articles/331aae2596d568",
+      "publishedAt": "2026-12-28T11:45:19.000Z",
+      "publisher": "fujishu",
+      "summary": "AIと言っても普通のチャット以外してきませんでした。 学習やタスク消化のほとんどを自分の手でやりくりしていたので、どうにもAIをうまく使える気がしませんでした。 さすがにチャットしかできないレベルでは今後の成長が危ういと思い、重い腰を上げ…"
     },
     {
-      "id": "d2d5d915c67d",
-      "title": "AIを使うなら知っておきたい、コンテキストの基本",
-      "url": "https://zenn.dev/hyuunyackman/articles/context-basics",
-      "publishedAt": "2026-12-28T00:00:05.000Z",
-      "publisher": "ニャック",
-      "summary": "AIと長くやり取りしていると、「最初に伝えた決まりを忘れた」「話が長くなるほど、答えがずれてきた」ということがあります。これは、AIが答えるときに読むコンテキストに、限りがあるためです。 AIに長い仕事を任せるのが当たり前になった今、AI…"
+      "id": "e244b9fb8f96",
+      "title": "AIエージェントに「進め方」を教える——Claude Codeのsuperpowersでブログ運用の仕組みを作った話",
+      "url": "https://zenn.dev/satori_tech/articles/66c40148b994a1",
+      "publishedAt": "2026-12-28T11:38:23.000Z",
+      "publisher": "daiphone",
+      "summary": "Claude Codeに「〇〇を作って」と頼むと、たいてい即座にファイルを書き始めます。速いです。ただ、しばらく待って出てきたものを見て、こう思ったことはないでしょうか。 「動くけど、頼みたかったのはこれじゃない」 原因はモデルの賢さ不足…"
     },
     {
-      "id": "859caa644edc",
-      "title": "専用AI（Nereo）と汎用AI（Claude）の動画、X広告で比較検証したリアルな結果",
-      "url": "https://zenn.dev/ryuji_kokawa/articles/43af22632aa812",
-      "publishedAt": "2026-12-27T23:55:23.000Z",
-      "publisher": "粉川 竜治｜合同会社鳳エンジニアリング",
-      "summary": "皆さんこんにちは。鳳エンジニアリングの粉川です。 前回の記事で、AI動画スタジオ「Nereo」を使って自社サービス「TrustScope」のX広告用動画を作成した記録を書きました。 今回はその続編として、「Nereoで作った動画」と「通常…"
+      "id": "7c4bf50ecf2b",
+      "title": "チェックポイント入門｜Claude Codeで変更を巻き戻す仕組みを公式ドキュメントで整理",
+      "url": "https://zenn.dev/ai_lab_0358/articles/checkpointing-intro",
+      "publishedAt": "2026-12-28T11:32:20.000Z",
+      "publisher": "AIコーディング速報メモ",
+      "summary": "3行まとめ チェックポイントは、Claudeが編集したファイルの復元ポイントです。ターンを開始するプロンプトごとに自動で作られ、セッション内の直近100件分が保持されます 巻き戻しは /rewind（別名 /undo）でメニューを開き、「…"
     },
     {
-      "id": "112d52139126",
-      "title": "すきま時間に AI とキャリアの棚卸し。運転中に Claude の音声と自作の MCP サーバーで想定問答を 8 問作った",
-      "url": "https://zenn.dev/yamamotosaishu/articles/claude-voice-mcp-interview-qa",
-      "publishedAt": "2026-12-27T23:35:39.000Z",
-      "publisher": "hiro-nari",
-      "summary": "先日、車を運転しながら、面接の想定問答を 8 問作りました。使ったのは、Claude のスマホアプリの音声の会話と、私が作って運用している CareerCentral AI の MCP サーバーです。私が声で話した内容を Claude が…"
+      "id": "0205b8e69027",
+      "title": "FDEの実践を製造業向けにまとめた本を出版しました",
+      "url": "https://zenn.dev/xxyc/articles/d5bc6bed0b8b50",
+      "publishedAt": "2026-12-28T11:26:07.000Z",
+      "publisher": "xxyc",
+      "summary": "『FDE実践 製造業のAI本番導入』という本を、Amazonで出版しました。 書籍はこちらからご覧いただけます： 昨年出版した『AI・LLMの実務で使える RAG精度改善』は、おかげさまで多くの方に読んでいただき、Amazonの人工知能カ…"
     }
   ],
-  "fetchedAt": "2026-12-28T11:26:03.871Z",
+  "fetchedAt": "2026-12-28T21:38:45.804Z",
   "stale": false,
   "error": null
 }

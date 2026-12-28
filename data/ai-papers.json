@@ -6,36 +6,12 @@
   "category": "ai",
   "items": [
     {
-      "id": "4fc956be8bcb",
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "url": "https://huggingface.co/papers/2612.41456",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera p…",
-      "score": 68
-    },
-    {
-      "id": "ec11c0cf3852",
-      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-      "url": "https://huggingface.co/papers/2612.34357",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape.…",
-      "score": 49
-    },
-    {
-      "id": "6767194ce378",
-      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-      "url": "https://huggingface.co/papers/2612.37610",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks withou…",
-      "score": 22
-    },
-    {
       "id": "e427ac2aca5b",
       "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
       "url": "https://huggingface.co/papers/2612.41334",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. Fo…",
-      "score": 11
+      "score": 14
     },
     {
       "id": "86cba1ff1df0",
@@ -43,23 +19,7 @@
       "url": "https://huggingface.co/papers/2612.27098",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon cont…",
-      "score": 8
-    },
-    {
-      "id": "8b0093ddf6fd",
-      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-      "url": "https://huggingface.co/papers/2612.37753",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields…",
-      "score": 5
-    },
-    {
-      "id": "d9a0d058def5",
-      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
-      "url": "https://huggingface.co/papers/2612.35525",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transforme…",
-      "score": 3
+      "score": 13
     },
     {
       "id": "09c5ab1a93b4",
@@ -67,15 +27,31 @@
       "url": "https://huggingface.co/papers/2612.37545",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathem…",
-      "score": 2
+      "score": 10
     },
     {
-      "id": "5aa036580cdc",
-      "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
-      "url": "https://huggingface.co/papers/2612.40471",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations mak…",
-      "score": 1
+      "id": "8b0093ddf6fd",
+      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "url": "https://huggingface.co/papers/2612.37753",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields…",
+      "score": 6
+    },
+    {
+      "id": "07a6e0ba5e36",
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "url": "https://huggingface.co/papers/2612.27322",
+      "publishedAt": "2026-12-16T16:47:52.000Z",
+      "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilitie…",
+      "score": 5
+    },
+    {
+      "id": "466f4e79c572",
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "url": "https://huggingface.co/papers/2612.32646",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by r…",
+      "score": 3
     },
     {
       "id": "759bc4452429",
@@ -83,7 +59,15 @@
       "url": "https://huggingface.co/papers/2612.41448",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts futur…",
-      "score": 0
+      "score": 3
+    },
+    {
+      "id": "517ad78faabe",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "url": "https://huggingface.co/papers/2612.40707",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. …",
+      "score": 2
     },
     {
       "id": "ac864d1caa8d",
@@ -91,18 +75,34 @@
       "url": "https://huggingface.co/papers/2612.40750",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transfor…",
+      "score": 2
+    },
+    {
+      "id": "d54d5346f445",
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "url": "https://huggingface.co/papers/2612.40160",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision s…",
       "score": 0
     },
     {
-      "id": "f0e2a53a6f8c",
-      "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
-      "url": "https://huggingface.co/papers/2612.40423",
+      "id": "417e051fb2f4",
+      "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+      "url": "https://huggingface.co/papers/2612.38166",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts…",
+      "score": 0
+    },
+    {
+      "id": "7a5109321084",
+      "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+      "url": "https://huggingface.co/papers/2612.40950",
       "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape rig…",
+      "summary": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D mod…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-28T11:26:03.775Z",
+  "fetchedAt": "2026-12-28T21:38:45.699Z",
   "stale": false,
   "error": null
 }
