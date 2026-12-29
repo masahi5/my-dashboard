@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "baffe3c8d686",
-      "title": "Claude Code は同時に何本回せるか ― 1本半で5時間枠が尽きた話と、緑のまま古い計器",
-      "url": "https://zenn.dev/handesen/articles/aibuilt-rsm-claude-concurrency",
-      "publishedAt": "2026-12-29T01:30:15.000Z",
-      "publisher": "Aidea Handesen",
-      "summary": "家の機械で動く Claude Code を、スマホから何本も並べて回す画面を作りました。最初は5〜15本を同時に回すつもりでした。メモリは余裕（1本約287MB、15本でも4.3GB、空き13.7GB）。足りなかったのは利用枠の方で、本気…"
+      "id": "184db88bdf36",
+      "title": "Kimi K3.2 Flash 対 DeepSeek V4.1 Flash：単体テストと思考トークン比較",
+      "url": "https://zenn.dev/boluoji/articles/f59ca706d37850",
+      "publishedAt": "2026-12-29T10:05:00.000Z",
+      "publisher": "rhythm",
+      "summary": "12月29日にMoonshot AIが全面公開したKimi K3.2 Flashは、100万トークンのコンテキスト長と画像・動画ネイティブ入力を備え、国際版の公開単価（100万トークンあたり入力0.30ドル・出力1.20ドル・キャッシュヒ…"
     },
     {
-      "id": "aa2a711be452",
-      "title": "Tagless Final の由来を圏論と Lean 4 で検証してみた",
-      "url": "https://zenn.dev/nextbeat/articles/tagless-final-initial-algebra",
-      "publishedAt": "2026-12-29T01:19:13.000Z",
-      "publisher": "伊藤賢世",
-      "summary": "友人から副作用をドメインから分離する方法として Tagless Final を勧められました。Tagless Final は DSL の書き方の一つですが、やたらカッコいい名前をしています。Tagless Final がどのような手法でな…"
+      "id": "6d761fda5ce3",
+      "title": "YouCam APIとClaude Codeで、髪型シミュレーションアプリを作った",
+      "url": "https://zenn.dev/710/articles/68f76706db5842",
+      "publishedAt": "2026-12-29T10:00:06.000Z",
+      "publisher": "Nanato",
+      "summary": "髪型シミュレーションアプリを作りました。 顔写真を1枚入れて髪型を選ぶと、その髪型に変えた写真ができます。 左から元の写真、坊主、短め、ツーブロック。元の写真のほかは、このアプリで作りました（人物はテスト用の写真です） 髪は服と違って、切…"
     },
     {
-      "id": "946c301e7e19",
-      "title": "Sysmac Studio STをClaudeに書かせるスキルの見本が、スキルの規約に反していた——型付きリテラルと接頭辞を調べるスクリプト",
-      "url": "https://zenn.dev/kensho_ya/articles/sysmac-st-skill-sample-literal-prefix-check",
-      "publishedAt": "2026-12-29T01:13:19.000Z",
-      "publisher": "検証屋",
-      "summary": "Claude に Sysmac Studio の ST を書かせるとき、自分は規約と見本のコードを入れたスキルを読ませている。規約には、数値リテラルに型を付けること、変数名の接頭辞で型を表すことが書いてある。 2026-12-26 に、ス…"
+      "id": "9b464601f9f2",
+      "title": "バグを確実に修正するAIエージェントの作り方：Sharklyでの実践",
+      "url": "https://zenn.dev/techhub/articles/8895b4db36c1",
+      "publishedAt": "2026-12-29T09:23:44.000Z",
+      "publisher": "技術愛好家",
+      "summary": "Sharklyでは、定型的なバグを手作業で修正することはほとんどありません。ほとんどのバグは直接AIエージェントに任せています。 Sharkly は私たちのチームが開発しているプロダクトであり、私たち自身がプロダクトとエンジニアリングのワ…"
     },
     {
-      "id": "33e935ef3c1a",
-      "title": "目標画像で行動はどれだけ変わるか？VLA「Ψ0.1（Psi0.1）」を 12 GB GPU で単体検証",
-      "url": "https://zenn.dev/atokiwa/articles/psi01-planner-goal-ablation",
-      "publishedAt": "2026-12-29T01:00:05.000Z",
-      "publisher": "a.tokiwa | 常盤晟",
-      "summary": "USC Physical Superintelligence Lab のヒューマノイド基盤モデル Ψ0.1 は、言語指示を「Δt 秒先の頭部カメラ画像 1 枚」へ変換して VLA に入力し、長期タスクを外から誘導する手法です。前半では課題…"
+      "id": "7e66fedb8ec8",
+      "title": "HTML→Markdownコンバーターを作った — DOMParserで確実な変換",
+      "url": "https://zenn.dev/devnestio/articles/devnestio-tool-html-to-markdown",
+      "publishedAt": "2026-12-29T09:19:52.000Z",
+      "publisher": "Shota | devnestio",
+      "summary": "ブログやCMSからMarkdownへコンテンツを移行したい、Webページの一部をメモとして保存したい——そんな場面で「HTMLをMarkdownに変換したい」という需要があります。 DevNestioには既に「Markdown to HT…"
     },
     {
-      "id": "9c4748e7bab0",
-      "title": "Claude Code のスキル154本を正規表現で点検したら、警告の約3割は誤検出だった",
-      "url": "https://zenn.dev/kamatec/articles/29edb895dde8ec",
-      "publishedAt": "2026-12-29T00:41:01.000Z",
-      "publisher": "kamatec",
-      "summary": "Claude Code のスキルやプラグインは、他人が書いたファイルを自分のパソコンに入れる仕組みです。入れる前に中身を点検したくなります。 そこで、公開されているスキル・プラグイン154本のファイルを正規表現で点検し、反応した箇所を生成…"
+      "id": "3e8cd50e21b3",
+      "title": "動作確認を安全に自動化したかった話",
+      "url": "https://zenn.dev/tomoki33/articles/ai-dev-verification",
+      "publishedAt": "2026-12-29T09:15:13.000Z",
+      "publisher": "tez_dev",
+      "summary": "AI がたくさんコードを書いてくれるようになったが、PR を作るたびに動作確認するのがあまりにも面倒臭い。。笑。 かつ量が多いから、毎回漏れがないかがすごく気になるというか漏れがあるとまずい。 どうにか自動化できないかと思ったが、やり方も…"
     },
     {
-      "id": "a07a8e158761",
-      "title": "Claude Codeのスキル作り方：SKILL.mdの書き方・置き場所と、月次レポートの実例",
-      "url": "https://zenn.dev/aizangyobu/articles/claude-code-agent-skills-teigata",
-      "publishedAt": "2026-12-29T00:28:47.000Z",
-      "publisher": "AI残業部",
-      "summary": "月次レポートの下書き、週次の集計、リリース前の確認作業。月に一度か二度、同じ手順をClaude Codeに頼んでいるなら、その手順はスキルの形にできます。スキルは SKILL.md というファイルに指示を書いたもので、Claudeは必要に…"
+      "id": "70987c02b52e",
+      "title": "無料AI対決で勝敗を分けたのは賢さじゃなかった。37回呼んで29回、制限エラーで返ってこなかった記録",
+      "url": "https://zenn.dev/shiikiroku/articles/3c7d28950a4443",
+      "publishedAt": "2026-12-29T09:06:40.000Z",
+      "publisher": "しーの記録工房",
+      "summary": "無料枠のAIを2つ（GeminiとGroq）に、正解が一意に決まる課題10件を解かせて比べた。 答えられた分については、両モデルともほぼ満点だった。実際に差が付いたのは正確さではなく、「そもそも答えが返ってくるかどうか」だった。Gemin…"
     },
     {
-      "id": "59e6d61fe20b",
-      "title": "Chronos-3を無料Colab CPUで試してみた：注記で予測が平均+2.05上がり、8ステップ目で元に戻った",
-      "url": "https://zenn.dev/shibatamago_dev/articles/chronos-3-hands-on",
-      "publishedAt": "2026-12-29T00:19:39.000Z",
-      "publisher": "shiba-tamago",
-      "summary": "Amazonの時系列基盤モデル、Chronos-3を試しました。2026年12月4日に発表されたもので、自然言語の注記で予測を操れるのが特徴です。今回はBase（473Mパラメータ、947MB）を使い、無料のColab CPUランタイムで…"
+      "id": "14479bde0db9",
+      "title": "AIに画像の中のモノを数えさせたら、50回中49回当たった。外した1回の条件とは",
+      "url": "https://zenn.dev/shiikiroku/articles/83d573cb8df5bc",
+      "publishedAt": "2026-12-29T09:04:56.000Z",
+      "publisher": "しーの記録工房",
+      "summary": "AIに画像の中のモノを数えさせたら、50回中49回当たった（正解率98.0%）。 「AIは数を数えるのが苦手」とよく聞くので、個数が増えれば崩れるだろうと想定していた。結果は逆で、崩れたのは1回だけ。しかもその1回には、はっきりした条件が…"
     },
     {
-      "id": "2cb047de19f7",
-      "title": "MacBook の蓋を閉じて Claude Code を夜間稼働させると何が止まるか — pmset と承認待ちの実測まとめ",
-      "url": "https://zenn.dev/dawon/articles/0669d005c11f56",
-      "publishedAt": "2026-12-29T00:16:36.000Z",
-      "publisher": "Dawon Lee",
-      "summary": "制作者としての開示: 私は記事の最後に紹介する macOS メニューバーアプリ Lidnight（買い切り有料アプリ・無料体験あり）の開発者です。この記事の前半にある pmset の確認コマンド、読み取り専用スクリプト、および Permi…"
+      "id": "7cdb5d94f2cd",
+      "title": "国産の学術特化モデルsci-llm-jp-4-8b-thinkingをDatabricksで動かし、科学の問題を解かせた",
+      "url": "https://zenn.dev/hiouchiy/articles/5f70c2f32b4614",
+      "publishedAt": "2026-12-29T08:25:59.000Z",
+      "publisher": "Hiroshi Ouchiyama (Databricks Japan)",
+      "summary": "個人の検証結果であり、所属組織の公式見解やサポートを示すものではありません。 2026 年 12 月 28 日に、国立情報学研究所 大規模言語モデル研究開発センター（NII LLMC）の LLM-jp が sci-llm-jp-4-8b-…"
     },
     {
-      "id": "5dab8a3a9b09",
-      "title": "Evaluating Browser-Based 18+ AI Video Generators: Practical Checklist",
-      "url": "https://zenn.dev/sarabuilds/articles/661e3b9e01f204",
-      "publishedAt": "2026-12-29T00:14:36.000Z",
-      "publisher": "saralforfacebook",
-      "summary": "Creators exploring browser-based 18+ video tools such as dreemy ai often run into vague marketing claims. A quick three…"
+      "id": "23fd2587c7b1",
+      "title": "Claude Code × Remotion で動画を作る：公式スキル導入から書き出しまで実測",
+      "url": "https://zenn.dev/suekichi_system/articles/claude-code-remotion-video-voicevox",
+      "publishedAt": "2026-12-29T08:22:30.000Z",
+      "publisher": "スエキチ",
+      "summary": "Remotion は、動画を React コンポーネントとして書けるフレームワークです。公式が Claude Code などのコーディングエージェント向けの Agent Skills を用意しているので、自然言語で依頼するだけで、Remo…"
     },
     {
-      "id": "dc68c0e552db",
-      "title": "自作の脆弱性監査スキル vs Cloudflareの監査スキル、同じコードで殴り合わせた",
-      "url": "https://zenn.dev/daishiro/articles/vsat-vs-cloudflare-audit",
-      "publishedAt": "2026-12-29T00:12:49.000Z",
-      "publisher": "daishir0",
-      "summary": "こんにちは。普段はLLMエージェントに社内の雑多な作業をやらせる仕組みづくりをしている者です。コードベースから脆弱性を多角的に洗い出す監査を、スキルとして育てたうえでサービス化して運用しています(sec-audit)。 先日Cloudfl…"
+      "id": "b6264a962253",
+      "title": "AIエージェント運用の事故と防止策 全記録",
+      "url": "https://zenn.dev/katasumidx/books/51a556ce5a4385",
+      "publishedAt": "2026-12-29T08:13:47.000Z",
+      "publisher": "はねラボ",
+      "summary": "AIエージェントにYouTube Shortsチャンネルの運用を丸投げした30日間で、実際に起きた事故と、その防止策を全記録。採点95点の動画が視聴継続率27%で終わった理由、タイトルの文字欠落、Googleの本人確認で投稿が止まった対処…"
     },
     {
-      "id": "f0cde2a269a7",
-      "title": "claude -pをスクリプトから呼ぶとき、何が読み込まれ、成功をどう判定するか",
-      "url": "https://zenn.dev/ryuyanishino/articles/eec6bec6b74f43439eda91e9abb7184d",
-      "publishedAt": "2026-12-29T00:11:14.000Z",
-      "publisher": "Ryuya Nishino",
-      "summary": "夜間のジョブから claude -p を呼んで、結果をファイルに保存する。終了コードが0なら成功とみなして次の工程へ進む。この書き方で足りるかどうかは、claude -p が何を読み込み、どんな形で失敗を返すかで決まります。読み込まれるも…"
+      "id": "6e7cc3354112",
+      "title": "samwiseをyoinで使ってみた。ルール化と週1リファクタで整える",
+      "url": "https://zenn.dev/shizen/articles/samwise-code-gardener-yoin",
+      "publishedAt": "2026-12-29T08:09:14.000Z",
+      "publisher": "しろ",
+      "summary": "個人開発のyoinでは、AIに実装やレビューを任せることが増えて、コードも開発の仕組みも少しずつ育ってきました。育つのはうれしいのですが、同じ判定があちこちにコピーされていたり、1つの画面ファイルが長くなっていたりと、気づかないうちに雑草…"
     },
     {
-      "id": "b6c4155df9fe",
-      "title": "Agent Sprite Forge v1.1.0 検証メモ：AI絵とPython品質管理の分離設計",
-      "url": "https://zenn.dev/purple_maple/articles/agent-sprite-forge-v110-windows-audit-2026",
-      "publishedAt": "2026-12-29T00:03:42.000Z",
-      "publisher": "purple maple",
-      "summary": "AI で 2D ゲーム用スプライトを作るとき、プロンプトをどれだけ練っても「背景のピンクや緑が残る」「モーションごとに身長が伸び縮みする」「足元が滑る」「左右の腕や武器が入れ替わる」という壁にぶつかります。画像生成モデルは幾何レイアウトエ…"
+      "id": "a6e9e6c3b776",
+      "title": "Google Flow API 代替アーキテクチャ：Veo 3.1 Lite / Fast の非同期タスク設計と Webhook 運用",
+      "url": "https://zenn.dev/beatapi/articles/8006d6d72da741",
+      "publishedAt": "2026-12-29T08:06:15.000Z",
+      "publisher": "BeatAPI",
+      "summary": "▶ 解説動画（日本語）： Google の動画制作アプリ Google Flow（flow.google.com） には公式の公開 API・SDK・開発者キーが存在しません。また 2026年10月22日 をもって Gemini API 上…"
     }
   ],
-  "fetchedAt": "2026-12-29T12:30:07.903Z",
+  "fetchedAt": "2026-12-29T20:23:09.813Z",
   "stale": false,
   "error": null
 }
