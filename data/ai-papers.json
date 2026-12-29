@@ -6,35 +6,19 @@
   "category": "ai",
   "items": [
     {
-      "id": "e427ac2aca5b",
-      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-      "url": "https://huggingface.co/papers/2612.41334",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. Fo…",
-      "score": 14
+      "id": "466f4e79c572",
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "url": "https://huggingface.co/papers/2612.32646",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by r…",
+      "score": 8
     },
     {
-      "id": "86cba1ff1df0",
-      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-      "url": "https://huggingface.co/papers/2612.27098",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon cont…",
-      "score": 13
-    },
-    {
-      "id": "09c5ab1a93b4",
-      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
-      "url": "https://huggingface.co/papers/2612.37545",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathem…",
-      "score": 10
-    },
-    {
-      "id": "8b0093ddf6fd",
-      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-      "url": "https://huggingface.co/papers/2612.37753",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields…",
+      "id": "37a440d5e4a1",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "url": "https://huggingface.co/papers/2612.42213",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structu…",
       "score": 6
     },
     {
@@ -43,14 +27,22 @@
       "url": "https://huggingface.co/papers/2612.27322",
       "publishedAt": "2026-12-16T16:47:52.000Z",
       "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilitie…",
-      "score": 5
+      "score": 6
     },
     {
-      "id": "466f4e79c572",
-      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
-      "url": "https://huggingface.co/papers/2612.32646",
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by r…",
+      "id": "d46ae44a2a65",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "url": "https://huggingface.co/papers/2612.41890",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice a…",
+      "score": 4
+    },
+    {
+      "id": "517ad78faabe",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "url": "https://huggingface.co/papers/2612.40707",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. …",
       "score": 3
     },
     {
@@ -62,20 +54,28 @@
       "score": 3
     },
     {
-      "id": "517ad78faabe",
-      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
-      "url": "https://huggingface.co/papers/2612.40707",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. …",
-      "score": 2
-    },
-    {
       "id": "ac864d1caa8d",
       "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
       "url": "https://huggingface.co/papers/2612.40750",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transfor…",
-      "score": 2
+      "score": 3
+    },
+    {
+      "id": "b250dd3a9c99",
+      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "url": "https://huggingface.co/papers/2612.38874",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many rem…",
+      "score": 1
+    },
+    {
+      "id": "90f4d92822a2",
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "url": "https://huggingface.co/papers/2612.42338",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on th…",
+      "score": 1
     },
     {
       "id": "d54d5346f445",
@@ -83,7 +83,7 @@
       "url": "https://huggingface.co/papers/2612.40160",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision s…",
-      "score": 0
+      "score": 1
     },
     {
       "id": "417e051fb2f4",
@@ -91,7 +91,7 @@
       "url": "https://huggingface.co/papers/2612.38166",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts…",
-      "score": 0
+      "score": 1
     },
     {
       "id": "7a5109321084",
@@ -102,7 +102,7 @@
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-28T21:38:45.699Z",
+  "fetchedAt": "2026-12-29T04:01:50.087Z",
   "stale": false,
   "error": null
 }
