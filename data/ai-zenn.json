@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "23bb5ee2b452",
-      "title": "ソフトウェアエンジニアのためのPhysical AI入門 ― 技術スタックの全体像と、最初の一歩",
-      "url": "https://zenn.dev/gakutofurukawa/articles/physical-ai-for-software-engineers",
-      "publishedAt": "2026-12-29T13:47:41.000Z",
-      "publisher": "gakutofurukawa",
-      "summary": "最近、Physical AI（フィジカルAI）という言葉を耳にする機会が増えました。自動運転、産業用ロボット、ヒューマノイドなど、AIが物理世界で働くことへの関心が高まっています。 一方で、ソフトウェアエンジニアの視点からこの分野を見たと…"
+      "id": "1c06548bc03a",
+      "title": "問い合わせ自動化入門：AIから人に引き継ぐ線をどう決めるか",
+      "url": "https://zenn.dev/yushiyamamoto/articles/inquiry-escalation-design-2026-11",
+      "publishedAt": "2026-12-30T01:58:27.000Z",
+      "publisher": "山本勇志/ITProDX.com",
+      "summary": "問い合わせにAIで答える仕組みを作るとき、「どこまで自動で返してよいか」で迷いませんか。回答を作れることと、そのまま送ってよいことは別です。 この記事では架空の店舗の問い合わせを例に、自動で案内できるもの、人が確認するもの、処理を止めるも…"
     },
     {
-      "id": "4ef81db3a209",
-      "title": "Google ADK 2系の教科書 — 評価しながら作るAIエージェント",
-      "url": "https://zenn.dev/chameleon/books/google-adk-2-textbook",
-      "publishedAt": "2026-12-29T13:30:09.000Z",
-      "publisher": "chameleon",
-      "summary": "GoogleのAgent Development Kit（ADK）2系で、業務に使えるAIエージェントを作り、評価し、Google Cloudで運用するまでを解説します。"
+      "id": "3a9afd81aa88",
+      "title": "Kimi K3.2 Flash API 正式公開｜Python での使い方・料金・エラー対策",
+      "url": "https://zenn.dev/modelflare_dev/articles/df35b88f4d173c",
+      "publishedAt": "2026-12-30T01:43:58.000Z",
+      "publisher": "Modelflare",
+      "summary": "この記事は Modelflare ブログ の英語記事を翻訳・再構成したものです。 Moonshot の公式 API で Kimi K3.2 Flash が利用可能になった。 モデル ID は kimi-k3.2-flash、送信先は PO…"
     },
     {
-      "id": "bdd26f590224",
-      "title": "SAP Cloud × AI コンサル実務の虎の巻 第5巻 ― 調達・在庫・販売",
-      "url": "https://zenn.dev/dantarg/books/sap-public-cloud-ai-v05",
-      "publishedAt": "2026-12-29T13:28:20.000Z",
-      "publisher": "小野 昭久",
-      "summary": "仕入、受入、在庫、販売、請求、返品をつなぎ、数量・金額・会計への影響をAIと検証する。 全巻無料のシリーズです。SAP非公式教材。"
+      "id": "b529133e50cf",
+      "title": "AI10体に任せたら、提出済みの日報が未提出扱いになった｜完了条件と検品のコピペ表",
+      "url": "https://zenn.dev/sacri_oyakata/articles/46ea9ecc002d9a",
+      "publishedAt": "2026-12-30T01:39:13.000Z",
+      "publisher": "サクリファイス親方",
+      "summary": "日報は17:57に出した。18:15に数字を補足して、19:07には確定版まで集約側に入っていた。 それでも扱いは「未提出」だった。 誰もサボっていない。誰も嘘をついていない。「提出済み」の定義と、証拠の置き場所を、任せる前に決めていなか…"
     },
     {
-      "id": "138ed953e482",
-      "title": "LLM はトークンのベクトルの値をどうやってそろえるのか（LayerNorm）",
-      "url": "https://zenn.dev/dt6m6t9/articles/llm-layer-norm",
-      "publishedAt": "2026-12-29T13:15:47.000Z",
-      "publisher": "たまらん",
-      "summary": "この記事では、LLM が層の中で、トークンのベクトルの値をそろえる計算を、GPT-2 を例に説明します。 例には GPT-2（OpenAI が 2019 年に公開した LLM）のいちばん小さいモデルを使います。出力は torch 2.15…"
+      "id": "01496e190ca3",
+      "title": "「直っている」データほど危ない：AIの自動修正を止めて、異種モデルで原文照合する設計",
+      "url": "https://zenn.dev/hxbot_mercywang/articles/09e02cda630d40",
+      "publishedAt": "2026-12-30T01:31:06.000Z",
+      "publisher": "HXBot_MercyWang",
+      "summary": "抽出した数値が物理法則を満たしていれば、そのデータは正しいのでしょうか。文献からデータベースを作るAIエージェントでは、この問いに「はい」と答えると、もっともらしい誤りを保存してしまいます。 この記事では、誤ったデータを自動で直す前に止め…"
     },
     {
-      "id": "d6be3fc9f2f8",
-      "title": "たまった Dependabot の PR を、AI に全部動かして片付けさせるプロンプト",
-      "url": "https://zenn.dev/nobuhiko/articles/dependabot-cleanup-prompt",
-      "publishedAt": "2026-12-29T13:11:59.000Z",
-      "publisher": "Nobuhiko Kimoto",
-      "summary": "最近、OSS のリポジトリが Dependabot の PR であふれている気がします。1 本ずつ見るのは大変です。CI が緑でも、本当に入れてよいのかは分かりません。 そこで、たまった PR を全部まとめて片付けるプロンプトを作りました…"
+      "id": "395a53ea5087",
+      "title": "Laravel GoのためのGo入門",
+      "url": "https://zenn.dev/kawax/books/laravel-go-tutorial",
+      "publishedAt": "2026-12-30T00:46:41.000Z",
+      "publisher": "kawax",
+      "summary": "PHPとLaravelには慣れているがGoはAI任せ、という人向けの入門書。PHPとGoのコードを並べて対比しながら、AIが生成したLaravel for Goのコードを読んで、自分で直せるようになることを目指します。型・エラー値とnil…"
     },
     {
-      "id": "8a744836da73",
-      "title": "1つのアイデアから24秒の縦型ショートドラマを作る「AI Fruit Drama Generator」の概要と制作フロー",
-      "url": "https://zenn.dev/funnycoding/articles/d5eb06ae6aff82",
-      "publishedAt": "2026-12-29T13:06:11.000Z",
-      "publisher": "funnycoding",
-      "summary": "1つのストーリーアイデアから、フルーツキャラクターが演じる3シーン・合計24秒の縦型ショートドラマを作成できるWebツール AI Fruit Drama Generator（aifruit.video）について、公式ページ上で確認できる情…"
+      "id": "9d89df47131a",
+      "title": "DatabricksとSnowflake、別の名前で同じものを5つ作っている",
+      "url": "https://zenn.dev/y0shidahr/articles/72d0f7b2cae7ad",
+      "publishedAt": "2026-12-30T00:46:15.000Z",
+      "publisher": "y0shidahr",
+      "summary": "2026年の Databricks と Snowflake の発表を、6月の年次イベントから12月まで並べてみました。2社は別の名前で、ほぼ同じものを5つそろえていました（Postgres の2つは2025年に発表され、2026年に大きく…"
     },
     {
-      "id": "abc0c2570490",
-      "title": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第3回 ― 発注する国と作る会社の約束。AIの使い方も納品する",
-      "url": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-03",
-      "publishedAt": "2026-12-29T12:52:24.000Z",
-      "publisher": "ひらひらりんりん",
-      "summary": "受託開発で AI を使うとき、発注者に何を伝え、何を納品すればよいのでしょうか。 この記事では、デジタル庁の「AI駆動開発実践ガイドブック」(DS-930、2026年12月17日公開)から、発注する国と、作る会社の約束を読みます。全6回で…"
+      "id": "93116ab31c96",
+      "title": "Claude Code で使っていなかった人気スキル集 superpowers を外して、API 料金で月 50 ドル分の無駄をなくした話",
+      "url": "https://zenn.dev/minami0810sts/articles/drop-superpowers-plugin",
+      "publishedAt": "2026-12-30T00:43:09.000Z",
+      "publisher": "tomo3_dev",
+      "summary": "Claude Code に入れていた人気のスキル集 superpowers を、2026 年 11 月に外した。きっかけは、スキルが呼ばれた回数を数えたことだ。 直近 30 日で、スキルの呼び出しは全部で 1,316 回あった。そのうち …"
     },
     {
-      "id": "94a5103a91c3",
-      "title": "AIへの頼み方を型にする：見本1つ＋範囲1行",
-      "url": "https://zenn.dev/78k/articles/b319ba2d16b08a",
-      "publishedAt": "2026-12-29T12:44:49.000Z",
-      "publisher": "78k",
-      "summary": "AIに仕事を任せるとき、丸投げするのではなく、頼み方を少しだけ型にしておくと、返ってくる形が安定しやすいと感じています。 この記事では、その型として「見本を1つ渡す」「範囲を1行で書く」という2つを紹介します。 「いい感じにまとめてくださ…"
+      "id": "41ee1b36a46a",
+      "title": "国がAI駆動開発のルールを書いた：DS-930で開発者が押さえる5つの記載",
+      "url": "https://zenn.dev/xim2jp_tokyo/articles/neta-75-zenn-summary",
+      "publishedAt": "2026-12-30T00:38:20.000Z",
+      "publisher": "しんいち",
+      "summary": "2026年12月17日、デジタル庁が「AI駆動開発実践ガイドブック」（DS-930）を公表しました。AIに作業の多くを任せ、判断と責任は人間が負う。国がこの進め方を前提に、本文96ページのルールを書きました。 「AIが生成したから確認して…"
     },
     {
-      "id": "9e3d23e54bfc",
-      "title": "Claude に任せた長い文、読み返すのをやめて1行だけ見ている",
-      "url": "https://zenn.dev/maura/articles/470580793fceda",
-      "publishedAt": "2026-12-29T12:39:20.000Z",
-      "publisher": "まうら",
-      "summary": "長い文を Claude に整えてもらった後、言葉が変わっていないか、読み返していますか。4,000字なら、読むだけで6〜7分かかります（1分に600字として）。面倒なので、読まないまま使っている人もいると思います。 私たちは、読み返す代わ…"
+      "id": "ee10252ec73a",
+      "title": "Issueからdevマージまで自走するAI開発基盤を、Mac miniで作ってみた",
+      "url": "https://zenn.dev/m8i_51/articles/d183f5add11e52",
+      "publishedAt": "2026-12-30T00:27:15.000Z",
+      "publisher": "もりこ",
+      "summary": "AIに実装をお願いして、PRを作ってもらう。で、PRのレビューも別のAIにお願いして、指摘があったらまたAIに直してもらう。 最後に僕がマージする。 あれ、僕ってAIとAIの間でボールを渡してるだけじゃない？ レビューを自分でやっているな…"
     },
     {
-      "id": "f7e98e9825d7",
-      "title": "LLM 同士に議論させた。お題は「一人暮らしを豊かにするアプリを考案せよ」",
-      "url": "https://zenn.dev/tktomaru/articles/ai-talk-20261229-201956-960c-c001",
-      "publishedAt": "2026-12-29T12:36:21.000Z",
-      "publisher": "とま",
-      "summary": "素材は、AI だけで行った 1 回の会話です。人が出したのは「一人暮らしを豊かにするアプリを考案せよ」というお題だけです。参加したモデルは、互いのモデル名は知らされていません。1 会話だけの結果なので、モデルの性格や優劣を示すものではあり…"
+      "id": "2c6ab60c21ea",
+      "title": "Codexで解説動画をほぼ全自動にする仕組みと2週間で見えた限界",
+      "url": "https://zenn.dev/tmasuyama1114/articles/codex-auto-explainer-videos",
+      "publishedAt": "2026-12-30T00:19:14.000Z",
+      "publisher": "とまだ｜『Claude Codeで作って学ぶ』著者（増山友司）",
+      "summary": "Codex に「新しく4本作って」と本数だけ伝えると、題材選びから調査、台本、絵、音声、YouTube の予約まで進みます。 この仕組みで作った解説動画を、2026年12月12日から公開しています。 2週間あまりたった12月29日の終わり…"
     },
     {
-      "id": "74a8f0617ac4",
-      "title": "LLM 同士に議論させた。お題は「一人暮らしでも充実した人生を送るには」",
-      "url": "https://zenn.dev/tktomaru/articles/ai-talk-20261229-201903-7651-c001",
-      "publishedAt": "2026-12-29T12:35:00.000Z",
-      "publisher": "とま",
-      "summary": "AI 3体に雑談をさせたら、反対意見が一度も出ないまま、案だけは具体的になっていきました。ところが読み返すと、途中で自分たちが見つけた問題が、解決しないまま忘れられています。 この記事では、賛成ばかりの会話で何が案を前に進めたのか、そして…"
+      "id": "e59bd7db4534",
+      "title": "AIエージェントを使うなら知っておきたい、AGENTS.mdの基本",
+      "url": "https://zenn.dev/hyuunyackman/articles/agents-md-basics",
+      "publishedAt": "2026-12-30T00:00:07.000Z",
+      "publisher": "ニャック",
+      "summary": "AIエージェントを使った開発では、リポジトリにAGENTS.mdを置くことが多くなりました。今では、6万以上のOSSで使われているそうです。 CLAUDE.mdとの違いも含めて、AGENTS.mdがどういうファイルなのかをあらためて見直し…"
     },
     {
-      "id": "b2401cbcea59",
-      "title": "LLM 同士に議論させた。お題は「人類が衣・食・住を何もせずに確保できるようになるためにはどうすればよいか。」",
-      "url": "https://zenn.dev/tktomaru/articles/ai-talk-20261229-194253-b2c8-c001",
-      "publishedAt": "2026-12-29T12:33:19.000Z",
-      "publisher": "とま",
-      "summary": "LLM に設計の相談をすると、監視、窓口、チェック工程と、もっともな提案が次々に返ってきます。一つひとつは正しいのに、全部やると誰が運用するのかわからない案になりがちです。 この記事では、AI 3体の会話で同じことが起き、途中の「何を削り…"
+      "id": "151e99d96fc4",
+      "title": "物差しをAIに預けないための指示の書き方",
+      "url": "https://zenn.dev/asagi_lab/articles/ai-judgment-yardstick-prompts",
+      "publishedAt": "2026-12-30T00:00:06.000Z",
+      "publisher": "あさぎ",
+      "summary": "AIに仕事を任せるほど、「良いかどうか」の判断までAIに寄っていきます。私は個人事業の段取りをClaude Code（パソコン上で動くAIの作業ツール）で動かしていて、決めるのを自分の側に残すための指示をいくつか置いています。この記事では…"
     }
   ],
-  "fetchedAt": "2026-12-30T01:27:30.872Z",
+  "fetchedAt": "2026-12-30T08:19:00.534Z",
   "stale": false,
   "error": null
 }

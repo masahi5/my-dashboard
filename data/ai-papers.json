@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "204234055453",
-      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
-      "url": "https://huggingface.co/papers/2612.31986",
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "summary": "Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal …",
-      "score": 13
-    },
-    {
-      "id": "da48e08ea9d5",
-      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-      "url": "https://huggingface.co/papers/2612.44265",
+      "id": "2e7e1a6059df",
+      "title": "When Agents Can Rewrite Model Weights",
+      "url": "https://huggingface.co/papers/2612.44245",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environmen…",
-      "score": 8
+      "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients…",
+      "score": 60
     },
     {
-      "id": "356b30d59a6b",
-      "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
-      "url": "https://huggingface.co/papers/2612.41896",
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "summary": "Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is…",
+      "id": "ff77a1e8f63d",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "url": "https://huggingface.co/papers/2612.47147",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physi…",
+      "score": 19
+    },
+    {
+      "id": "09a6a49990fb",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "url": "https://huggingface.co/papers/2612.43752",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "summary": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting ye…",
+      "score": 18
+    },
+    {
+      "id": "4d619097d773",
+      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+      "url": "https://huggingface.co/papers/2612.46746",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to th…",
+      "score": 12
+    },
+    {
+      "id": "c27978840a9b",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "url": "https://huggingface.co/papers/2612.45943",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for effi…",
+      "score": 11
+    },
+    {
+      "id": "ad290ad31497",
+      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+      "url": "https://huggingface.co/papers/2612.32781",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches …",
+      "score": 9
+    },
+    {
+      "id": "e6576a5c6d09",
+      "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+      "url": "https://huggingface.co/papers/2612.46997",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Though diffusion models can generate 360^circ equirectangular projection (ERP) videos, adapting them to specific target…",
+      "score": 7
+    },
+    {
+      "id": "2c9130324e94",
+      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+      "url": "https://huggingface.co/papers/2612.44936",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "summary": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or b…",
       "score": 6
     },
     {
-      "id": "ed84c554dc4b",
-      "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
-      "url": "https://huggingface.co/papers/2612.44518",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use…",
-      "score": 3
+      "id": "28ab447bfbd7",
+      "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+      "url": "https://huggingface.co/papers/2612.47029",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve the…",
+      "score": 4
     },
     {
-      "id": "187b2dc6e2d8",
-      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
-      "url": "https://huggingface.co/papers/2612.21216",
-      "publishedAt": "2026-12-13T00:00:00.000Z",
-      "summary": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substanc…",
-      "score": 2
+      "id": "4459b52a1478",
+      "title": "Human-Centered Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.43363",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "summary": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains…",
+      "score": 4
     },
     {
-      "id": "17da1d6ebb27",
-      "title": "Social Robots and Loneliness: A Meta-Analysis",
-      "url": "https://huggingface.co/papers/2612.31372",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with…",
-      "score": 2
-    },
-    {
-      "id": "67d1e8b72d91",
-      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-      "url": "https://huggingface.co/papers/2612.42984",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "summary": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with te…",
-      "score": 2
-    },
-    {
-      "id": "42e94ce21510",
-      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
-      "url": "https://huggingface.co/papers/2612.37636",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no meta…",
-      "score": 2
-    },
-    {
-      "id": "25e20821f86c",
-      "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-      "url": "https://huggingface.co/papers/2612.45073",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving f…",
+      "id": "01ffba22b3b5",
+      "title": "Discovering Efficient Formulas from Code World Models",
+      "url": "https://huggingface.co/papers/2612.47064",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standal…",
       "score": 1
     },
     {
-      "id": "875117140ae5",
-      "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
-      "url": "https://huggingface.co/papers/2612.41484",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Physically based rendering produces much of the synthetic data that vision models train on, and Monte Carlo sampling se…",
-      "score": 0
-    },
-    {
-      "id": "d0521e1a4c6c",
-      "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
-      "url": "https://huggingface.co/papers/2612.42892",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "summary": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities be…",
-      "score": 0
-    },
-    {
-      "id": "e5a330f55ec1",
-      "title": "Contextual Person Search with Extended Identity",
-      "url": "https://huggingface.co/papers/2612.44197",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "Person search localizes and identifies a query person in uncropped frames. Most methods represent the identity of a per…",
-      "score": 0
+      "id": "7753a2456009",
+      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+      "url": "https://huggingface.co/papers/2612.46308",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each st…",
+      "score": 1
     }
   ],
-  "fetchedAt": "2026-12-30T01:27:30.782Z",
+  "fetchedAt": "2026-12-30T08:19:00.423Z",
   "stale": false,
   "error": null
 }
