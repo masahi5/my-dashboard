@@ -6,14 +6,6 @@
   "category": "ai",
   "items": [
     {
-      "id": "bd7411449016",
-      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-      "url": "https://huggingface.co/papers/2612.43893",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, image…",
-      "score": 32
-    },
-    {
       "id": "f6477ccc7d4b",
       "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
       "url": "https://huggingface.co/papers/2612.41409",
@@ -30,20 +22,20 @@
       "score": 9
     },
     {
+      "id": "dc2dfbb2cc33",
+      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+      "url": "https://huggingface.co/papers/2612.46990",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produce…",
+      "score": 9
+    },
+    {
       "id": "b9d8ccc9cba8",
       "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
       "url": "https://huggingface.co/papers/2612.46632",
       "publishedAt": "2026-12-29T00:00:00.000Z",
       "summary": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view obse…",
       "score": 8
-    },
-    {
-      "id": "dc2dfbb2cc33",
-      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-      "url": "https://huggingface.co/papers/2612.46990",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produce…",
-      "score": 7
     },
     {
       "id": "c354cdfc859c",
@@ -59,7 +51,23 @@
       "url": "https://huggingface.co/papers/2612.46915",
       "publishedAt": "2026-12-29T00:00:00.000Z",
       "summary": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefi…",
+      "score": 4
+    },
+    {
+      "id": "84186e30a2e1",
+      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+      "url": "https://huggingface.co/papers/2612.45362",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences compl…",
       "score": 3
+    },
+    {
+      "id": "c0adb41d79ac",
+      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+      "url": "https://huggingface.co/papers/2612.45578",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before?…",
+      "score": 2
     },
     {
       "id": "bac7e45dd245",
@@ -75,14 +83,6 @@
       "url": "https://huggingface.co/papers/2612.43639",
       "publishedAt": "2026-12-27T00:00:00.000Z",
       "summary": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directl…",
-      "score": 1
-    },
-    {
-      "id": "7c1183bcebf3",
-      "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
-      "url": "https://huggingface.co/papers/2612.43785",
-      "publishedAt": "2026-12-27T00:00:00.000Z",
-      "summary": "Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making v…",
       "score": 1
     },
     {
@@ -102,7 +102,7 @@
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-30T17:20:57.730Z",
+  "fetchedAt": "2026-12-30T22:18:13.198Z",
   "stale": false,
   "error": null
 }

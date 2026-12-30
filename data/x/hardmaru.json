@@ -2,6 +2,24 @@
   "handle": "hardmaru",
   "tweets": [
     {
+      "id": "2138163121869181067",
+      "url": "https://x.com/hardmaru/status/2138163121869181067",
+      "text": "日経新聞「Leader's Voice 展望2027」でお話しした通り、モデルは人類史上もっとも早く価値が目減りする資産の一つです。だからこそ単発のモデルではなく、低コストで継続的に生み出せる「基盤モデル工場」と、複数モデルを束ねるオーケストレーションが重要になります。\n\n2026年に金融分野などで培った基盤をもとに、2027年は深く敬意を抱いている日本の製造業の生産性向上や、サイバーセキュリティ分野に本格的に挑みます🐟",
+      "publishedAt": "2026-12-30T06:39:48.000Z",
+      "authorHandle": "hardmaru",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2138162090422780170",
+      "url": "https://x.com/SakanaAILabs/status/2138162090422780170",
+      "text": "「基盤モデルは人類史上もっとも早く価値が目減りする資産」\n\n日本経済新聞の連載「Leader's Voice 展望2027」に弊社CEO David Ha（@hardmaru）のインタビューが掲載されました🐟\n\n「基盤モデル工場」や2027年の製造業・サイバー領域への展開を語っています。\nnikkei.com/article/DGXZQOUC1…\n\nインタビュー でお話しした、2027年に向けた主なビジョンは以下の通りです。\n\n・モデル単体ではなく「基盤モデル工場」をつくる：新しいモデルも数カ月で古くなり得るからこそ、1回の巨大投資に頼るのではなく、AI自身の力も活用して開発プロセスそのものを効率化し、低コストで継続的に次世代モデルを生み出せる体制（現在開発中の国産事前学習モデル「Sawara」など）を構築します。\n\n・孤立しないAI主権とマルチモデル編成：すべてを国内だけで抱え込むのではなく、国内外の優れたモデルを「Sakana Fugu」のようにチームとして適材適所で編成することで、海外モデルへの過度な依存リスクを抑えつつ、高い性能とコスト効率を両立します。\n\n・金融から「ものづくり」とサイバーセキュリティへ：これまで金融機関との取り組みで培った信頼を土台に、2027年は日立製作所との提携をはじめ、日本が世界に誇る製造業や重要インフラの生産性向上、そしてサイバーセキュリティ分野での事業展開を本格化させます。\n\n高い志を持って日本から世界水準の技術と事業を生み出し、国内外の人材や資本を惹きつけることで、日本のスタートアップ・エコシステム全体にも貢献してまいります。2026年も多くのご支援をいただき、ありがとうございました🐟",
+      "publishedAt": "2026-12-30T06:35:42.000Z",
+      "authorHandle": "SakanaAILabs",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
       "id": "2137883971698762121",
       "url": "https://x.com/Ms_amour19/status/2137883971698762121",
       "text": "Here is Fujiki Ai at Sakana Ai",
@@ -47,15 +65,6 @@
       "repost": false
     },
     {
-      "id": "2134844164957409583",
-      "url": "https://x.com/hardmaru/status/2134844164957409583",
-      "text": "Looks like Japan around the year 2000",
-      "publishedAt": "2026-12-21T02:51:27.000Z",
-      "authorHandle": "hardmaru",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
       "id": "2132653434994331760",
       "url": "https://x.com/SakanaAILabs/status/2132653434994331760",
       "text": "Sakana CodeとFugu Max v2を公開しました 🐡\n\nオープンソース（Apache 2.0）のコーディングエージェント「Sakana Code」と、圧倒的なコスト効率の最新オーケストレーションモデル「Fugu Max v2」を提供開始します。\n\nSakana Code：sakana.ai/code/\nSakana Fugu：sakana.ai/fugu/\n\n■ Sakana Code（macOSデスクトップアプリ／macOS・Linux向けCLI）\n・プロンプトからコードやファイルを分析して差分を提案し、承認のもとコマンドを実行\n・コーディングだけでなく、資料やスプレッドシート、個別選択したGoogle Driveファイル（ドライブ全体への権限付与は不要）から出典付きレポートやグラフも作成可能\n・コアエンジンとCLIをGitHub（Apache 2.0）で公開。システムプロンプトの確認・書き換えや、プラグイン／WebAssemblyミドルウェアによる拡張に対応\n\n■ Fugu Max v2（デフォルト搭載・APIでも提供）\n・多様なオープン／クローズド／独自モデルを束ねて最適なモデルへ割り振り、障害時には応答途中でも別モデルへ自動切り替え\n・Terminal-Bench 4.0、DeepSWE、SWE-Atlas-QnAなどでGPT-6.2 Astra、Gemini 4 Neon、Claude Fable 5.2を上回るスコアを、最大1桁低いコストで達成\n\nハーネスでの実行シグナルでモデルを鍛え、進化したモデルでハーネス自体を改良していく「モデルとハーネスの共進化」に向けた第一歩です。\n\n2027年1月31日までの期間限定で、10ドル分のクレジットを無償で提供いたします（予定数に達し次第終了。詳細はクレジット補足規約をご覧ください）。ぜひお試しください！\n\n詳細ブログ： sakana.ai/sakana-code-releas…\nクレジット補足規約： console.sakana.ai/terms-of-s… 🐟",
@@ -81,18 +90,9 @@
       "authorHandle": "nikkei",
       "likeCount": 0,
       "repost": true
-    },
-    {
-      "id": "2131282914893779407",
-      "url": "https://x.com/itm_aiplus/status/2131282914893779407",
-      "text": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業\nitmedia.co.jp/aiplus/article…",
-      "publishedAt": "2026-12-11T07:00:18.000Z",
-      "authorHandle": "itm_aiplus",
-      "likeCount": 0,
-      "repost": true
     }
   ],
-  "fetchedAt": "2026-12-30T01:28:12.170Z",
-  "stale": true,
-  "error": "Nitter から取得できませんでした（https://nitter.jaydenha.uk: HTTP 403 Forbidden / https://twiiit.com: HTTP 403 Forbidden / https://nitter.tiekoetter.com: HTTP 403 Forbidden）"
+  "fetchedAt": "2026-12-30T22:19:32.586Z",
+  "stale": false,
+  "error": null
 }
