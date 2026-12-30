@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "2e7e1a6059df",
-      "title": "When Agents Can Rewrite Model Weights",
-      "url": "https://huggingface.co/papers/2612.44245",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients…",
-      "score": 60
-    },
-    {
-      "id": "ff77a1e8f63d",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "url": "https://huggingface.co/papers/2612.47147",
+      "id": "bd7411449016",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "url": "https://huggingface.co/papers/2612.43893",
       "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physi…",
-      "score": 19
+      "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, image…",
+      "score": 32
     },
     {
-      "id": "09a6a49990fb",
-      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
-      "url": "https://huggingface.co/papers/2612.43752",
-      "publishedAt": "2026-12-27T00:00:00.000Z",
-      "summary": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting ye…",
-      "score": 18
+      "id": "f6477ccc7d4b",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "url": "https://huggingface.co/papers/2612.41409",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, …",
+      "score": 10
     },
     {
-      "id": "4d619097d773",
-      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
-      "url": "https://huggingface.co/papers/2612.46746",
+      "id": "af62f361cf01",
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "url": "https://huggingface.co/papers/2612.46239",
       "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to th…",
-      "score": 12
-    },
-    {
-      "id": "c27978840a9b",
-      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-      "url": "https://huggingface.co/papers/2612.45943",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for effi…",
-      "score": 11
-    },
-    {
-      "id": "ad290ad31497",
-      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
-      "url": "https://huggingface.co/papers/2612.32781",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches …",
+      "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for…",
       "score": 9
     },
     {
-      "id": "e6576a5c6d09",
-      "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
-      "url": "https://huggingface.co/papers/2612.46997",
+      "id": "b9d8ccc9cba8",
+      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+      "url": "https://huggingface.co/papers/2612.46632",
       "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Though diffusion models can generate 360^circ equirectangular projection (ERP) videos, adapting them to specific target…",
+      "summary": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view obse…",
+      "score": 8
+    },
+    {
+      "id": "dc2dfbb2cc33",
+      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+      "url": "https://huggingface.co/papers/2612.46990",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produce…",
       "score": 7
     },
     {
-      "id": "2c9130324e94",
-      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
-      "url": "https://huggingface.co/papers/2612.44936",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or b…",
-      "score": 6
+      "id": "c354cdfc859c",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://huggingface.co/papers/2612.39754",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. …",
+      "score": 5
     },
     {
-      "id": "28ab447bfbd7",
-      "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
-      "url": "https://huggingface.co/papers/2612.47029",
+      "id": "2fa3096c8c20",
+      "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+      "url": "https://huggingface.co/papers/2612.46915",
       "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve the…",
-      "score": 4
+      "summary": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefi…",
+      "score": 3
     },
     {
-      "id": "4459b52a1478",
-      "title": "Human-Centered Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2612.43363",
+      "id": "bac7e45dd245",
+      "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+      "url": "https://huggingface.co/papers/2612.42257",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "summary": "Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack pers…",
+      "score": 2
+    },
+    {
+      "id": "b230279190b2",
+      "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+      "url": "https://huggingface.co/papers/2612.43639",
       "publishedAt": "2026-12-27T00:00:00.000Z",
-      "summary": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains…",
-      "score": 4
-    },
-    {
-      "id": "01ffba22b3b5",
-      "title": "Discovering Efficient Formulas from Code World Models",
-      "url": "https://huggingface.co/papers/2612.47064",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standal…",
+      "summary": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directl…",
       "score": 1
     },
     {
-      "id": "7753a2456009",
-      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
-      "url": "https://huggingface.co/papers/2612.46308",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each st…",
+      "id": "7c1183bcebf3",
+      "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
+      "url": "https://huggingface.co/papers/2612.43785",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "summary": "Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making v…",
       "score": 1
+    },
+    {
+      "id": "5a271d562bf3",
+      "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+      "url": "https://huggingface.co/papers/2606.31093",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, lan…",
+      "score": 0
+    },
+    {
+      "id": "2e5919d3a568",
+      "title": "Density of positive metric entropy in convex billiards",
+      "url": "https://huggingface.co/papers/2612.45986",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "We prove that every smooth convex planar billiard admits arbitrarily small C^infty perturbations with positive metric e…",
+      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-30T08:19:00.423Z",
+  "fetchedAt": "2026-12-30T17:20:57.730Z",
   "stale": false,
   "error": null
 }
