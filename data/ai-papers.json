@@ -6,20 +6,12 @@
   "category": "ai",
   "items": [
     {
-      "id": "8a5b9fdbbe92",
-      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-      "url": "https://huggingface.co/papers/2612.45136",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely dete…",
-      "score": 14
-    },
-    {
       "id": "204234055453",
       "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
       "url": "https://huggingface.co/papers/2612.31986",
       "publishedAt": "2026-12-19T00:00:00.000Z",
       "summary": "Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal …",
-      "score": 11
+      "score": 13
     },
     {
       "id": "da48e08ea9d5",
@@ -27,7 +19,7 @@
       "url": "https://huggingface.co/papers/2612.44265",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "summary": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environmen…",
-      "score": 6
+      "score": 8
     },
     {
       "id": "356b30d59a6b",
@@ -35,47 +27,7 @@
       "url": "https://huggingface.co/papers/2612.41896",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "summary": "Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is…",
-      "score": 5
-    },
-    {
-      "id": "452dbb006daf",
-      "title": "OMNIVIA Technical Report",
-      "url": "https://huggingface.co/papers/2612.45296",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is b…",
-      "score": 5
-    },
-    {
-      "id": "187b2dc6e2d8",
-      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
-      "url": "https://huggingface.co/papers/2612.21216",
-      "publishedAt": "2026-12-13T00:00:00.000Z",
-      "summary": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substanc…",
-      "score": 1
-    },
-    {
-      "id": "17da1d6ebb27",
-      "title": "Social Robots and Loneliness: A Meta-Analysis",
-      "url": "https://huggingface.co/papers/2612.31372",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with…",
-      "score": 1
-    },
-    {
-      "id": "67d1e8b72d91",
-      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-      "url": "https://huggingface.co/papers/2612.42984",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "summary": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with te…",
-      "score": 1
-    },
-    {
-      "id": "42e94ce21510",
-      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
-      "url": "https://huggingface.co/papers/2612.37636",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no meta…",
-      "score": 1
+      "score": 6
     },
     {
       "id": "ed84c554dc4b",
@@ -83,7 +35,55 @@
       "url": "https://huggingface.co/papers/2612.44518",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "summary": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use…",
+      "score": 3
+    },
+    {
+      "id": "187b2dc6e2d8",
+      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+      "url": "https://huggingface.co/papers/2612.21216",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "summary": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substanc…",
+      "score": 2
+    },
+    {
+      "id": "17da1d6ebb27",
+      "title": "Social Robots and Loneliness: A Meta-Analysis",
+      "url": "https://huggingface.co/papers/2612.31372",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with…",
+      "score": 2
+    },
+    {
+      "id": "67d1e8b72d91",
+      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+      "url": "https://huggingface.co/papers/2612.42984",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "summary": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with te…",
+      "score": 2
+    },
+    {
+      "id": "42e94ce21510",
+      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+      "url": "https://huggingface.co/papers/2612.37636",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no meta…",
+      "score": 2
+    },
+    {
+      "id": "25e20821f86c",
+      "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+      "url": "https://huggingface.co/papers/2612.45073",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving f…",
       "score": 1
+    },
+    {
+      "id": "875117140ae5",
+      "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+      "url": "https://huggingface.co/papers/2612.41484",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Physically based rendering produces much of the synthetic data that vision models train on, and Monte Carlo sampling se…",
+      "score": 0
     },
     {
       "id": "d0521e1a4c6c",
@@ -102,7 +102,7 @@
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-29T20:23:09.705Z",
+  "fetchedAt": "2026-12-30T01:27:30.782Z",
   "stale": false,
   "error": null
 }
