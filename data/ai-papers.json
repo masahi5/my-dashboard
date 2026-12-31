@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "4e0acbd9bc28",
-      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-      "url": "https://huggingface.co/papers/2612.43775",
-      "publishedAt": "2026-12-27T00:00:00.000Z",
-      "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts t…",
-      "score": 24
+      "id": "2889c070ec9e",
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the ca…",
+      "score": 15
     },
     {
-      "id": "1175a3dd1b8c",
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "url": "https://huggingface.co/papers/2612.47191",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object…",
-      "score": 19
+      "id": "0015589c0318",
+      "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+      "url": "https://huggingface.co/papers/2612.47762",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains …",
+      "score": 6
     },
     {
-      "id": "f6477ccc7d4b",
-      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-      "url": "https://huggingface.co/papers/2612.41409",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, …",
-      "score": 12
+      "id": "0a5b0d846c49",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "url": "https://huggingface.co/papers/2612.39124",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain i…",
+      "score": 5
     },
     {
-      "id": "af62f361cf01",
-      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-      "url": "https://huggingface.co/papers/2612.46239",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for…",
-      "score": 10
-    },
-    {
-      "id": "84186e30a2e1",
-      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
-      "url": "https://huggingface.co/papers/2612.45362",
+      "id": "c0c9e570b7ae",
+      "title": "Paidex: Dense Interaction Caption is All You Need",
+      "url": "https://huggingface.co/papers/2612.44304",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences compl…",
-      "score": 4
+      "summary": "What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task d…",
+      "score": 5
     },
     {
-      "id": "523584c4753c",
-      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-      "url": "https://huggingface.co/papers/2612.41775",
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "summary": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports…",
+      "id": "57d126e4321b",
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "url": "https://huggingface.co/papers/2612.46057",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While e…",
       "score": 3
     },
     {
-      "id": "21263cf95c10",
-      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-      "url": "https://huggingface.co/papers/2612.47118",
+      "id": "bdf6086a9739",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+      "url": "https://huggingface.co/papers/2612.47699",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordi…",
+      "score": 2
+    },
+    {
+      "id": "14723cfd1e0b",
+      "title": "Weight-Space Programming as Compilation",
+      "url": "https://huggingface.co/papers/2612.46094",
       "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewp…",
+      "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directl…",
       "score": 2
     },
     {
-      "id": "1af63782d578",
-      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
-      "url": "https://huggingface.co/papers/2612.41708",
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "summary": "Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish let…",
-      "score": 2
-    },
-    {
-      "id": "c0adb41d79ac",
-      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
-      "url": "https://huggingface.co/papers/2612.45578",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before?…",
-      "score": 2
-    },
-    {
-      "id": "bac7e45dd245",
-      "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
-      "url": "https://huggingface.co/papers/2612.42257",
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "summary": "Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack pers…",
-      "score": 2
-    },
-    {
-      "id": "3b9a77c037f5",
-      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-      "url": "https://huggingface.co/papers/2612.46914",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control…",
+      "id": "427f4b8b545a",
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "url": "https://huggingface.co/papers/2611.02440",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While co…",
       "score": 1
     },
     {
-      "id": "5a271d562bf3",
-      "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-      "url": "https://huggingface.co/papers/2606.31093",
-      "publishedAt": "2026-12-27T00:00:00.000Z",
-      "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, lan…",
+      "id": "b63579a18c28",
+      "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+      "url": "https://huggingface.co/papers/2612.44926",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "summary": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn…",
+      "score": 1
+    },
+    {
+      "id": "6022ab89a1ad",
+      "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+      "url": "https://huggingface.co/papers/2612.47778",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluation…",
+      "score": 0
+    },
+    {
+      "id": "66896ad0f4d4",
+      "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+      "url": "https://huggingface.co/papers/2612.45616",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "summary": "Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed …",
+      "score": 0
+    },
+    {
+      "id": "e0808833ef2b",
+      "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+      "url": "https://huggingface.co/papers/2612.36549",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capa…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-31T02:54:57.885Z",
+  "fetchedAt": "2026-12-31T10:09:08.013Z",
   "stale": false,
   "error": null
 }
