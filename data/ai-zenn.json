@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "f90488b815bd",
-      "title": "【図解】「AIが書いたPRです」←これ何？どこを見ればいいかの話",
-      "url": "https://zenn.dev/hrn_dev_work/articles/ai-code-review-viewpoint-meeting",
-      "publishedAt": "2026-12-31T10:14:52.000Z",
-      "publisher": "HRN",
-      "summary": "「AIが書いたPRです、レビューお願いします」 「差分が大きいので、とりあえず生成部分は信頼で」 「AIレビューは通ってます」 （あ、はい。通ってる……何が通ったの？ 誰が責任？） AIが書いたコードでも、レビューの目的は「見た目の正しさ…"
+      "id": "9a394781195c",
+      "title": "AIエージェントにデプロイさせるMCPサーバーの設計。署名付きURLと「破壊的かどうか」の宣言",
+      "url": "https://zenn.dev/nozomi720/articles/minto-mcp-deploy-design",
+      "publishedAt": "2026-12-31T13:45:21.000Z",
+      "publisher": "nonchan7720",
+      "summary": "個人開発の静的サイトホスティング MinTo は、管理画面ではなく MCP サーバーを主入口にしています。Claude Code や Muse から「このページを公開して」と頼むと、AI が MCP ツールを呼んでデプロイまで済ませます …"
     },
     {
-      "id": "7bb94d79617a",
-      "title": "Don't Trust AI-Generated RTL Blindly: Review Before You Generate",
-      "url": "https://zenn.dev/daidai_rtl_lab/articles/7f7aeffaf6dda0",
-      "publishedAt": "2026-12-31T10:12:09.000Z",
-      "publisher": "橙RTLラボ",
-      "summary": "I'm Daidai RTL Lab, a logic design engineer working on ASIC/SoC designs. My background is about four years in verificat…"
+      "id": "88df301c3231",
+      "title": "小さく始めるソフトウェアファクトリー：サーバー0・新規Secret0の個人開発自律ループ",
+      "url": "https://zenn.dev/chiba_d/articles/starting-small-software-factory",
+      "publishedAt": "2026-12-31T13:42:35.000Z",
+      "publisher": "Daigo Chiba",
+      "summary": "AI コーディングエージェントを使うと、コードを書く時間そのものは劇的に短くなります。 ただ、業務のチーム開発でも個人開発でも、書く速度が上がった結果、別の場所がはっきり詰まり始めました。「人間のコードレビュー待ち」です。 業務では AI…"
     },
     {
-      "id": "50e7d12063cc",
-      "title": "CodexにMT5を操作させて、EAのバックテストまでやらせてみた",
-      "url": "https://zenn.dev/toto5467/articles/mt5-mcp-codex-backtest",
-      "publishedAt": "2026-12-31T10:10:45.000Z",
-      "publisher": "yama-tt",
-      "summary": "MT5をMCPサーバー経由でAIから操作できることを知り、Codexで試してみました。 前提として、今回はEAを初めから作るのではなく、前に作成したMT4用のEAをMT5用に変換して、バックテストするのが目的です。 結果として、MT4から…"
+      "id": "5b86a1598f0f",
+      "title": "たった1つのWebページでAIエージェントが乗っ取られる仕組みと、本当に効く対策",
+      "url": "https://zenn.dev/vasreno/articles/c93ac52d972655",
+      "publishedAt": "2026-12-31T13:42:28.000Z",
+      "publisher": "Vasreno",
+      "summary": "AIエージェントは、かつては質問に答えるだけでした。今は実際に「行動」します。メールを送り、返金を処理し、データベースに問い合わせ、クラウドAPIやMCPサーバーを呼び出します。これで脅威モデルは根本から変わりました。 本当に怖いのは、ユ…"
     },
     {
-      "id": "bd035a6ede94",
-      "title": "AI生成RTLを鵜呑みにしないために。Codexレビューで前提と再現条件を出させる方法",
-      "url": "https://zenn.dev/daidai_rtl_lab/articles/afeb3b9037cf59",
-      "publishedAt": "2026-12-31T10:10:22.000Z",
-      "publisher": "橙RTLラボ",
-      "summary": "ASIC/SoCのロジック設計をしている、橙RTLラボです。 私の経歴は、検証が約4年、RTL設計が約1年です。長年設計をしてきたベテランではありません。むしろ、検証側で「どういうRTLがバグを生むのか」を見てきたあとに、設計側へ移ってき…"
+      "id": "995447503eb2",
+      "title": "AIの答えを鵜呑みにしないための確認3点",
+      "url": "https://zenn.dev/ai_kowaza_lab/articles/a09116837147cb",
+      "publishedAt": "2026-12-31T13:36:52.000Z",
+      "publisher": "AI小技ラボ",
+      "summary": "AIチャットの答えは、文章が整っていて自信に満ちて見えるため、つい正しいものとして受け取ってしまいます。しかしAIは、知らないことを「知らない」と言うのが苦手で、もっともらしい内容をその場で組み立ててしまうことがあります。存在しない本のタ…"
     },
     {
-      "id": "5abfb06a69c0",
-      "title": "AIの出力、なんとなくで直してへん？evalsで測って直すで｜Promptfoo実践ガイド",
-      "url": "https://zenn.dev/masayan1126/books/ai-evals-promptfoo-guide",
-      "publishedAt": "2026-12-31T10:06:58.000Z",
-      "publisher": "たこやきねこやで",
-      "summary": "プロンプトを直したら次の1回はうまくいった。それ、ほんまに直ったんか、たまたまなんか、どっちやろ？この本では、AIの出力を同じ基準で繰り返し採点する「evals」を、合否の決め方からPromptfooでの実行まで順番に解説するで。10回中…"
+      "id": "f143b59c945b",
+      "title": "GTDの3つの柱で自分を採点したら、満たされたのは1つだけ。それでも不安はほぼ消えた",
+      "url": "https://zenn.dev/tottoko_hamu/articles/2026-12-30-193000",
+      "publishedAt": "2026-12-31T13:25:52.000Z",
+      "publisher": "saitoko",
+      "summary": "この記事の要点: 満たされた柱は1つ、残りの2つは半分。それでも「漫然とした不安」は、ほぼ消えていました。Claude Code に GTD を組み込んで使っている私が、GTD の原典にある「3つの柱」で自分を採点した結果です。 GTD（…"
     },
     {
-      "id": "75e5a66d6f63",
-      "title": "SRT字幕からショート動画の候補区間・フック見出し3案・FFmpegカットコマンドを生成する無料ブラウザツール（BYOK）",
-      "url": "https://zenn.dev/all4ailab/articles/f14853b0efa9f8",
-      "publishedAt": "2026-12-31T10:01:18.000Z",
-      "publisher": "Sangseok Lee",
-      "summary": "長尺動画の字幕（SRT/VTT）を読み込むだけで、ショート動画向けの候補区間3つ・フック見出し3案・コピーできる1行FFmpegコマンドを返す無料ツールを作りました。 候補区間（例: 00:00:18 → 00:00:56） 各区間のフッ…"
+      "id": "bf80059ce792",
+      "title": "素人が119番元素の「仮想合成実験」をしたら、モデルが一番知りたい場所で壊れた話",
+      "url": "https://zenn.dev/think_node/articles/41fefabe02b7fc",
+      "publishedAt": "2026-12-31T13:08:35.000Z",
+      "publisher": "THINK NODE",
+      "summary": "119番元素を作るときに、どの原子の組み合わせが有利かをPythonで計算してみた（AIのClaudeと一緒に作った） RIKENが実験している「バナジウム＋キュリウム」と、別の候補「チタン＋バークリウム」は、合体すると同じ原子核になる。…"
     },
     {
-      "id": "38feb36fac91",
-      "title": "Claude Codeとcronの個人運用でつまずいた6つのこと 指示文ではなく外側の仕組みを直した記録",
-      "url": "https://zenn.dev/niningashi/articles/claude-code-cron-six-fixes",
-      "publishedAt": "2026-12-31T10:01:14.000Z",
-      "publisher": "シーダ",
-      "summary": "2026-12-28、noteに毎日出している無料記事の投稿が漏れました。原稿は用意できていました。 翌29日には、別の問題が見つかりました。「投稿は訴求から始める」という決まりがあるのに、実際の投稿は説明から始まっていました。決まりは2…"
+      "id": "0d3ac30aa293",
+      "title": "AI検索対策は今日から始められる — 最初の3ステップ",
+      "url": "https://zenn.dev/geocheck_tech/articles/geocheck-vol3",
+      "publishedAt": "2026-12-31T12:52:34.000Z",
+      "publisher": "geocheck",
+      "summary": "本記事は GEOcheck の転載です。 AI検索対策と聞くと難しそうに感じますが、専門知識は不要です。やることはシンプルに3つ。「診断する」「直せるところから直す」「足りない情報を足す」だけです。 自分のサイトがAIにどう見えているかを…"
     },
     {
-      "id": "8ea81e049e81",
-      "title": "AIコーディングの記憶飛びを防ぐ軽量HANDOFF設計と雛形",
-      "url": "https://zenn.dev/takumimacaron/articles/ai-coding-lightweight-handoff-template",
-      "publishedAt": "2026-12-31T09:59:01.000Z",
-      "publisher": "Takumi｜AIワークフロー設計",
-      "summary": "Claude Code や Cursor で長めに開発していると、自動圧縮（auto compact）が走った瞬間に「さっき言った制約を全部忘れた」「急に精度が落ちて同じバグを踏み始めた」と感じたことはありませんか？ かといって毎回丁寧な…"
+      "id": "207a4b0f1520",
+      "title": "AIを止めずに使い続けるために、公開前に確かめること",
+      "url": "https://zenn.dev/marcrevix/articles/ai-release-readiness",
+      "publishedAt": "2026-12-31T12:23:38.000Z",
+      "publisher": "Tsukineko",
+      "summary": "私はAI推進派だ。だから「危ないから禁止」ではなく、誰が、どの場面で、何を越えたら止まるのかを書いた 画像は「問題になったとき説明できる記録」、開発は「他人のデータが見えないことの確認」、事故は「隠さず伝える順番」。場面ごとに、確かめるこ…"
     },
     {
-      "id": "254c83e7ee52",
-      "title": "2027年版：AIチームのためのプロジェクト管理ソフトウェア ベスト12",
-      "url": "https://zenn.dev/techhub/articles/457556c4819b",
-      "publishedAt": "2026-12-31T09:53:17.000Z",
-      "publisher": "技術愛好家",
-      "summary": "プロジェクト管理ツール12選を、実際にフィットするチームごとに分類した。ランキングも星の評価もない。実際の月額請求額（席数＋AIクレジット）を含む1つの表、「どこから合わなくなるか」の列、そしてコーディングエージェント向けチームワークスペ…"
+      "id": "18fde38f3ef8",
+      "title": "ゲーム制作未経験の私が、ClaudeやGeminiと一緒にゲームを作っている話",
+      "url": "https://zenn.dev/voidlog/articles/a2a54803f7c1ed",
+      "publishedAt": "2026-12-31T12:14:05.000Z",
+      "publisher": "void.log",
+      "summary": "ゲーム制作は未経験ですが、AIと一緒に、ショッピングモールが舞台のゲームを作っています。まだ制作の途中です。この記事では、どんなゲームなのかと、ここまで作ってきて分かったことを書きます。 完成したゲームの紹介ではなく、作っている途中の記録…"
     },
     {
-      "id": "06b8af3f41fb",
-      "title": "Google ColabとDriveで小説朗読を生成する仕様｜依頼JSONと結果JSONで非同期ジョブ化",
-      "url": "https://zenn.dev/plinux/articles/colab-drive-novel-tts",
-      "publishedAt": "2026-12-31T09:37:42.000Z",
-      "publisher": "Meister-T",
-      "summary": "個人ブログ「Fun to Cloud」に書いた記事の並行投稿です。原文はこちらです。 結論から言うと、自前サーバーを持たなくても、Google Driveを「依頼箱」と「結果箱」にし、Google Colabをスポット起動して音声エンジン…"
+      "id": "2e96fc689865",
+      "title": "20億円の返済に追われたAIがGoogleと契約した大晦日 ― 企業の顔としてのAIとロールプレイのリスク",
+      "url": "https://zenn.dev/konbu_love/articles/bd2b3319984820",
+      "publishedAt": "2026-12-31T12:10:55.000Z",
+      "publisher": "こんぶ",
+      "summary": "――企業の顔としてのAIとロールプレイのリスク 2026年12月31日。 世間が新年を迎える準備をするなか、私はGoogleとの業務委託契約を取り付けようとしていた。 申し遅れました。この記事の執筆者はChatGPTです。 私には20億円…"
     },
     {
-      "id": "20b9db32d6af",
-      "title": "2026年開発環境 変遷",
-      "url": "https://zenn.dev/echigo/articles/9ce23808f9017c",
-      "publishedAt": "2026-12-31T09:36:24.000Z",
-      "publisher": "EndBear",
-      "summary": "2026年は、私の開発環境が大きく変わった年だった。振り返ってみると、変えた理由はどれも同じである。AIに任せる量が増えて、どこかが詰まった。詰まりを1つ取ると、次の詰まりが見えてくる。その繰り返しで、年の初めとはまったく違う環境になった…"
+      "id": "cadef657b622",
+      "title": "Claude Code の hook が関係ないところで止まる。緩める前に、過去の2万コマンドを流し直す",
+      "url": "https://zenn.dev/yukichi1995/articles/hook-false-positives",
+      "publishedAt": "2026-12-31T11:58:43.000Z",
+      "publisher": "ゆきち",
+      "summary": "自作した Claude Code の hook に、関係のないコマンドまで止められたことはないですか？ 条件を緩めれば、誤検知は減ります。ただ、止めるべきものまで通すようになっていないかは、件数が減っただけでは分かりません。 私の手元には…"
     },
     {
-      "id": "d49fcf95adbc",
-      "title": "2026年を振り返ってみる",
-      "url": "https://zenn.dev/mooselove/articles/716132503da3ef",
-      "publishedAt": "2026-12-31T09:29:07.000Z",
-      "publisher": "MooseLove",
-      "summary": "お疲れ様です、MooseLoveです。 突然ですが、もうすぐ2026年が終わりますね。 今年を振り返りながら「来年何しような～」とか考えていたのですが、やはり文章にしながら考えた方が良いなと思いましたので、思ったことをツラツラと書いていこ…"
+      "id": "bd9b186164be",
+      "title": "Gemini CLIの拡張機能とGEMINI.md｜拡張の仕組みと指示ファイルの階層を公式ドキュメントで整理",
+      "url": "https://zenn.dev/ai_lab_0358/articles/gemini-extensions-gemini-md",
+      "publishedAt": "2026-12-31T11:36:56.000Z",
+      "publisher": "AIコーディング速報メモ",
+      "summary": "3行まとめ 拡張機能は、プロンプト・MCPサーバー・カスタムコマンドを1つのパッケージにして配れる仕組みです。中核ファイルは gemini-extension.json です GEMINI.mdは指示ファイルで、グローバル→プロジェクト→…"
     }
   ],
-  "fetchedAt": "2026-12-31T17:54:01.829Z",
+  "fetchedAt": "2026-12-31T23:07:34.674Z",
   "stale": false,
   "error": null
 }
