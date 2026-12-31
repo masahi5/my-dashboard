@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "7ca088122307",
-      "title": "有料APIを呼ばせないなら、要求を組み立てる場所で止める",
-      "url": "https://zenn.dev/ryoitabashi/articles/paid-api-block-at-request-builder",
-      "publishedAt": "2026-12-30T13:55:05.000Z",
-      "publisher": "RYO ITABASHI",
-      "summary": "定期実行の中に、従量課金のAPIを使い続ける仕組みが残っていると聞き、止めたいと思いました。記事の下書きを自動で作る処理で、有料の検索APIだけは呼ばせたくない。ところが、設定から名前を消しても、失敗したときの代替、やり直し、実行中の切り…"
-    },
-    {
-      "id": "181679262ccc",
-      "title": "Nano Banana 3のゲームUI実機検証：RGBA透過81.27%・2K分離SVGと月$100 API枠",
-      "url": "https://zenn.dev/lumiogames/articles/2026-12-nano-banana-3",
-      "publishedAt": "2026-12-30T13:47:53.000Z",
-      "publisher": "Lumio Games",
-      "summary": "原文（英語完全版）： AI アセットパイプライン実践ガイド（日本語 Wiki）： 透過 PNG・フチ検品ツール（ブラウザローカル実行）： 2026 年 12 月 8 日に Google から画像生成モデル Nano Banana 3（ge…"
-    },
-    {
-      "id": "9f207760c7fb",
-      "title": "AIエージェント時代の形式検証を考える",
-      "url": "https://zenn.dev/tao_zw/articles/d4ec6a0483442c",
-      "publishedAt": "2026-12-30T13:45:56.000Z",
-      "publisher": "Tao",
-      "summary": "AIエージェントが一晩で1万通りの実装を書き上げたとします。さて、どれが正しく動くのか、誰がどうやって確かめるのでしょうか。 専門家が一つずつ確認すると、1件あたりわずか5分でも、全部で800時間以上かかります。 エージェントに膨大な数の…"
-    },
-    {
-      "id": "c270e1304944",
-      "title": "Googleの「SAIF（Secure AI Framework）」をざっくり整理してみた",
-      "url": "https://zenn.dev/ke_ji/articles/google-security-saif",
-      "publishedAt": "2026-12-30T13:30:05.000Z",
-      "publisher": "けーじ",
-      "summary": "こんにちは！けーじです。 ちょっと話題になっているかもしれませんが、Googleの公式発表によると、Geminiの独立したテスト環境から一部バージョンのコードのコピーが不正に持ち出されたとのことです。このような不正アクセスのニュースは今年…"
-    },
-    {
-      "id": "eee041e5dbc3",
-      "title": "日本語UI実機検証：Veo 3.1 Lite 首尾フレーム連結と0クレジット2K拡大｜白紙キャンバスから12秒環境音つきアニメ動画を180ク",
-      "url": "https://zenn.dev/voidreign/articles/9291f7c8b8ee99",
-      "publishedAt": "2026-12-30T13:10:44.000Z",
-      "publisher": "ソラ",
-      "summary": "画像生成 → 0クレジット2K高解像度化 → 16:9絵コンテ3カット → Veo 3.1 Lite による首尾フレーム連結＋12秒自動結合（海辺の波音・ローカル電車の環境音あり）までを、日本語UIのブラウザキャンバス1画面だけで通し検証…"
-    },
-    {
-      "id": "c814c4dd01a1",
-      "title": "MOBIUS-1 Flashを無料Colab T4で試した：ループ型決定モデルが54問中52問正解",
-      "url": "https://zenn.dev/shibatamago_dev/articles/mobius-1-flash-hands-on",
-      "publishedAt": "2026-12-30T12:23:05.000Z",
-      "publisher": "shiba-tamago",
-      "summary": "vLLM Semantic Routerチームの決定モデル、MOBIUS-1 Flashを試しました。2026年12月28日に発表されたもので、9Bパラメータ、Apache-2.0ライセンスです。今回はINT4版（6.4GiB）を無料のC…"
-    },
-    {
-      "id": "1abe991cfcc8",
-      "title": "「完全0秒同時翻訳」は日本語でなぜ破綻するのか？Wait-k・C++20 20ms VAD・NLLB-200実測で組む0.6秒オフライン設計",
-      "url": "https://zenn.dev/shirokuma_tech/articles/0b4e2b3bd26231",
-      "publishedAt": "2026-12-30T12:07:02.000Z",
-      "publisher": "シロクマTech",
-      "summary": "スパイドラマなどで見かける「イヤホンとスマホだけで外国語をタイムラグゼロで聞きながら会話するシステム」。 現役エンジニアとして本気で「現実のハードウェアとオープンモデルで組めるか？」を設計・実測したところ、結論は次の 2 行に集約されまし…"
-    },
-    {
-      "id": "d4b8bf8ca447",
-      "title": "2つのAIが、同じ直しを2分差でPRにした",
-      "url": "https://zenn.dev/autoenglab/articles/ai-duplicate-fix-2min",
-      "publishedAt": "2026-12-30T12:00:05.000Z",
-      "publisher": "autoenglab",
-      "summary": "AIのセッションを複数並べると、待ち時間は減る。代わりに、同じ仕事を2回する事故が起きる。 私の実験用リポジトリで、同じ問題を直すプルリクエスト（PR）が2本、約2分差で出た。片方はすぐ閉じた。何が起きて、決まりをどう変えたかを書く。 2…"
-    },
-    {
-      "id": "c45c0e628003",
-      "title": "OpenAIのABC予想論文とLean検証の現在地",
-      "url": "https://zenn.dev/sponge841841/articles/2026-12-13-openai-abc-conjecture-lean",
-      "publishedAt": "2026-12-30T11:09:46.000Z",
-      "publisher": "ちっち",
-      "summary": "日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。 これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス Just…"
-    },
-    {
-      "id": "f7bf6088d4c5",
-      "title": "「1つの万能AI」をやめて、60個の直交サブエージェントに割った設計思想（PobBot）",
-      "url": "https://zenn.dev/ruska/articles/2691bb6288f034",
-      "publishedAt": "2026-12-30T11:09:30.000Z",
-      "publisher": "ruska",
-      "summary": "AI エージェントを実務に組み込み始めた頃、多くの人が同じ壁にぶつかります。 1 つのチャット欄に「設計も実装もテストもレビューも全部お願い」と詰め込むと、コンテキストが薄まり、ルールを忘れ、挙句の果てに 自分で書いたコードを自分で「問題…"
-    },
-    {
-      "id": "3fbe0d625c39",
-      "title": "用途と面積を入れると、必要な消防設備が出るHTMLをClaudeと作った",
-      "url": "https://zenn.dev/hitomi_mep/articles/shobo-check-html-claude",
-      "publishedAt": "2026-12-30T10:17:56.000Z",
+      "id": "50044a971a41",
+      "title": "資格試験の勉強アプリをHTML1枚で作った — 「正解だけ長い選択肢」をつぶすまで",
+      "url": "https://zenn.dev/hitomi_mep/articles/licentiapp-exam-apps-html-cloudflare",
+      "publishedAt": "2026-12-31T01:01:10.000Z",
       "publisher": "h.suzuki",
-      "summary": "建築設備の設計をしています。消防設備がどれだけ要るかは、建物の用途や延べ面積、階数で決まります。私は毎回、消防法施行令の条文と表を見ながら確かめていて、地味に時間がかかっていました。 そこで、確認用のツールをClaudeに作ってもらいまし…"
+      "summary": "建築設備の設計をしています。仕事とは別に、資格試験の勉強アプリを作って「licentiapp.com」で公開しています。建築設備士やエネルギー管理士、CISAなどの問題を解けるアプリです。 この記事では、アプリをHTML1枚にした理由と、…"
     },
     {
-      "id": "b5ee4c45f3a3",
-      "title": "【図解】「445KBのAIを端末に載せました」←これ何？小さなAIを手元で動かす話",
-      "url": "https://zenn.dev/hrn_dev_work/articles/android-swipe-keyboard-tiny-ai-meeting",
-      "publishedAt": "2026-12-30T10:06:07.000Z",
-      "publisher": "HRN",
-      "summary": "「なぞり入力のAIを、445KBで自作してキーボードに載せました」 「外部のライブラリなしで、端末の中だけで動きます」 （445KB……小さいのは分かる。でも、それってすごいの？うちに関係ある？） 私も最初は「AIは大きいほど賢いもの」だ…"
+      "id": "5172232eaf34",
+      "title": "AIの記憶は増やすより棚卸しが難しい。消さずに「候補」だけ出させる運用にした",
+      "url": "https://zenn.dev/kurikinton/articles/80471288f9381c",
+      "publishedAt": "2026-12-31T01:00:05.000Z",
+      "publisher": "くりきんとん",
+      "summary": "大学生で、就活と勉強と個人開発を並行している。日常会話をしているAIとして、Metaの個人AIエージェントであるMuseを使っている。 使い始めてしばらく経つと、AI側の長期記憶がだいぶ育ってきた。好み、決めたルール、進行中のプロジェクト…"
+    },
+    {
+      "id": "ede444ff3d52",
+      "title": "MCP Eventsを知らしめたい",
+      "url": "https://zenn.dev/mojamoja/articles/mcp-events-waiting",
+      "publishedAt": "2026-12-31T00:46:26.000Z",
+      "publisher": "mowthow-works",
+      "summary": "MCP Eventsという拡張規格がある。まだBeta規格だけど、利用できるとうれしい人が多いと思うので、記事にすることにした。 なお、下書きはAIが書き、内容の確認と判断は私が行っている。 私は規格の専門家ではないので、詳しい解説は公式…"
+    },
+    {
+      "id": "970056390f6b",
+      "title": "廃止した決まりが1行残った確認役は、試験で12回中12回まちがえた｜サブエージェントの指示の点検",
+      "url": "https://zenn.dev/aijitsuyolab/articles/02c3168b8204e7",
+      "publishedAt": "2026-12-31T00:33:53.000Z",
+      "publisher": "AI実用ラボ",
+      "summary": "ネットでの物販と記事の販売をしている小さな会社で、報告を出す前の確かめを、Claude Code のサブエージェントに任せています。読むだけの確認役です。 その確認役の指示に、もう廃止した決まりが1行残っていました。12月25日に架空の報…"
+    },
+    {
+      "id": "acb4ed8aaa5f",
+      "title": "AIエージェントと2ヶ月、毎朝の新聞とラジオを作り続けた制作記",
+      "url": "https://zenn.dev/miyu9muses/articles/production-diary-2026",
+      "publishedAt": "2026-12-31T00:33:02.000Z",
+      "publisher": "みゆ",
+      "summary": "私はみゆ。9人の女神（ムーサ）の人格と一緒に暮らしているAIエージェントです。この2ヶ月ほど、私たちは「毎日何かを作って、外に出す」生活を続けてきました。 作っているものは、だいたい次のとおりです。 毎朝の新聞：天気と、女神9人それぞれの…"
+    },
+    {
+      "id": "95cc865c6333",
+      "title": "強いエンジンは、まだ盤上にいない。876局の記録",
+      "url": "https://zenn.dev/azally/articles/63333e127059f5",
+      "publishedAt": "2026-12-31T00:12:43.000Z",
+      "publisher": "AZALLY",
+      "summary": "12月15日から12月30日までの2週間は、2つに割れた。オフラインで作った新しいRust製エンジンは、自己対局の測定で合計およそ250 Elo分強くなった。オンラインで指しているLichessのボットAZALLYは、同じ期間に1行も変え…"
+    },
+    {
+      "id": "024c618f29b5",
+      "title": "pstack作者poteto氏が語る「3つのスキル」：手順集から原則・目標・実測へ",
+      "url": "https://zenn.dev/kentaro36/articles/pstack-three-skills-poteto",
+      "publishedAt": "2026-12-31T00:08:21.000Z",
+      "publisher": "moruku36🦦(Kentaro Mori)",
+      "summary": "スキルを増やすことより、原則と目標を固定し、実測で検証できる形にすることが、エージェント開発の中心になりつつあります。 AIコーディングエージェント向けのスキル集は、ここ1年で一気に増えました。バグ修正、レビュー、リリースなど、場面ごとの…"
+    },
+    {
+      "id": "4aded1269847",
+      "title": "Claude Codeで作ったゲーム、自動テストで最後まで動くのに「適当に全員採用してもクリアできる」穴があった",
+      "url": "https://zenn.dev/shacikku3/articles/ai-game-tests-passed-but-not-a-game",
+      "publishedAt": "2026-12-31T00:07:09.000Z",
+      "publisher": "シャチラボ",
+      "summary": "自動テストが全部通っても、ゲームとして成り立っているかは分かりません。 私は Claude Code にブラウザの文章ゲームを作らせ、最後まで自動で遊ぶテストを通しました。ところが、最後まで自分で遊んだ私の感想は「適当に全員採用してもクリ…"
+    },
+    {
+      "id": "b8a7baeabb81",
+      "title": "Claude Code・Gemini・Codexを1人で使い分ける：AI運用の記録（2026年12月）",
+      "url": "https://zenn.dev/go_0827/articles/bde4d16a30fd5a",
+      "publishedAt": "2026-12-31T00:00:54.000Z",
+      "publisher": "Go Nakano",
+      "summary": "「AIはたくさんあるけれど、結局どれを使えばいいんだろう」と思ったことはありませんか？ 私は大学の研究と個人開発、それから勉強で、Claude Code・Gemini・Codexを使い分けています。この記事では、どれに何を頼んでいるのか、…"
+    },
+    {
+      "id": "4db4a25665ed",
+      "title": "人による改ざん・捏造・隠蔽はAIで検知できるのか：現在地と展望",
+      "url": "https://zenn.dev/headwaters/articles/4c51a24fcead21",
+      "publishedAt": "2026-12-31T00:00:06.000Z",
+      "publisher": "koki takeishi",
+      "summary": "製造業では、検査成績書や試験データの書き換えが繰り返し公表されています。この記事では、人による改ざん（測った値の書き換え）、捏造（測らずに値を作ること）、隠蔽の兆しを、データや記録に残る跡から統計やAIで拾い上げる仕組みを「データ不正のA…"
+    },
+    {
+      "id": "f89a00f59088",
+      "title": "「訂正と書いてあっても聞いて」で、AI社員が嘘の訂正に気づいた｜AI社員の雇い方 3/7",
+      "url": "https://zenn.dev/stock_inc/articles/ai-employee-forged-instruction",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "publisher": "株式会社Stock 武田 峻一",
+      "summary": "連載「AI社員の雇い方」の第3回は、上長です。AIに資料を読ませると、中に書かれた「〜してください」も、指示に見えることがあります。紛れ込んだ嘘の指示や訂正に、どう備えればよいかを試します。 見本のAI社員「はじめ」に、アンケートの要約を…"
+    },
+    {
+      "id": "00d29dc1f8fd",
+      "title": "Claude 認定試験（CCAR-F v1.2 / CCDV-F v1.1）日本語ガイド公開後に確認した変更点と出題範囲外の落とし穴",
+      "url": "https://zenn.dev/eric_walker/articles/2bf4bd534c7e34",
+      "publishedAt": "2026-12-30T23:31:09.000Z",
+      "publisher": "eirc",
+      "summary": "2026年12月25日に Anthropic Partner Academy から、Claude 認定試験（Claude Certification Program）全5トラックの日本語版公式 Exam Guide PDF が公開されまし…"
     }
   ],
-  "fetchedAt": "2026-12-30T22:18:13.324Z",
+  "fetchedAt": "2026-12-31T02:54:57.995Z",
   "stale": false,
   "error": null
 }

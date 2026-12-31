@@ -6,12 +6,28 @@
   "category": "ai",
   "items": [
     {
+      "id": "4e0acbd9bc28",
+      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+      "url": "https://huggingface.co/papers/2612.43775",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts t…",
+      "score": 24
+    },
+    {
+      "id": "1175a3dd1b8c",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "url": "https://huggingface.co/papers/2612.47191",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object…",
+      "score": 19
+    },
+    {
       "id": "f6477ccc7d4b",
       "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
       "url": "https://huggingface.co/papers/2612.41409",
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, …",
-      "score": 10
+      "score": 12
     },
     {
       "id": "af62f361cf01",
@@ -19,39 +35,7 @@
       "url": "https://huggingface.co/papers/2612.46239",
       "publishedAt": "2026-12-29T00:00:00.000Z",
       "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for…",
-      "score": 9
-    },
-    {
-      "id": "dc2dfbb2cc33",
-      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-      "url": "https://huggingface.co/papers/2612.46990",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produce…",
-      "score": 9
-    },
-    {
-      "id": "b9d8ccc9cba8",
-      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
-      "url": "https://huggingface.co/papers/2612.46632",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view obse…",
-      "score": 8
-    },
-    {
-      "id": "c354cdfc859c",
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "url": "https://huggingface.co/papers/2612.39754",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. …",
-      "score": 5
-    },
-    {
-      "id": "2fa3096c8c20",
-      "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
-      "url": "https://huggingface.co/papers/2612.46915",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefi…",
-      "score": 4
+      "score": 10
     },
     {
       "id": "84186e30a2e1",
@@ -59,7 +43,31 @@
       "url": "https://huggingface.co/papers/2612.45362",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences compl…",
+      "score": 4
+    },
+    {
+      "id": "523584c4753c",
+      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "url": "https://huggingface.co/papers/2612.41775",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "summary": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports…",
       "score": 3
+    },
+    {
+      "id": "21263cf95c10",
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "url": "https://huggingface.co/papers/2612.47118",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewp…",
+      "score": 2
+    },
+    {
+      "id": "1af63782d578",
+      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+      "url": "https://huggingface.co/papers/2612.41708",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "summary": "Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish let…",
+      "score": 2
     },
     {
       "id": "c0adb41d79ac",
@@ -78,11 +86,11 @@
       "score": 2
     },
     {
-      "id": "b230279190b2",
-      "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
-      "url": "https://huggingface.co/papers/2612.43639",
-      "publishedAt": "2026-12-27T00:00:00.000Z",
-      "summary": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directl…",
+      "id": "3b9a77c037f5",
+      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+      "url": "https://huggingface.co/papers/2612.46914",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control…",
       "score": 1
     },
     {
@@ -92,17 +100,9 @@
       "publishedAt": "2026-12-27T00:00:00.000Z",
       "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, lan…",
       "score": 0
-    },
-    {
-      "id": "2e5919d3a568",
-      "title": "Density of positive metric entropy in convex billiards",
-      "url": "https://huggingface.co/papers/2612.45986",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "We prove that every smooth convex planar billiard admits arbitrarily small C^infty perturbations with positive metric e…",
-      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-30T22:18:13.198Z",
+  "fetchedAt": "2026-12-31T02:54:57.885Z",
   "stale": false,
   "error": null
 }
