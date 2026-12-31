@@ -6,12 +6,20 @@
   "category": "ai",
   "items": [
     {
-      "id": "2889c070ec9e",
-      "title": "R-DiT: Recursive Diffusion Transformers",
-      "url": "https://huggingface.co/papers/2612.48479",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the ca…",
-      "score": 15
+      "id": "57d126e4321b",
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "url": "https://huggingface.co/papers/2612.46057",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While e…",
+      "score": 8
+    },
+    {
+      "id": "0a5b0d846c49",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "url": "https://huggingface.co/papers/2612.39124",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain i…",
+      "score": 7
     },
     {
       "id": "0015589c0318",
@@ -22,27 +30,19 @@
       "score": 6
     },
     {
-      "id": "0a5b0d846c49",
-      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
-      "url": "https://huggingface.co/papers/2612.39124",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain i…",
-      "score": 5
+      "id": "6cb4a3ce874d",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "url": "https://huggingface.co/papers/2612.41457",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since…",
+      "score": 4
     },
     {
-      "id": "c0c9e570b7ae",
-      "title": "Paidex: Dense Interaction Caption is All You Need",
-      "url": "https://huggingface.co/papers/2612.44304",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task d…",
-      "score": 5
-    },
-    {
-      "id": "57d126e4321b",
-      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
-      "url": "https://huggingface.co/papers/2612.46057",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While e…",
+      "id": "427f4b8b545a",
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "url": "https://huggingface.co/papers/2611.02440",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While co…",
       "score": 3
     },
     {
@@ -51,6 +51,22 @@
       "url": "https://huggingface.co/papers/2612.47699",
       "publishedAt": "2026-12-30T00:00:00.000Z",
       "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordi…",
+      "score": 3
+    },
+    {
+      "id": "a6d838d7727c",
+      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "url": "https://huggingface.co/papers/2612.46643",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models…",
+      "score": 2
+    },
+    {
+      "id": "a7e0ad959d3b",
+      "title": "Image Generation Is Not Pixel Reconstruction",
+      "url": "https://huggingface.co/papers/2612.49053",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine det…",
       "score": 2
     },
     {
@@ -62,47 +78,31 @@
       "score": 2
     },
     {
-      "id": "427f4b8b545a",
-      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-      "url": "https://huggingface.co/papers/2611.02440",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While co…",
+      "id": "ab2cfbb175e3",
+      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+      "url": "https://huggingface.co/papers/2612.35352",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cum…",
       "score": 1
     },
     {
-      "id": "b63579a18c28",
-      "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
-      "url": "https://huggingface.co/papers/2612.44926",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn…",
-      "score": 1
-    },
-    {
-      "id": "6022ab89a1ad",
-      "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
-      "url": "https://huggingface.co/papers/2612.47778",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluation…",
+      "id": "e42f8146aea3",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "url": "https://huggingface.co/papers/2612.29415",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value s…",
       "score": 0
     },
     {
-      "id": "66896ad0f4d4",
-      "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
-      "url": "https://huggingface.co/papers/2612.45616",
+      "id": "1fbfcf21ff94",
+      "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+      "url": "https://huggingface.co/papers/2612.44631",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed …",
-      "score": 0
-    },
-    {
-      "id": "e0808833ef2b",
-      "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
-      "url": "https://huggingface.co/papers/2612.36549",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capa…",
+      "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign informa…",
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-31T10:09:08.013Z",
+  "fetchedAt": "2026-12-31T17:54:01.740Z",
   "stale": false,
   "error": null
 }

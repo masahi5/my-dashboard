@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "5a003d20f97b",
-      "title": "Claude Code一本で困らないか。乗り換えを数えたら、1万行の手順書のうち専用の記述は64行だった",
-      "url": "https://zenn.dev/dairab001/articles/sdd-harness-08-one-tool",
-      "publishedAt": "2026-12-30T23:00:06.000Z",
-      "publisher": "電撃ＡＩラボ",
-      "summary": "Claude Code と Codex を並べて使う話を目にするようになりました。2 つが同時に型チェックを始めて重いので、順番待ちの道具を作ったという記事が出るくらい、併用は普通の選択肢になっています。 私は併用していません。Claud…"
+      "id": "f90488b815bd",
+      "title": "【図解】「AIが書いたPRです」←これ何？どこを見ればいいかの話",
+      "url": "https://zenn.dev/hrn_dev_work/articles/ai-code-review-viewpoint-meeting",
+      "publishedAt": "2026-12-31T10:14:52.000Z",
+      "publisher": "HRN",
+      "summary": "「AIが書いたPRです、レビューお願いします」 「差分が大きいので、とりあえず生成部分は信頼で」 「AIレビューは通ってます」 （あ、はい。通ってる……何が通ったの？ 誰が責任？） AIが書いたコードでも、レビューの目的は「見た目の正しさ…"
     },
     {
-      "id": "4d9acd2bb04a",
-      "title": "AIにコードを書かせていたら、年末にはゲームパッドでSoftware Factoryを操作していた【2026年振り返り】",
-      "url": "https://zenn.dev/sodeyama/articles/tech-2026-ai-retrospective",
-      "publishedAt": "2026-12-30T22:45:59.000Z",
-      "publisher": "袖山剛@DeploAI",
-      "summary": "株式会社DeploAIで代表取締役CTOをしている袖山剛です。 営業を科学するプロダクトの開発と、お客様の業務にAIを組み込む仕事をしています。 2026年12月のいま、わたしはMacにつないだ市販のゲームパッドでPRをマージしています。…"
+      "id": "7bb94d79617a",
+      "title": "Don't Trust AI-Generated RTL Blindly: Review Before You Generate",
+      "url": "https://zenn.dev/daidai_rtl_lab/articles/7f7aeffaf6dda0",
+      "publishedAt": "2026-12-31T10:12:09.000Z",
+      "publisher": "橙RTLラボ",
+      "summary": "I'm Daidai RTL Lab, a logic design engineer working on ASIC/SoC designs. My background is about four years in verificat…"
     },
     {
-      "id": "7fbe05c3b7ce",
-      "title": "Muse を PC に繋いでみた",
-      "url": "https://zenn.dev/takaki2/articles/d9a90dd3fb1f88",
-      "publishedAt": "2026-12-30T22:08:08.000Z",
-      "publisher": "takaki2",
-      "summary": "Meta の AI エージェント Muse は、クラウドにある自分専用の Linux で動いています。そこから自宅のマシンに SSH で入れれば、外出先からスマホで頼むだけで、自宅のマシンで作業してもらえます。 その方法として、Tails…"
+      "id": "50e7d12063cc",
+      "title": "CodexにMT5を操作させて、EAのバックテストまでやらせてみた",
+      "url": "https://zenn.dev/toto5467/articles/mt5-mcp-codex-backtest",
+      "publishedAt": "2026-12-31T10:10:45.000Z",
+      "publisher": "yama-tt",
+      "summary": "MT5をMCPサーバー経由でAIから操作できることを知り、Codexで試してみました。 前提として、今回はEAを初めから作るのではなく、前に作成したMT4用のEAをMT5用に変換して、バックテストするのが目的です。 結果として、MT4から…"
     },
     {
-      "id": "7b48db31237a",
-      "title": "Claude Codeから見る2026年の振り返り",
-      "url": "https://zenn.dev/oikon/articles/claude-code-2026",
-      "publishedAt": "2026-12-30T22:07:05.000Z",
-      "publisher": "Oikon",
-      "summary": "Oikonです。2026年も年の瀬ということで、去年に引き続き今年も年末のまとめ記事を書こうと思います。 去年の記事は以下のリンクから見ることができますので、よかったらこちらもどうぞ。 2025年は2月にClaude Codeがリリースさ…"
+      "id": "bd035a6ede94",
+      "title": "AI生成RTLを鵜呑みにしないために。Codexレビューで前提と再現条件を出させる方法",
+      "url": "https://zenn.dev/daidai_rtl_lab/articles/afeb3b9037cf59",
+      "publishedAt": "2026-12-31T10:10:22.000Z",
+      "publisher": "橙RTLラボ",
+      "summary": "ASIC/SoCのロジック設計をしている、橙RTLラボです。 私の経歴は、検証が約4年、RTL設計が約1年です。長年設計をしてきたベテランではありません。むしろ、検証側で「どういうRTLがバグを生むのか」を見てきたあとに、設計側へ移ってき…"
     },
     {
-      "id": "77ab6620cc05",
-      "title": "第3話｜AIエージェントがルールの文書を読まずに答えていた：7つのAIに同じ質問をして見つけた",
-      "url": "https://zenn.dev/kyomodokka/articles/fee4df27d07afe",
-      "publishedAt": "2026-12-30T22:01:16.000Z",
-      "publisher": "今日もどっか詰まってる",
-      "summary": "私は、7つのAIに別々の役割を持たせて、開発を手伝ってもらっています。 AIに守ってほしいルールは、1つの文書にまとめてあります。 AIがこの文書を読んでいるかを確かめるために、私は7つのAIに、ルールについて同じ質問をしました。 すると…"
+      "id": "5abfb06a69c0",
+      "title": "AIの出力、なんとなくで直してへん？evalsで測って直すで｜Promptfoo実践ガイド",
+      "url": "https://zenn.dev/masayan1126/books/ai-evals-promptfoo-guide",
+      "publishedAt": "2026-12-31T10:06:58.000Z",
+      "publisher": "たこやきねこやで",
+      "summary": "プロンプトを直したら次の1回はうまくいった。それ、ほんまに直ったんか、たまたまなんか、どっちやろ？この本では、AIの出力を同じ基準で繰り返し採点する「evals」を、合否の決め方からPromptfooでの実行まで順番に解説するで。10回中…"
     },
     {
-      "id": "7e4c3daab087",
-      "title": "/goalの完了条件を、件数とミュータントで比べる",
-      "url": "https://zenn.dev/liatris/articles/20261231-goal-stop-condition",
-      "publishedAt": "2026-12-30T22:00:06.000Z",
-      "publisher": "平野翔斗",
-      "summary": "この記事は、Claude Codeを執筆支援に使った \"週1本書く\" 取り組みの一環で書いています。 目的: 自分のAI活用キャッチアップ。仕組み自体も毎月アップデートしていきます 体制: 題材選定・実装・下書きをClaude Codeで…"
+      "id": "75e5a66d6f63",
+      "title": "SRT字幕からショート動画の候補区間・フック見出し3案・FFmpegカットコマンドを生成する無料ブラウザツール（BYOK）",
+      "url": "https://zenn.dev/all4ailab/articles/f14853b0efa9f8",
+      "publishedAt": "2026-12-31T10:01:18.000Z",
+      "publisher": "Sangseok Lee",
+      "summary": "長尺動画の字幕（SRT/VTT）を読み込むだけで、ショート動画向けの候補区間3つ・フック見出し3案・コピーできる1行FFmpegコマンドを返す無料ツールを作りました。 候補区間（例: 00:00:18 → 00:00:56） 各区間のフッ…"
     },
     {
-      "id": "5921809eb37d",
-      "title": "Claude Code の hook で git push と .env の読み取りを止める設定",
-      "url": "https://zenn.dev/bytekiln/articles/a9ed5f2c65357d",
-      "publishedAt": "2026-12-30T21:20:17.000Z",
-      "publisher": "bytekiln",
-      "summary": "AI エージェントにコードを任せていると、「勝手に push しないで」「.env は読まないで」とルールファイルに書きたくなります。書くのは有効ですが、それはお願いです。機械的に止めるには、権限設定の deny と、ツール実行前に走る …"
+      "id": "38feb36fac91",
+      "title": "Claude Codeとcronの個人運用でつまずいた6つのこと 指示文ではなく外側の仕組みを直した記録",
+      "url": "https://zenn.dev/niningashi/articles/claude-code-cron-six-fixes",
+      "publishedAt": "2026-12-31T10:01:14.000Z",
+      "publisher": "シーダ",
+      "summary": "2026-12-28、noteに毎日出している無料記事の投稿が漏れました。原稿は用意できていました。 翌29日には、別の問題が見つかりました。「投稿は訴求から始める」という決まりがあるのに、実際の投稿は説明から始まっていました。決まりは2…"
     },
     {
-      "id": "e83e34ee4422",
-      "title": "「最初の発表」で止まっていないか ― 公表後に更新された事案から、一次情報を見直す設計を考える",
-      "url": "https://zenn.dev/taichiendoh/articles/incident-notice-update-recheck-habit",
-      "publishedAt": "2026-12-30T21:14:07.000Z",
-      "publisher": "遠藤太一",
-      "summary": "デジタル庁は2026年12月25日、マイナポータルから利用できる電子申請システム（ぴったりサービス）と法人設立等ワンストップサービスで不正アクセスが判明し、個人情報が外部に漏えいした可能性があると公表した。令和8年12月19日にエラー検知…"
+      "id": "8ea81e049e81",
+      "title": "AIコーディングの記憶飛びを防ぐ軽量HANDOFF設計と雛形",
+      "url": "https://zenn.dev/takumimacaron/articles/ai-coding-lightweight-handoff-template",
+      "publishedAt": "2026-12-31T09:59:01.000Z",
+      "publisher": "Takumi｜AIワークフロー設計",
+      "summary": "Claude Code や Cursor で長めに開発していると、自動圧縮（auto compact）が走った瞬間に「さっき言った制約を全部忘れた」「急に精度が落ちて同じバグを踏み始めた」と感じたことはありませんか？ かといって毎回丁寧な…"
     },
     {
-      "id": "9d429c9c553f",
-      "title": "AIの証明を点検するドリル：大学数学の「それらしい誤り」を見抜く12章",
-      "url": "https://zenn.dev/matsuteru/books/ai-proof-check-drill",
-      "publishedAt": "2026-12-30T20:38:08.000Z",
-      "publisher": "tetsu",
-      "summary": "AIの証明案を読んで納得したあと、どの一行で止まるべきだったかを言えますか。 本書は『AIに数学を任せていいのか』の演習編です。像と共通部分、下限、一様連続、導関数、合同式、行列、背理法、コンパクト性、極限と積分の交換を題材に、それらしい…"
+      "id": "254c83e7ee52",
+      "title": "2027年版：AIチームのためのプロジェクト管理ソフトウェア ベスト12",
+      "url": "https://zenn.dev/techhub/articles/457556c4819b",
+      "publishedAt": "2026-12-31T09:53:17.000Z",
+      "publisher": "技術愛好家",
+      "summary": "プロジェクト管理ツール12選を、実際にフィットするチームごとに分類した。ランキングも星の評価もない。実際の月額請求額（席数＋AIクレジット）を含む1つの表、「どこから合わなくなるか」の列、そしてコーディングエージェント向けチームワークスペ…"
     },
     {
-      "id": "99b9d373518e",
-      "title": "服飾の本は、国の大臣に助言できるか：専門分野の語彙を取り除いた試行",
-      "url": "https://zenn.dev/timnish/articles/maxims-2026-12",
-      "publishedAt": "2026-12-30T20:22:09.000Z",
-      "publisher": "timnish",
-      "summary": "服飾で得られた経験は、国政の問題に取り組む大臣に、何か役に立つことを言えるのでしょうか。服飾が教えるのは、完璧なガウンにはふさわしい背景が要る、ということです。もっと一般的に言えば、互いに依存するものは、ともに成功し、ともに失敗します。自…"
+      "id": "06b8af3f41fb",
+      "title": "Google ColabとDriveで小説朗読を生成する仕様｜依頼JSONと結果JSONで非同期ジョブ化",
+      "url": "https://zenn.dev/plinux/articles/colab-drive-novel-tts",
+      "publishedAt": "2026-12-31T09:37:42.000Z",
+      "publisher": "Meister-T",
+      "summary": "個人ブログ「Fun to Cloud」に書いた記事の並行投稿です。原文はこちらです。 結論から言うと、自前サーバーを持たなくても、Google Driveを「依頼箱」と「結果箱」にし、Google Colabをスポット起動して音声エンジン…"
     },
     {
-      "id": "a786bb317920",
-      "title": "ローカルの AI Bot に安全に AWS 権限を渡す：IAM Roles Anywhere × macOS Keychain 実践ガイド",
-      "url": "https://zenn.dev/ebisawa/articles/5d1764830b7927",
-      "publishedAt": "2026-12-30T19:16:49.000Z",
-      "publisher": "Satoshi Ebisawa",
-      "summary": "ローカル環境（普段使いの Mac など）で動作する AI エージェントや AI Bot に、障害調査や構成確認のために AWS 環境を参照させたいケースが増えています。しかし、Bot のために固定の IAM アクセスキーを発行してローカル…"
+      "id": "20b9db32d6af",
+      "title": "2026年開発環境 変遷",
+      "url": "https://zenn.dev/echigo/articles/9ce23808f9017c",
+      "publishedAt": "2026-12-31T09:36:24.000Z",
+      "publisher": "EndBear",
+      "summary": "2026年は、私の開発環境が大きく変わった年だった。振り返ってみると、変えた理由はどれも同じである。AIに任せる量が増えて、どこかが詰まった。詰まりを1つ取ると、次の詰まりが見えてくる。その繰り返しで、年の初めとはまったく違う環境になった…"
     },
     {
-      "id": "bdf5e3a3abd3",
-      "title": "コスト削減のために Terraform destroy で検証環境を削除する：AI と組むときの落とし穴と分担",
-      "url": "https://zenn.dev/harieshokunin/articles/terraform-destroy-staging-teardown",
-      "publishedAt": "2026-12-30T18:14:03.000Z",
-      "publisher": "貼り絵職人",
-      "summary": "使われなくなった stg 環境（ECS / Aurora / CloudFront / Lambda@Edge / Auth0 / S3 など）を terraform destroy で削除しました。コマンドを打つのは人、Claude は…"
+      "id": "d49fcf95adbc",
+      "title": "2026年を振り返ってみる",
+      "url": "https://zenn.dev/mooselove/articles/716132503da3ef",
+      "publishedAt": "2026-12-31T09:29:07.000Z",
+      "publisher": "MooseLove",
+      "summary": "お疲れ様です、MooseLoveです。 突然ですが、もうすぐ2026年が終わりますね。 今年を振り返りながら「来年何しような～」とか考えていたのですが、やはり文章にしながら考えた方が良いなと思いましたので、思ったことをツラツラと書いていこ…"
     }
   ],
-  "fetchedAt": "2026-12-31T10:09:08.185Z",
+  "fetchedAt": "2026-12-31T17:54:01.829Z",
   "stale": false,
   "error": null
 }
