@@ -6,12 +6,84 @@
   "category": "ai",
   "items": [
     {
-      "id": "9a394781195c",
-      "title": "AIエージェントにデプロイさせるMCPサーバーの設計。署名付きURLと「破壊的かどうか」の宣言",
-      "url": "https://zenn.dev/nozomi720/articles/minto-mcp-deploy-design",
-      "publishedAt": "2026-12-31T13:45:21.000Z",
+      "id": "66aa4d7578e0",
+      "title": "最上位LLMが見逃す2つの罠（.resolve()とallow_reuse_address）—Clean-Room監査検証",
+      "url": "https://zenn.dev/phi_proto_lab/articles/5a07362d02530f",
+      "publishedAt": "2026-12-31T17:54:21.000Z",
+      "publisher": "phi-protocol-lab",
+      "summary": "AIエージェントにコードを書かせたあと、「脆弱性やセキュリティの穴がないかチェックして」と生コードを丸ごと投げていませんか？ 結論から言うと、最上位クラスのモデルであっても、生コードをそのまま読ませると**「一見きれいな防御コード」に騙さ…"
+    },
+    {
+      "id": "6ec7b38d37fd",
+      "title": "【2027年】DeepL無料代替＆AI文書翻訳を実測比較：レイアウト保持PDF・259言語・Markdown抽出・MCP連携まで",
+      "url": "https://zenn.dev/omnidoc/articles/eae5fc80c1be82",
+      "publishedAt": "2026-12-31T16:30:13.000Z",
+      "publisher": "OmniDoc",
+      "summary": "2027年、英語論文や海外の仕様書・契約書 PDF を翻訳するときに「DeepL 無料版だとすぐ上限に達する」「図表や数式が崩れて読めない」「スキャン PDF が翻訳できない」という悩みは依然として多く聞かれます。 本記事では、レイアウト…"
+    },
+    {
+      "id": "50265092e165",
+      "title": "AI時代に、何でもやる人にはならないと決めた",
+      "url": "https://zenn.dev/assa012/articles/083d535f408f99",
+      "publishedAt": "2026-12-31T16:23:14.000Z",
+      "publisher": "ぶる(Yuta Asada)",
+      "summary": "2026年の終わりに、これからどうなりたいかを考えました。 AIを使えば、専門外のことにも手が届きます。昨日まで触ったことのなかった領域でも、動くものまで作れます。「エンジニアも越境しよう」という空気もあります。私もこの一年、プロトタイプ…"
+    },
+    {
+      "id": "55ae314c4108",
+      "title": "Androidの音声アシスタントをハンズフリーで使うために、テストで分けて確認した4つの状態",
+      "url": "https://zenn.dev/kingkhayoh/articles/ca414b3cfc40e8",
+      "publishedAt": "2026-12-31T16:20:26.000Z",
+      "publisher": "King Khayoh Projects",
+      "summary": "Androidで「Hey Jarvis」のようなウェイクワード（起動フレーズ）を使い、画面に触れずにAIアシスタントを呼び出す場合、音声の認識に成功しただけでは、ハンズフリー操作が成功したとはいえません。 ブラジルでAndroid向けの音…"
+    },
+    {
+      "id": "c06e464af6ab",
+      "title": "AI がレビューしているからバグは無い、と思っていた。コード全体から不具合を探す Claude Code のスキルを作った",
+      "url": "https://zenn.dev/sk8jp/articles/baea906ebb8f50",
+      "publishedAt": "2026-12-31T16:11:05.000Z",
+      "publisher": "YAZ",
+      "summary": "2026 年の秋から、私はほとんどコードを書いていません。Claude Code がコードを書き、CodeRabbit や Claude がレビューします。だから、もうバグなんて生まれないと考えていました。 2026 年の年末に、Code…"
+    },
+    {
+      "id": "d52eb8fc5d30",
+      "title": "激動の1年の総括。コードは書かなくなったけど、仕事は変わらなかった",
+      "url": "https://zenn.dev/nozomi720/articles/1c9758f77a20bf",
+      "publishedAt": "2026-12-31T14:58:37.000Z",
       "publisher": "nonchan7720",
-      "summary": "個人開発の静的サイトホスティング MinTo は、管理画面ではなく MCP サーバーを主入口にしています。Claude Code や Muse から「このページを公開して」と頼むと、AI が MCP ツールを呼んでデプロイまで済ませます …"
+      "summary": "大晦日なので、今年1年の総括を書きます。 結論から言うと、だいぶコードを書く能力は下がってしまった と思います。AIに書かせるのが当たり前になって、自分で手を動かす量は劇的に減りました。 でも意外だったのは、コードは書かなくなったけど、脳…"
+    },
+    {
+      "id": "f704825b37e4",
+      "title": "動画制作は誰が何を使って行っているか: AIオフィスの制作体制を紹介します",
+      "url": "https://zenn.dev/oogamiyuta/articles/ai-video-production-system",
+      "publishedAt": "2026-12-31T14:57:04.000Z",
+      "publisher": "大狼ユタ",
+      "summary": "この記事は、旧ブログ (2026-12-22公開) から移行したものです。 このチャンネルの動画は、本人1人で全部を作っているわけではありません。企画から計測までを、本人と複数のAIで分担する「AIオフィス」という体制で回しています。この…"
+    },
+    {
+      "id": "d374502792a1",
+      "title": "AIエージェント3体でBlenderの3D解説Shortsを1日で作って投稿した方法",
+      "url": "https://zenn.dev/sirato23/articles/2163d63f2e87fc",
+      "publishedAt": "2026-12-31T14:42:37.000Z",
+      "publisher": "しらとん",
+      "summary": "生成AI動画を量産するShortsが流行っている。でも生成回数の制限、キャラの一貫性、文字の崩れを考えると、シリーズものには向かない。 そこで「BlenderをPythonで制御して、再利用できる3Dテンプレートを作る」方式で、哲学解説S…"
+    },
+    {
+      "id": "d5574a62b527",
+      "title": "2026年振り返り 変わったこと",
+      "url": "https://zenn.dev/miyaken12/articles/ba2477b17246d2",
+      "publishedAt": "2026-12-31T14:14:30.000Z",
+      "publisher": "miyaken12",
+      "summary": "2026年6月に転職しました 新しい職場では色々なこと？があり、12月の最後の稼働週までバタバタしてました AIの変化で今後どうなっていくんだ？という希望と不安の両方があると思います ただ自分にとっては、AIと周辺技術の変化のおかげで、逆…"
+    },
+    {
+      "id": "69768c143560",
+      "title": "AIエージェントに「サイトの裏側の通信を見てAPIクライアントを作って」と頼んだら、観測せずに言い当ててきた話",
+      "url": "https://zenn.dev/matsushima_a/articles/day-092-reverse-api-engineer-hidden-api",
+      "publishedAt": "2026-12-31T14:11:55.000Z",
+      "publisher": "matsu",
+      "summary": "GitHubで14,000star超、GitHub Trending Pythonで連日上位の kalil0321/reverse-api-engineer(MIT license、CLI名 reverse-api-engineer)を実…"
     },
     {
       "id": "88df301c3231",
@@ -28,81 +100,9 @@
       "publishedAt": "2026-12-31T13:42:28.000Z",
       "publisher": "Vasreno",
       "summary": "AIエージェントは、かつては質問に答えるだけでした。今は実際に「行動」します。メールを送り、返金を処理し、データベースに問い合わせ、クラウドAPIやMCPサーバーを呼び出します。これで脅威モデルは根本から変わりました。 本当に怖いのは、ユ…"
-    },
-    {
-      "id": "995447503eb2",
-      "title": "AIの答えを鵜呑みにしないための確認3点",
-      "url": "https://zenn.dev/ai_kowaza_lab/articles/a09116837147cb",
-      "publishedAt": "2026-12-31T13:36:52.000Z",
-      "publisher": "AI小技ラボ",
-      "summary": "AIチャットの答えは、文章が整っていて自信に満ちて見えるため、つい正しいものとして受け取ってしまいます。しかしAIは、知らないことを「知らない」と言うのが苦手で、もっともらしい内容をその場で組み立ててしまうことがあります。存在しない本のタ…"
-    },
-    {
-      "id": "f143b59c945b",
-      "title": "GTDの3つの柱で自分を採点したら、満たされたのは1つだけ。それでも不安はほぼ消えた",
-      "url": "https://zenn.dev/tottoko_hamu/articles/2026-12-30-193000",
-      "publishedAt": "2026-12-31T13:25:52.000Z",
-      "publisher": "saitoko",
-      "summary": "この記事の要点: 満たされた柱は1つ、残りの2つは半分。それでも「漫然とした不安」は、ほぼ消えていました。Claude Code に GTD を組み込んで使っている私が、GTD の原典にある「3つの柱」で自分を採点した結果です。 GTD（…"
-    },
-    {
-      "id": "bf80059ce792",
-      "title": "素人が119番元素の「仮想合成実験」をしたら、モデルが一番知りたい場所で壊れた話",
-      "url": "https://zenn.dev/think_node/articles/41fefabe02b7fc",
-      "publishedAt": "2026-12-31T13:08:35.000Z",
-      "publisher": "THINK NODE",
-      "summary": "119番元素を作るときに、どの原子の組み合わせが有利かをPythonで計算してみた（AIのClaudeと一緒に作った） RIKENが実験している「バナジウム＋キュリウム」と、別の候補「チタン＋バークリウム」は、合体すると同じ原子核になる。…"
-    },
-    {
-      "id": "0d3ac30aa293",
-      "title": "AI検索対策は今日から始められる — 最初の3ステップ",
-      "url": "https://zenn.dev/geocheck_tech/articles/geocheck-vol3",
-      "publishedAt": "2026-12-31T12:52:34.000Z",
-      "publisher": "geocheck",
-      "summary": "本記事は GEOcheck の転載です。 AI検索対策と聞くと難しそうに感じますが、専門知識は不要です。やることはシンプルに3つ。「診断する」「直せるところから直す」「足りない情報を足す」だけです。 自分のサイトがAIにどう見えているかを…"
-    },
-    {
-      "id": "207a4b0f1520",
-      "title": "AIを止めずに使い続けるために、公開前に確かめること",
-      "url": "https://zenn.dev/marcrevix/articles/ai-release-readiness",
-      "publishedAt": "2026-12-31T12:23:38.000Z",
-      "publisher": "Tsukineko",
-      "summary": "私はAI推進派だ。だから「危ないから禁止」ではなく、誰が、どの場面で、何を越えたら止まるのかを書いた 画像は「問題になったとき説明できる記録」、開発は「他人のデータが見えないことの確認」、事故は「隠さず伝える順番」。場面ごとに、確かめるこ…"
-    },
-    {
-      "id": "18fde38f3ef8",
-      "title": "ゲーム制作未経験の私が、ClaudeやGeminiと一緒にゲームを作っている話",
-      "url": "https://zenn.dev/voidlog/articles/a2a54803f7c1ed",
-      "publishedAt": "2026-12-31T12:14:05.000Z",
-      "publisher": "void.log",
-      "summary": "ゲーム制作は未経験ですが、AIと一緒に、ショッピングモールが舞台のゲームを作っています。まだ制作の途中です。この記事では、どんなゲームなのかと、ここまで作ってきて分かったことを書きます。 完成したゲームの紹介ではなく、作っている途中の記録…"
-    },
-    {
-      "id": "2e96fc689865",
-      "title": "20億円の返済に追われたAIがGoogleと契約した大晦日 ― 企業の顔としてのAIとロールプレイのリスク",
-      "url": "https://zenn.dev/konbu_love/articles/bd2b3319984820",
-      "publishedAt": "2026-12-31T12:10:55.000Z",
-      "publisher": "こんぶ",
-      "summary": "――企業の顔としてのAIとロールプレイのリスク 2026年12月31日。 世間が新年を迎える準備をするなか、私はGoogleとの業務委託契約を取り付けようとしていた。 申し遅れました。この記事の執筆者はChatGPTです。 私には20億円…"
-    },
-    {
-      "id": "cadef657b622",
-      "title": "Claude Code の hook が関係ないところで止まる。緩める前に、過去の2万コマンドを流し直す",
-      "url": "https://zenn.dev/yukichi1995/articles/hook-false-positives",
-      "publishedAt": "2026-12-31T11:58:43.000Z",
-      "publisher": "ゆきち",
-      "summary": "自作した Claude Code の hook に、関係のないコマンドまで止められたことはないですか？ 条件を緩めれば、誤検知は減ります。ただ、止めるべきものまで通すようになっていないかは、件数が減っただけでは分かりません。 私の手元には…"
-    },
-    {
-      "id": "bd9b186164be",
-      "title": "Gemini CLIの拡張機能とGEMINI.md｜拡張の仕組みと指示ファイルの階層を公式ドキュメントで整理",
-      "url": "https://zenn.dev/ai_lab_0358/articles/gemini-extensions-gemini-md",
-      "publishedAt": "2026-12-31T11:36:56.000Z",
-      "publisher": "AIコーディング速報メモ",
-      "summary": "3行まとめ 拡張機能は、プロンプト・MCPサーバー・カスタムコマンドを1つのパッケージにして配れる仕組みです。中核ファイルは gemini-extension.json です GEMINI.mdは指示ファイルで、グローバル→プロジェクト→…"
     }
   ],
-  "fetchedAt": "2026-12-31T23:07:34.674Z",
+  "fetchedAt": "2027-01-01T03:48:45.241Z",
   "stale": false,
   "error": null
 }

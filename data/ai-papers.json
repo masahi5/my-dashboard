@@ -6,43 +6,11 @@
   "category": "ai",
   "items": [
     {
-      "id": "0a5b0d846c49",
-      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
-      "url": "https://huggingface.co/papers/2612.39124",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain i…",
-      "score": 8
-    },
-    {
-      "id": "427f4b8b545a",
-      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-      "url": "https://huggingface.co/papers/2611.02440",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While co…",
-      "score": 5
-    },
-    {
-      "id": "6cb4a3ce874d",
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-      "url": "https://huggingface.co/papers/2612.41457",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since…",
-      "score": 4
-    },
-    {
-      "id": "bdf6086a9739",
-      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-      "url": "https://huggingface.co/papers/2612.47699",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordi…",
-      "score": 4
-    },
-    {
-      "id": "14723cfd1e0b",
-      "title": "Weight-Space Programming as Compilation",
-      "url": "https://huggingface.co/papers/2612.46094",
+      "id": "8fb87455d487",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
       "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directl…",
+      "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repo…",
       "score": 4
     },
     {
@@ -54,20 +22,52 @@
       "score": 2
     },
     {
-      "id": "a7e0ad959d3b",
-      "title": "Image Generation Is Not Pixel Reconstruction",
-      "url": "https://huggingface.co/papers/2612.49053",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine det…",
-      "score": 2
+      "id": "934aaeea67d6",
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "url": "https://huggingface.co/papers/2612.43762",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a f…",
+      "score": 1
     },
     {
-      "id": "ab2cfbb175e3",
-      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
-      "url": "https://huggingface.co/papers/2612.35352",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cum…",
+      "id": "e84e0eb683d7",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content acro…",
       "score": 1
+    },
+    {
+      "id": "2a131791a47e",
+      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+      "url": "https://huggingface.co/papers/2612.48191",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing a…",
+      "score": 1
+    },
+    {
+      "id": "f013912a8f20",
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "url": "https://huggingface.co/papers/2612.45789",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; …",
+      "score": 0
+    },
+    {
+      "id": "1ff722fc1287",
+      "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+      "url": "https://huggingface.co/papers/2612.36047",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scal…",
+      "score": 0
+    },
+    {
+      "id": "5c794b932040",
+      "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+      "url": "https://huggingface.co/papers/2612.33914",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Ca…",
+      "score": 0
     },
     {
       "id": "113b846ef103",
@@ -102,7 +102,7 @@
       "score": 0
     }
   ],
-  "fetchedAt": "2026-12-31T23:07:34.555Z",
+  "fetchedAt": "2027-01-01T03:48:45.140Z",
   "stale": false,
   "error": null
 }
