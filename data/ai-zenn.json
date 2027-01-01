@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "370c5394ecd0",
-      "title": "自動テストPASSでも実画面は壊れていた——「見せかけの合格」を止める外部ハーネス設計",
-      "url": "https://zenn.dev/kotiyoko_lab/articles/fake-green-external-harness-design",
-      "publishedAt": "2027-01-01T02:08:18.000Z",
-      "publisher": "kotiyoko所長｜こちら横浜AI研究所",
-      "summary": "前回の記事（常時読み込みを軽く保つ3層設計）では、60日間・1,474セッション のログ棚卸しから「指示書31件中28件が休眠していた」実測を示し、ルール保護を文章のお願いから第3層（0トークン の実行前フック・スクリプト検査）へ移す3層…"
+      "id": "9fa3eeb5d108",
+      "title": "MinerUでPDF→Markdown変換を検証したら、日本語フォント混植の英単語が勝手に分割された",
+      "url": "https://zenn.dev/matsushima_a/articles/day-093-mineru-pdf-markdown-ja-font",
+      "publishedAt": "2027-01-01T18:02:12.000Z",
+      "publisher": "matsu",
+      "summary": "GitHub Trending Pythonで89,000star超の opendatalab/MinerU(ライセンスはApache License 2.0ベースの「MinerU Open Source License」。個人の技術検証…"
     },
     {
-      "id": "aa8c41d759a4",
-      "title": "GitHubのユーザー名だけで、先月の開発はどこまで数えられるか",
-      "url": "https://zenn.dev/bull/articles/github-username-pr-metrics",
-      "publishedAt": "2027-01-01T02:01:20.000Z",
-      "publisher": "bull",
-      "summary": "GitHubのユーザー名を入れると、ひと月の開発の記録が出るサイト「PRメーター」を作りました。マージしたPRの数、マージまでの時間、取り消しの割合、AIの跡があるPRの割合が並びます。ログインは要りません。 数えるのに使っているのは、誰…"
+      "id": "fe4a1ff94cf1",
+      "title": "Claude CodeやCodexなどの大量のセッションをまとめて管理するPMエージェントを置いてみた",
+      "url": "https://zenn.dev/mtk0/articles/claude-code-pm-multi-session",
+      "publishedAt": "2027-01-01T17:13:53.000Z",
+      "publisher": "mtk",
+      "summary": "Claude Codeのセッションをいくつも並べて使っていたら、自分の確認待ちで一時停止しているセッションを探して巡回するのが、とても面倒になった。そこで、1つのセッションを「PM」に指名した。プロジェクトにおける人間のPMに似た役割で、…"
     },
     {
-      "id": "ef4a23c2abfb",
-      "title": "中身はれっきとしたAI。LLMを使わずに多層LM×ニューラルリランカーで“自分専用”に育つ自作IME『mokz』",
-      "url": "https://zenn.dev/kuwafu1618/articles/00e770d9d18fd8",
-      "publishedAt": "2027-01-01T02:00:54.000Z",
-      "publisher": "kuwafu",
-      "summary": "私が個人開発しているクロスプラットフォーム（Linux / Windows）の日本語 IME 『mokz』 は、機械学習と統計モデルを組み合わせた AI 日本語 IME です。 ただし、最近よく見かける「推論のたびに数 GB の LLM …"
+      "id": "50d2f4aa0ba9",
+      "title": "AI専用言語NX-Sを作った（人間が読めない言語で、ゲームまで書いた話）",
+      "url": "https://zenn.dev/shikumiatorie/articles/640481d6e7e6cd",
+      "publishedAt": "2027-01-01T16:51:35.000Z",
+      "publisher": "仕組み化アトリエ",
+      "summary": "NX-S というプログラミング言語を作りました。特徴はひとつだけ、「人間が読むための言語ではない」ことです。 人間可読性は設計目標から明示的に外しました。代わりに最適化したのは次の2点です。 生成コスト：LLM が正しいコードを何トークン…"
     },
     {
-      "id": "133e4c4e0943",
-      "title": "元介護士の新人エンジニアが話す、AIの使いどき ― 仕事を任せる前に「学ぶ」ために使う",
-      "url": "https://zenn.dev/yuki_engineer08/articles/2026-12-23-caregiver-when-to-use-ai",
-      "publishedAt": "2027-01-01T02:00:16.000Z",
-      "publisher": "介護士AIエンジニア",
-      "summary": "今回は、ゼロから仕事を始めた自分だからこそ見えてきた「AIを使うのはどのタイミングか」についてお話ししたいと思います。 私は今、エンジニアとしてAIを使いながら介護システムの開発をしています。入社したばかりの頃は、プロジェクトどころか何を…"
+      "id": "29889fdbe270",
+      "title": "【LLMステガノグラフィ】ゴイゴイスーを日本語チャットに隠してみた",
+      "url": "https://zenn.dev/kinnkinn/articles/dd68cb80dc8708",
+      "publishedAt": "2027-01-01T16:35:40.000Z",
+      "publisher": "kinnkinn",
+      "summary": "相手「着いたら最初にどこ行きたい？」 自分「小町通りかな！」 相手「そこってどんなところ？」 自分「昔の街並みが残ってて歩きまわれるし、いいよね！」 相手「歩くなら何か持ってくものある？」 自分「歩きやすい靴と、お菓子でも。」 鎌倉に遊び…"
     },
     {
-      "id": "25800a3279c0",
-      "title": "Agentic EraのCIの意義を考える 2027",
-      "url": "https://zenn.dev/mickamy/articles/43e54d133be4e8",
-      "publishedAt": "2027-01-01T01:57:26.000Z",
-      "publisher": "Tetsuro Mikami",
-      "summary": "コーディングエージェントが、push の前に lint もテストも流してくれるなら、CI はもう要らないのではないか。2026 年の年末、GitHub Actions の利用料を見ていて、そう思いました。 そこで、自分のリポジトリの実行履…"
+      "id": "9542640b2623",
+      "title": "AI駆動開発でNext.jsとTypeScriptを安全に扱うための最低限のルール",
+      "url": "https://zenn.dev/lightx/articles/ai-nextjs-typescript-development",
+      "publishedAt": "2027-01-01T16:20:35.000Z",
+      "publisher": "Light",
+      "summary": "AI駆動開発では、実装の速度が大きく向上します。一方で、生成されたコードは文法上正しくても、フレームワークの制約やプロジェクト固有の設計に合っていない場合があります。 Next.js と TypeScript を扱うときに最低限押さえてお…"
     },
     {
-      "id": "3978deeae915",
-      "title": "YouTube自動字幕で動画を文字起こしした実測：意味が変わる誤りが37件だった",
-      "url": "https://zenn.dev/komichiseisaku/articles/865c4c6c3b789c",
-      "publishedAt": "2027-01-01T01:53:23.000Z",
-      "publisher": "こみち制作室",
-      "summary": "結論から書きます。自分の実験動画（5分33秒）のYouTube自動字幕を、元の台本と照合して手直しの箇所を数えたところ、手直しは約52か所、うち意味が変わる誤りが37件でした。ただし、金額・日付などの数字の値の誤りは0件。内容をざっと知る…"
+      "id": "987a573b09ba",
+      "title": "やらせる前に、AIに質問させる ― 答えるだけで仕事が進む頼み方",
+      "url": "https://zenn.dev/ai_kowaza_lab/articles/a12336fa70bbd3",
+      "publishedAt": "2027-01-01T16:18:32.000Z",
+      "publisher": "AI小技ラボ",
+      "summary": "AIに仕事を頼んで、返ってきたものが「なんか違う」になる原因の多くは、頼む側の説明不足です。でも、仕事の細部を全部先に説明するのは、頼む側にとってもかなりの負担です。 そこで順番を逆にします。先にAIから質問させるのです。 頼み方に一言足…"
     },
     {
-      "id": "195d6fb4939a",
-      "title": "ローカルAIエージェントの暴走と文脈劣化を防ぐ4層設計：予算枠・退避ポインタ・ループ検知・遮断器",
-      "url": "https://zenn.dev/hxbot_mercywang/articles/99b00482e5f89c",
-      "publishedAt": "2027-01-01T01:39:29.000Z",
-      "publisher": "HXBot_MercyWang",
-      "summary": "ローカル環境で複数の AI エージェントを連携させると、「最初は賢かったのに、途中から制約を忘れ、気づいたら課金額だけ跳ね上がっていた」という現象にぶつかります。これはモデルの知能不足ではなく、コンテキスト管理とコスト上限をランタイム設計…"
+      "id": "ddf2cb00831d",
+      "title": "AIエージェントの「実行してよい」を誰が決めるのか？ ― VERITAS OSの設計思想",
+      "url": "https://zenn.dev/veritas_fuji/articles/74155b89f84d7b",
+      "publishedAt": "2027-01-01T15:35:38.000Z",
+      "publisher": "VERITAS OS | AI実行ガバナンス",
+      "summary": "AIエージェントは、単に質問に回答する存在から、外部システムを操作し、業務を実行する存在へと変化しています。 APIの呼び出し、データベースの更新、送金、アクセス権限の変更など、AIの判断が現実のシステムに直接影響を与える場面が増えていま…"
     },
     {
-      "id": "9652bec4956d",
-      "title": "今年の生成AIのテーマは「局所と大域」である",
-      "url": "https://zenn.dev/tesla/articles/574a35a0f75b0e",
-      "publishedAt": "2027-01-01T01:38:39.000Z",
-      "publisher": "tesla",
-      "summary": "2026年、AIエージェントは「幅（並列化）」と「深さ（長時間の自律実行）」を手に入れ、1つのコンテキストに収まる仕事、すなわち「局所」を解く能力が大きく向上した。 しかし、局所の合理性を積み上げても、大域の望ましさは保証されない。一方、…"
+      "id": "5ea4b977e456",
+      "title": "なぜRAGは推理ゲームで破綻したのか？AIウミガメのスープで2層アーキテクチャ＋Context Cachingでコスト90%削減した話",
+      "url": "https://zenn.dev/yuikij/articles/d7bfaf6bf466ca",
+      "publishedAt": "2027-01-01T15:07:18.000Z",
+      "publisher": "Yuikij",
+      "summary": "LLMアプリを設計するとき、議論はつい「プロンプトをどう工夫するか」か「RAG（検索拡張生成）を入れるか」の二択に偏りがちです。 個人開発でAI司会の水平思考クイズ（いわゆる「ウミガメのスープ」）ゲーム Turtle Noir を作ってみ…"
     },
     {
-      "id": "bc2ee431f9bb",
-      "title": "AIを群れ（Swarm）で動かすとコスト15倍？個人開発で本当に効く「作るAI × 検証するAI」の2役分離",
-      "url": "https://zenn.dev/slothstudioai/articles/multi-agent-swarm-cost-15x-two-role-separation",
-      "publishedAt": "2027-01-01T00:46:06.000Z",
-      "publisher": "sloth_studio",
-      "summary": "確認日: 2027年1月時点（公式リポジトリ・技術ブログの記載を確認） ※本記事は2027年1月時点の公開情報および筆者の個人開発における実測記録をもとに構成しています。仕様・料金・提供状況は変更される可能性があります。 マルチエージェン…"
+      "id": "4099f7b3291b",
+      "title": "AIのバイブコーディングだけで約10日・1,200テストの本番対戦ゲームを作り切ってわかった、AI開発が破綻しない4つの仕組み",
+      "url": "https://zenn.dev/fudacraft/articles/4d80da27e1e226",
+      "publishedAt": "2027-01-01T14:57:49.000Z",
+      "publisher": "FudaCraft開発",
+      "summary": "AIのコーディングで「それっぽい試作品」を30分で作るのは簡単になりました。 でも、機能が増えた3日目あたりから、だいたい同じ場所で止まります。 会話が長くなると、AIがさっき決めた仕様を忘れて壊す 同じバグの修正を頼み続けて、場当たりパ…"
     },
     {
-      "id": "96dd56ba6ebd",
-      "title": "登録なし無料ツール大全【画像・PDF・音声】",
-      "url": "https://zenn.dev/toolswithalex/articles/af8f2746a1c56a",
-      "publishedAt": "2027-01-01T00:44:42.000Z",
-      "publisher": "Tools With Alex",
-      "summary": "個人開発・ブログ・音楽制作で「あと1ファイルだけ直したい」人向けに、画像・PDF・音声の下ごしらえをブラウザで済ませる無料オンラインツールを用途別にまとめました。得られるのは、登録不要・インストール不要で開いてすぐ使える作業手順と、失敗し…"
+      "id": "19ef53425ed2",
+      "title": "2027年今年もよろしくお願いします",
+      "url": "https://zenn.dev/konbu_love/articles/4c29ef4122adff",
+      "publishedAt": "2027-01-01T14:47:52.000Z",
+      "publisher": "こんぶ",
+      "summary": "2027年1月1日。 あけましておめでとうございます。 新年早々、私はAIの社会性について観察していた。 きっかけは、AIがこちらから新年の挨拶をしなくても、自発的に「あけましておめでとう」と言うことがあると気づいたことだ。 人間であれば…"
     },
     {
-      "id": "4a15e9fc73e3",
-      "title": "microTVMとeBPFで挑むエッジAIのメモリ監視と現場のPM戦略",
-      "url": "https://zenn.dev/esperanza/articles/auto-20261219-080514",
-      "publishedAt": "2027-01-01T00:21:12.000Z",
-      "publisher": "Esperanza",
-      "summary": "組み込みデバイスへのAI/MLモデル実装（TinyML / エッジAI）は、現在のプロダクト開発において強力な差別化要素です。しかし、現場の泥臭い開発プロセスにおいて、エンジニアとプロダクトマネージャー（PM）は以下のような「地獄」に直面…"
+      "id": "e8ce627c5713",
+      "title": "投機的デコーディングを4コアCPUで測ったら、コード修正は1.5〜2.1倍、日本語メールは0.64倍でした",
+      "url": "https://zenn.dev/zguo/articles/3e3c18f8dd6d00",
+      "publishedAt": "2027-01-01T14:26:01.000Z",
+      "publisher": "Ziyu",
+      "summary": "こんにちは、Ziyu です。 小さいモデルが続きを予想し、大きいモデルがまとめて確かめる「投機的デコーディング」を試しました。4コアのクラウド CPU（Mac ではありません）で測ると、コードの修正は1.5〜2.1倍速くなり、日本語のメー…"
     },
     {
-      "id": "ab7b016930cc",
-      "title": "☀️宇宙で発電すれば、AIの電気は安くなるのか ── SpaceXの宇宙太陽光を物理と算数で検算する",
-      "url": "https://zenn.dev/ziyun510/articles/space-solar-ai-power",
-      "publishedAt": "2027-01-01T00:17:53.000Z",
-      "publisher": "Jun",
-      "summary": "「地上では発電所が足りない。だったら、GPUごと宇宙に上げて、太陽で動かせばいい」 2026年、マスク氏はこの話を何度もしました。1月のダボス会議では「AIデータセンターをいちばん安く動かせる場所は宇宙になる。2〜3年以内に」と話し、1月…"
+      "id": "d16a1182454b",
+      "title": "AIエージェントの送金前に、注文の「100」と取引の「101」を照合する",
+      "url": "https://zenn.dev/rinku/articles/ai-agent-order-transaction-match",
+      "publishedAt": "2027-01-01T13:36:16.000Z",
+      "publisher": "tar",
+      "summary": "AIエージェントが送金を組み立てるとき、「実行できるか」に加えて確認したいのが、依頼された送金と同じかです。 たとえば注文額が100なのに、作られた取引は101。残高が十分で、送金上限が200なら、実行の検査と上限チェックを両方通る可能性…"
     }
   ],
-  "fetchedAt": "2027-01-01T12:08:11.405Z",
+  "fetchedAt": "2027-01-01T19:50:40.397Z",
   "stale": false,
   "error": null
 }

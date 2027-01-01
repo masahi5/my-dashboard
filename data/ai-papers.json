@@ -11,7 +11,7 @@
       "url": "https://huggingface.co/papers/2612.51192",
       "publishedAt": "2026-12-31T00:00:00.000Z",
       "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physica…",
-      "score": 24
+      "score": 26
     },
     {
       "id": "d9b46f543bd2",
@@ -19,15 +19,7 @@
       "url": "https://huggingface.co/papers/2612.51119",
       "publishedAt": "2026-12-31T00:00:00.000Z",
       "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. …",
-      "score": 18
-    },
-    {
-      "id": "8fb87455d487",
-      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
-      "url": "https://huggingface.co/papers/2612.44359",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repo…",
-      "score": 16
+      "score": 20
     },
     {
       "id": "e8b9a781bdaa",
@@ -35,7 +27,7 @@
       "url": "https://huggingface.co/papers/2612.47935",
       "publishedAt": "2026-12-30T00:00:00.000Z",
       "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, …",
-      "score": 10
+      "score": 13
     },
     {
       "id": "5dd2f5b5d022",
@@ -43,22 +35,22 @@
       "url": "https://huggingface.co/papers/2612.49296",
       "publishedAt": "2026-12-30T00:00:00.000Z",
       "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached hi…",
-      "score": 7
+      "score": 8
     },
     {
-      "id": "e84e0eb683d7",
-      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
-      "url": "https://huggingface.co/papers/2612.48314",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content acro…",
-      "score": 6
+      "id": "0badf593ded4",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "url": "https://huggingface.co/papers/2612.47348",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on p…",
+      "score": 3
     },
     {
-      "id": "934aaeea67d6",
-      "title": "In Search of Lost Consistency in Dataset Distillation",
-      "url": "https://huggingface.co/papers/2612.43762",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a f…",
+      "id": "ade9e3bac0cf",
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "url": "https://huggingface.co/papers/2612.51060",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine lea…",
       "score": 2
     },
     {
@@ -67,23 +59,7 @@
       "url": "https://huggingface.co/papers/2612.47860",
       "publishedAt": "2026-12-30T00:00:00.000Z",
       "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain set…",
-      "score": 1
-    },
-    {
-      "id": "0badf593ded4",
-      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
-      "url": "https://huggingface.co/papers/2612.47348",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on p…",
-      "score": 1
-    },
-    {
-      "id": "c03fb7dfca3a",
-      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
-      "url": "https://huggingface.co/papers/2609.37656",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence support…",
-      "score": 1
+      "score": 2
     },
     {
       "id": "a4173661b278",
@@ -91,18 +67,42 @@
       "url": "https://huggingface.co/papers/2612.50249",
       "publishedAt": "2026-12-31T00:00:00.000Z",
       "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implic…",
-      "score": 0
+      "score": 2
     },
     {
-      "id": "f013912a8f20",
-      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
-      "url": "https://huggingface.co/papers/2612.45789",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; …",
+      "id": "c03fb7dfca3a",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence support…",
+      "score": 2
+    },
+    {
+      "id": "774b168ebb40",
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "url": "https://huggingface.co/papers/2612.49350",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images.…",
+      "score": 1
+    },
+    {
+      "id": "40701199e049",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://huggingface.co/papers/2612.49429",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the …",
+      "score": 1
+    },
+    {
+      "id": "d25dfc20a907",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remai…",
       "score": 0
     }
   ],
-  "fetchedAt": "2027-01-01T12:08:11.312Z",
+  "fetchedAt": "2027-01-01T19:50:40.308Z",
   "stale": false,
   "error": null
 }

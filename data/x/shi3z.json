@@ -2,6 +2,24 @@
   "handle": "shi3z",
   "tweets": [
     {
+      "id": "2138986690136133986",
+      "url": "https://x.com/shi3z/status/2138986690136133986",
+      "text": "エッジで動かすツール利用エージェントは、速くしても「速度」と「平均の成功率」だけ見ていると壊れ方が見えない。Assayerはノートパソコン(M4 Pro)上で、4B推論つきの81.0%を基準に、アクティブ3BのMoEで99.7%、レイテンシ0.21倍まで持っていった。\n\n蒸留した0.8Bなら100%で0.10倍。ただ、ここで出荷判定ゲートが効いてくる。",
+      "publishedAt": "2027-01-01T13:12:22.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2138984463380156424",
+      "url": "https://x.com/math_jin/status/2138984463380156424",
+      "text": "宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦\n2027.01.01\n望月新一の心の一票（ブログ）\n#IUTABC\nplaza.rakuten.co.jp/shinichi…",
+      "publishedAt": "2027-01-01T13:03:31.000Z",
+      "authorHandle": "math_jin",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
       "id": "2138956495677280353",
       "url": "https://x.com/shi3z/status/2138956495677280353",
       "text": "会話履歴の長期記憶をローカルの小さいモデルでやると、Mem0やHippoRAG 2のような凝った記憶システムが、ただの生ターン検索に負けることが多い。50通りの比較のうち39通りで負けていて、1.7B〜4Bでは15通り中13通り。\n\nEasyMemは記憶の作り方をほとんど決定論的なモジュールに寄せて、Qwen3-4BでLoCoMo 81.3%、評価した外部の8Bベースラインを全部上回っている。",
@@ -33,15 +51,6 @@
       "url": "https://x.com/shi3z/status/2138909084216914370",
       "text": "バルトルディなので、×",
       "publishedAt": "2027-01-01T08:03:59.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2138897042378514897",
-      "url": "https://x.com/shi3z/status/2138897042378514897",
-      "text": "全部あり得ないしヒルトンはブランド既存されてるから損害賠償ものでは",
-      "publishedAt": "2027-01-01T07:16:08.000Z",
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
@@ -81,18 +90,9 @@
       "authorHandle": "shi3z",
       "likeCount": 0,
       "repost": false
-    },
-    {
-      "id": "2138775320950136950",
-      "url": "https://x.com/shi3z/status/2138775320950136950",
-      "text": "小さいモデルの答えが怪しいかどうかは、正解ラベルがなくても、別のモデルと答えが食い違うかどうかでかなり当てられるらしい。Qwen3-32Bとgpt-oss-120bに同じ質問を投げて割れた20%では、Qwen側の誤答が85%。一致した80%では7%だった。この食い違いだけで学習したルーターが、ラベルで学習したものと精度の上積みで0.1ポイント差に収まっている。",
-      "publishedAt": "2026-12-31T23:12:27.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
     }
   ],
-  "fetchedAt": "2027-01-01T12:08:44.556Z",
+  "fetchedAt": "2027-01-01T19:51:05.796Z",
   "stale": false,
   "error": null
 }
