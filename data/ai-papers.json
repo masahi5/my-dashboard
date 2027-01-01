@@ -6,28 +6,44 @@
   "category": "ai",
   "items": [
     {
+      "id": "af780ced1d41",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physica…",
+      "score": 24
+    },
+    {
+      "id": "d9b46f543bd2",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. …",
+      "score": 18
+    },
+    {
       "id": "8fb87455d487",
       "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
       "url": "https://huggingface.co/papers/2612.44359",
       "publishedAt": "2026-12-29T00:00:00.000Z",
       "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repo…",
-      "score": 4
+      "score": 16
     },
     {
-      "id": "a6d838d7727c",
-      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
-      "url": "https://huggingface.co/papers/2612.46643",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models…",
-      "score": 2
+      "id": "e8b9a781bdaa",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, …",
+      "score": 10
     },
     {
-      "id": "934aaeea67d6",
-      "title": "In Search of Lost Consistency in Dataset Distillation",
-      "url": "https://huggingface.co/papers/2612.43762",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a f…",
-      "score": 1
+      "id": "5dd2f5b5d022",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached hi…",
+      "score": 7
     },
     {
       "id": "e84e0eb683d7",
@@ -35,15 +51,47 @@
       "url": "https://huggingface.co/papers/2612.48314",
       "publishedAt": "2026-12-30T00:00:00.000Z",
       "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content acro…",
+      "score": 6
+    },
+    {
+      "id": "934aaeea67d6",
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "url": "https://huggingface.co/papers/2612.43762",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a f…",
+      "score": 2
+    },
+    {
+      "id": "4c44641a4015",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "url": "https://huggingface.co/papers/2612.47860",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain set…",
       "score": 1
     },
     {
-      "id": "2a131791a47e",
-      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-      "url": "https://huggingface.co/papers/2612.48191",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing a…",
+      "id": "0badf593ded4",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "url": "https://huggingface.co/papers/2612.47348",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on p…",
       "score": 1
+    },
+    {
+      "id": "c03fb7dfca3a",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence support…",
+      "score": 1
+    },
+    {
+      "id": "a4173661b278",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "url": "https://huggingface.co/papers/2612.50249",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implic…",
+      "score": 0
     },
     {
       "id": "f013912a8f20",
@@ -52,57 +100,9 @@
       "publishedAt": "2026-12-29T00:00:00.000Z",
       "summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; …",
       "score": 0
-    },
-    {
-      "id": "1ff722fc1287",
-      "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
-      "url": "https://huggingface.co/papers/2612.36047",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scal…",
-      "score": 0
-    },
-    {
-      "id": "5c794b932040",
-      "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
-      "url": "https://huggingface.co/papers/2612.33914",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Ca…",
-      "score": 0
-    },
-    {
-      "id": "113b846ef103",
-      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-      "url": "https://huggingface.co/papers/2612.47693",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vi…",
-      "score": 0
-    },
-    {
-      "id": "346c1e439a15",
-      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "url": "https://huggingface.co/papers/2612.49042",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Ofte…",
-      "score": 0
-    },
-    {
-      "id": "e42f8146aea3",
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "url": "https://huggingface.co/papers/2612.29415",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value s…",
-      "score": 0
-    },
-    {
-      "id": "1fbfcf21ff94",
-      "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
-      "url": "https://huggingface.co/papers/2612.44631",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign informa…",
-      "score": 0
     }
   ],
-  "fetchedAt": "2027-01-01T03:48:45.140Z",
+  "fetchedAt": "2027-01-01T12:08:11.312Z",
   "stale": false,
   "error": null
 }
