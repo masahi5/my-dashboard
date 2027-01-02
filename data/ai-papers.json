@@ -6,12 +6,20 @@
   "category": "ai",
   "items": [
     {
-      "id": "af780ced1d41",
-      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-      "url": "https://huggingface.co/papers/2612.51192",
+      "id": "a71105b2330d",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited t…",
+      "score": 27
+    },
+    {
+      "id": "f518f107dfd1",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "url": "https://huggingface.co/papers/2612.49973",
       "publishedAt": "2026-12-31T00:00:00.000Z",
-      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physica…",
-      "score": 26
+      "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decision…",
+      "score": 21
     },
     {
       "id": "d9b46f543bd2",
@@ -22,27 +30,11 @@
       "score": 20
     },
     {
-      "id": "e8b9a781bdaa",
-      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
-      "url": "https://huggingface.co/papers/2612.47935",
+      "id": "4c44641a4015",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "url": "https://huggingface.co/papers/2612.47860",
       "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, …",
-      "score": 13
-    },
-    {
-      "id": "5dd2f5b5d022",
-      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
-      "url": "https://huggingface.co/papers/2612.49296",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached hi…",
-      "score": 8
-    },
-    {
-      "id": "0badf593ded4",
-      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
-      "url": "https://huggingface.co/papers/2612.47348",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on p…",
+      "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain set…",
       "score": 3
     },
     {
@@ -54,11 +46,11 @@
       "score": 2
     },
     {
-      "id": "4c44641a4015",
-      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
-      "url": "https://huggingface.co/papers/2612.47860",
+      "id": "40701199e049",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://huggingface.co/papers/2612.49429",
       "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain set…",
+      "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the …",
       "score": 2
     },
     {
@@ -70,12 +62,20 @@
       "score": 2
     },
     {
-      "id": "c03fb7dfca3a",
-      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
-      "url": "https://huggingface.co/papers/2609.37656",
+      "id": "9aa9ff8f65a7",
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "url": "https://huggingface.co/papers/2612.49288",
       "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence support…",
-      "score": 2
+      "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them…",
+      "score": 1
+    },
+    {
+      "id": "d25dfc20a907",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remai…",
+      "score": 1
     },
     {
       "id": "774b168ebb40",
@@ -86,23 +86,23 @@
       "score": 1
     },
     {
-      "id": "40701199e049",
-      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-      "url": "https://huggingface.co/papers/2612.49429",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the …",
-      "score": 1
+      "id": "1d67017dfcbc",
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "url": "https://huggingface.co/papers/2612.41929",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critica…",
+      "score": 0
     },
     {
-      "id": "d25dfc20a907",
-      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
-      "url": "https://huggingface.co/papers/2612.48539",
+      "id": "c53150364c4c",
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "url": "https://huggingface.co/papers/2612.48018",
       "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remai…",
+      "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The mo…",
       "score": 0
     }
   ],
-  "fetchedAt": "2027-01-01T19:50:40.308Z",
+  "fetchedAt": "2027-01-02T01:03:46.168Z",
   "stale": false,
   "error": null
 }

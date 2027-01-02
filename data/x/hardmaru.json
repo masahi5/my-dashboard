@@ -2,13 +2,22 @@
   "handle": "hardmaru",
   "tweets": [
     {
-      "id": "2138663264301240448",
-      "url": "https://x.com/Ms_amour19/status/2138663264301240448",
-      "text": "私も末吉だった。2027年もSakana AIを宜しくお願いいたします🙏",
-      "publishedAt": "2026-12-31T15:47:11.000Z",
-      "authorHandle": "Ms_amour19",
+      "id": "2138991708218229142",
+      "url": "https://x.com/SakanaAILabs/status/2138991708218229142",
+      "text": "",
+      "publishedAt": "2027-01-01T13:32:18.000Z",
+      "authorHandle": "SakanaAILabs",
       "likeCount": 0,
       "repost": true
+    },
+    {
+      "id": "2138898663246344547",
+      "url": "https://x.com/hardmaru/status/2138898663246344547",
+      "text": "New Year in Tokyo feels crisp and fresh🗼",
+      "publishedAt": "2027-01-01T07:22:34.000Z",
+      "authorHandle": "hardmaru",
+      "likeCount": 0,
+      "repost": false
     },
     {
       "id": "2138652381214892270",
@@ -18,15 +27,6 @@
       "authorHandle": "hardmaru",
       "likeCount": 0,
       "repost": false
-    },
-    {
-      "id": "2138651648063140322",
-      "url": "https://x.com/SakanaAILabs/status/2138651648063140322",
-      "text": "あけましておめでとうございます🎍\n\nSakana AIアプリで1月3日まで、魚たちが今年の運勢を占う「おみくじ」を引けます。さっそく引いてみたら、末吉でした。\n\n皆さんの運勢と「今年の一匹」も、ぜひ教えてください。 sakana.go.link/ksU7I 🐟",
-      "publishedAt": "2026-12-31T15:01:01.000Z",
-      "authorHandle": "SakanaAILabs",
-      "likeCount": 0,
-      "repost": true
     },
     {
       "id": "2138163121869181067",
@@ -74,15 +74,6 @@
       "repost": false
     },
     {
-      "id": "2136030548590207327",
-      "url": "https://x.com/hardmaru/status/2136030548590207327",
-      "text": "It is a difficult challenge for text-to-speech models to pronounce all of Japan’s “Fish Kanji” accurately.\n\nWe made a blog post about addressing such challenges:\n\npub.sakana.ai/j-tts/?lang=en 🎏",
-      "publishedAt": "2026-12-24T09:25:42.000Z",
-      "authorHandle": "hardmaru",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
       "id": "2135371233621622878",
       "url": "https://x.com/hardmaru/status/2135371233621622878",
       "text": "Latest update of our Sakana AI App has “Neural Slime Volleyball” game inside\n\nsakana.ai/sakana-ai-app/ ⭐️",
@@ -90,9 +81,18 @@
       "authorHandle": "hardmaru",
       "likeCount": 0,
       "repost": false
+    },
+    {
+      "id": "2132653434994331760",
+      "url": "https://x.com/SakanaAILabs/status/2132653434994331760",
+      "text": "Sakana CodeとFugu Max v2を公開しました 🐡\n\nオープンソース（Apache 2.0）のコーディングエージェント「Sakana Code」と、圧倒的なコスト効率の最新オーケストレーションモデル「Fugu Max v2」を提供開始します。\n\nSakana Code：sakana.ai/code/\nSakana Fugu：sakana.ai/fugu/\n\n■ Sakana Code（macOSデスクトップアプリ／macOS・Linux向けCLI）\n・プロンプトからコードやファイルを分析して差分を提案し、承認のもとコマンドを実行\n・コーディングだけでなく、資料やスプレッドシート、個別選択したGoogle Driveファイル（ドライブ全体への権限付与は不要）から出典付きレポートやグラフも作成可能\n・コアエンジンとCLIをGitHub（Apache 2.0）で公開。システムプロンプトの確認・書き換えや、プラグイン／WebAssemblyミドルウェアによる拡張に対応\n\n■ Fugu Max v2（デフォルト搭載・APIでも提供）\n・多様なオープン／クローズド／独自モデルを束ねて最適なモデルへ割り振り、障害時には応答途中でも別モデルへ自動切り替え\n・Terminal-Bench 4.0、DeepSWE、SWE-Atlas-QnAなどでGPT-6.2 Astra、Gemini 4 Neon、Claude Fable 5.2を上回るスコアを、最大1桁低いコストで達成\n\nハーネスでの実行シグナルでモデルを鍛え、進化したモデルでハーネス自体を改良していく「モデルとハーネスの共進化」に向けた第一歩です。\n\n2027年1月31日までの期間限定で、10ドル分のクレジットを無償で提供いたします（予定数に達し次第終了。詳細はクレジット補足規約をご覧ください）。ぜひお試しください！\n\n詳細ブログ： sakana.ai/sakana-code-releas…\nクレジット補足規約： console.sakana.ai/terms-of-s… 🐟",
+      "publishedAt": "2026-12-15T01:46:16.000Z",
+      "authorHandle": "SakanaAILabs",
+      "likeCount": 0,
+      "repost": true
     }
   ],
-  "fetchedAt": "2027-01-01T03:49:56.505Z",
-  "stale": true,
-  "error": "Nitter から取得できませんでした（https://nitter.jaydenha.uk: HTTP 429 Too Many Requests / https://twiiit.com: HTTP 403 Forbidden / https://nitter.tiekoetter.com: HTTP 403 Forbidden）"
+  "fetchedAt": "2027-01-02T01:07:29.164Z",
+  "stale": false,
+  "error": null
 }
