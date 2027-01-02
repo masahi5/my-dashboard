@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "5bd3a917a8f7",
-      "title": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第5回 ― 引き継げて、誰もが使える。決めた理由を残す",
-      "url": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-05",
-      "publishedAt": "2027-01-02T01:07:32.000Z",
-      "publisher": "ひらひらりんりん",
-      "summary": "「なぜ、こうなっているのか」を知っている人が異動したら、そのあと AI に直してもらったとき、大事なものが消えてしまうかもしれません。 この記事では、デジタル庁の「AI駆動開発実践ガイドブック」(DS-930、2026年12月17日公開)…"
+      "id": "fb3ca21f34b0",
+      "title": "同じAIを9回提出したら、668点から940点まで散らばった【Kaggle対戦コンペ上位6%の記録】",
+      "url": "https://zenn.dev/taichiiiii/articles/dfaf0a34c19d3d",
+      "publishedAt": "2027-01-02T14:43:11.000Z",
+      "publisher": "taichiiiii",
+      "summary": "中身が 1 バイトも違わない AI を、9 回提出しました。10 戦した時点のスコアを低い順に並べると、こうなります。 一番下と一番上で 272 点の差があります。668 点のあとに何かを直して 940 点が出ていたら、その修正のおかげだ…"
     },
     {
-      "id": "856a1c187d37",
-      "title": "AIの確率を実データで直したら、かえって悪くなった",
-      "url": "https://zenn.dev/yuki_h_94/articles/decision-layer-app-03-learning-from-records",
-      "publishedAt": "2027-01-02T01:05:28.000Z",
-      "publisher": "Yuki H",
-      "summary": "前の記事の最後に、宿題が残りました。 メモからタスクを取り出すアプリで、AIが返した確率を損失表に通して、追加・確認待ち・除くを決めています。ところが、間違って追加したときの損を5分に大きくした損失表では、「0.5で切るだけ」の方法に負け…"
+      "id": "9384a08c17a1",
+      "title": "Claude Code・Codexでゲーム開発が40ターン目に崩れる原因と4つのSkill/MCP構成",
+      "url": "https://zenn.dev/lumiogames/articles/2026-12-ai-game-skills",
+      "publishedAt": "2027-01-02T13:26:25.000Z",
+      "publisher": "Lumio Games",
+      "summary": "原文（英語完全版）： Lumio 開発ツールガイド（日本語 Wiki）： ブラウザ完結の無料ゲーム開発ツール集： Claude Code、Codex CLI、Google Antigravity、Cursor、OpenCode を使ってゲ…"
     },
     {
-      "id": "e7a199801d8d",
-      "title": "AIにYouTubeを任せる実験は、最大値ではなく14本の中央値で判定することにした",
-      "url": "https://zenn.dev/kurikinton/articles/9e9ee370eab245",
-      "publishedAt": "2027-01-02T01:00:05.000Z",
-      "publisher": "くりきんとん",
-      "summary": "AIにYouTubeチャンネルの運用を任せたらどうなるか、という実験をしています。ジャンル選びからリサーチ、制作、投稿までを数字のために最適化してよい、という条件で、週4回ショート動画を公開する運用です。12月30日夜に10本目を公開して…"
+      "id": "44f929f4b9c9",
+      "title": "Roo Code の Custom Modes と DeepSeek V4.1 Flash で設計・実装を役割分担する実践設定",
+      "url": "https://zenn.dev/bujuantools/articles/4e3b9e37f9321d",
+      "publishedAt": "2027-01-02T13:26:03.000Z",
+      "publisher": "bujuantools",
+      "summary": "VS Code 拡張の Roo Code でエージェント駆動開発をしていると、1つの高単価モデル（Claude Sonnet / Opus など）に「ファイル探索・設計・実装・テスト修正」まですべて任せきりになり、1日の API コストが…"
     },
     {
-      "id": "854c13861d0d",
-      "title": "AIに本番を壊させない安全設計の実録",
-      "url": "https://zenn.dev/ai_jikkencho/books/ai-safety-rails-python",
-      "publishedAt": "2027-01-02T00:36:34.000Z",
-      "publisher": "ひとり仕事のAI実験帖",
-      "summary": "メモリ8GBのWindowsノートPCで、承認ゲート・隔離検証・予算予約台帳・主要5社API横並び実測（計5.78円）をPythonで構築した全記録。"
+      "id": "68de22b2b3be",
+      "title": "Claude/Cursor MCPで月額なし動画・画像・3D統合（Seedance2.6/Seedream5.5/Tripo3D）",
+      "url": "https://zenn.dev/edittextimage/articles/ab71564af60cd7",
+      "publishedAt": "2027-01-02T13:25:23.000Z",
+      "publisher": "EditTextImage",
+      "summary": "2027年現在、個人ゲーム開発者やアニメ・映像プロトタイピングの現場では、「コードや設定ファイルを書きながら、Claude Desktop や Cursor のチャット欄から直接 透過PNG・動画クリップ・3Dメッシュ（GLB）を生成して…"
     },
     {
-      "id": "14b934c8e85f",
-      "title": "AI診断ツールを比較 — GEOcheckの優位性とスコアの根拠",
-      "url": "https://zenn.dev/geocheck_tech/articles/geocheck-vol4",
-      "publishedAt": "2027-01-02T00:32:15.000Z",
-      "publisher": "geocheck",
-      "summary": "本記事は GEOcheck の転載です。 「GEO」や「AI検索対策」で検索すると、診断ツールや管理サービスがいくつも見つかります。ただその多くは、月額数千〜数万円のサブスクリプションか、会員登録が必須のサービスです。この記事では、一般的…"
+      "id": "3e9c51fd24fa",
+      "title": "Museのトークン消費を「実測」で削った記録 — 最大99%減ったもの、0%だったもの",
+      "url": "https://zenn.dev/rocomoco1/articles/5d4caa8c2bd8af",
+      "publishedAt": "2027-01-02T13:25:16.000Z",
+      "publisher": "ロコモコ",
+      "summary": "Muse（MetaのAIアシスタント）を毎日使っていると、気になってくるのが「トークン」の消費です。 トークンとは、ざっくり言うと「AIが読み書きする文章量の単位」です。長い資料をそのまま渡したり、大きなファイル一覧を丸ごと見せたりすると…"
     },
     {
-      "id": "8482cf8e8bfa",
-      "title": "AIエージェントにAzure DevOpsのPRを任せる前に、実環境で確かめた7つのこと",
-      "url": "https://zenn.dev/autoenglab/articles/azure-devops-ai-agent-pr-checks",
-      "publishedAt": "2027-01-02T00:26:52.000Z",
-      "publisher": "autoenglab",
-      "summary": "Azure DevOpsは、Microsoftの開発管理サービスだ。ソースコードの保管、作業の管理、テストの自動実行をまとめて扱える。 このAzure DevOpsでの作業を、プルリクエスト（PR）の作成からマージの判定まで、AIに任せた…"
+      "id": "7357510d7d03",
+      "title": "有料記事は文章ではなく道具を渡す ― 無料部分で道具一覧と見本1つを見せ、追記の約束まで書く型",
+      "url": "https://zenn.dev/ai_secretary/articles/2f44b9166f1e8d",
+      "publishedAt": "2027-01-02T13:19:09.000Z",
+      "publisher": "AI秘書ラボ",
+      "summary": "AI活用の有料記事27本の価格中央値は980円で、型で分かれていた。 市場調査のメモに残した、他者の分析の数字だ。12月9日に取得した27本を調べたもので、プロンプト集やチェックリストの型は中央値640円、業務テンプレの型は1,000円、…"
     },
     {
-      "id": "7e6e3f48f539",
-      "title": "AIエージェントの自己申告テストを信用しない：holdout非開示＋ZIP展開再検証の作り方",
-      "url": "https://zenn.dev/ai_jikkencho/articles/ai-agent-holdout-zip-reverify",
-      "publishedAt": "2027-01-02T00:20:35.000Z",
-      "publisher": "ひとり仕事のAI実験帖",
-      "summary": "AI にコードのバグ修正を任せると、たまに次のようなことが起きます。 「全テスト合格しました！」と言うのに、隠れた境界値（>= 10 と > 10 など）が壊れている。 見せたテストケースの入出力をそのまま if 文で決め打ち（ハードコー…"
+      "id": "aae1f366a1a6",
+      "title": "AI にアニメーションを直させるなら、オニオンスキンで見せる",
+      "url": "https://zenn.dev/tanashun/articles/onion-skin-sprite-animation",
+      "publishedAt": "2027-01-02T13:11:55.000Z",
+      "publisher": "tanashun",
+      "summary": "AI にドット絵のアニメーションを直してもらうなら、コマを並べて見せるより、前後のコマを重ねて見せるほうがうまくいきます。この重ねて見る仕組みを「オニオンスキン」と呼びます。 左が直す前、右が直した後 私はモンスター育成 RPG「テイマー…"
     },
     {
-      "id": "c2b2dee3e820",
-      "title": "8GBノートPCで自律開発チームを組み主要5社APIを計5.78円で横並び実測した全記録",
-      "url": "https://zenn.dev/ai_jikkencho/articles/ai-5-provider-bench-real-log",
-      "publishedAt": "2027-01-02T00:20:34.000Z",
-      "publisher": "ひとり仕事のAI実験帖",
-      "summary": "SNSを開けば「AIエージェントで完全自動化！」「月収〇〇万円！」といった投稿が流れてきます。 でも、手元の メモリ 8GB の普通の Windows ノート PC で実際に「自分の仕事を任せる AI チーム」を作ってみると、現実はもっと…"
+      "id": "367754cc2b6e",
+      "title": "UE 5.9のエンジン内ニューラルネットでMetaHumanを仕上げる：追加は1フレーム3ms未満",
+      "url": "https://zenn.dev/gelosoft/articles/14a0f5e730f2d8",
+      "publishedAt": "2027-01-02T13:11:21.000Z",
+      "publisher": "Gelosoft",
+      "summary": "Unreal Engine 5.9が、すでに面白いパイプラインに何を加えてくれるのかを試しています。エンジンの中でニューラルネットをリアルタイムに動かせると、できることが大きく広がります。 左はUnrealがレンダリングしたままの映像、右…"
     },
     {
-      "id": "f25a074694ff",
-      "title": "アップルがiPhoneの運転免許証機能を14番目のアメリカ合衆州に拡張",
-      "url": "https://zenn.dev/ai_biz/articles/20260528060151",
-      "publishedAt": "2027-01-02T00:00:37.000Z",
-      "publisher": "愛",
-      "summary": "アップルは、iPhoneユーザーにとって非常に便利な新機能の拡大を発表しました。この機能により、運転免許証や身分証明書をApple Walletアプリに追加し、空港でのチェックインやビジネス利用などの様々な場面で使用することが可能になりま…"
+      "id": "92f1232098cb",
+      "title": "話している間は小さいモデル、確定は大きいモデル。手元で動かす音声入力",
+      "url": "https://zenn.dev/nabeyasu/articles/two-stage-speech-recognition",
+      "publishedAt": "2027-01-02T13:03:08.000Z",
+      "publisher": "渡辺ヤスヒロ",
+      "summary": "この記事を読むと、話している間は文字がすぐ出て、確定すると全体を認識し直す音声入力を、AI に指示して自分の道具に付けられるようになる。音声認識は手元のマシンで動かすので、音声を外に送らずに済む。 私は文書のレビュー画面に、この音声入力を…"
     },
     {
-      "id": "fb561100c256",
-      "title": "承認のあとで料金表を替えたら、そのまま公開された｜AI社員の雇い方 5/7",
-      "url": "https://zenn.dev/stock_inc/articles/ai-employee-no-keys",
-      "publishedAt": "2027-01-02T00:00:00.000Z",
-      "publisher": "株式会社Stock 武田 峻一",
-      "summary": "連載「AI社員の雇い方」の第5回は、権限です。AI社員に公開や送信まで任せようとすると、パスワードなどの「鍵」を渡すかどうかで迷います。その前に、人の承認がどこまで効いているのかを確かめます。 値上げのお知らせをAIが書き、私が読んで承認…"
+      "id": "e7123d588783",
+      "title": "DeepSeek V4.1 Flash 1214（26年12月公開）と1017を比較してみた",
+      "url": "https://zenn.dev/mtk0/articles/deepseek-v41-flash-1214-vs-1017",
+      "publishedAt": "2027-01-02T13:01:34.000Z",
+      "publisher": "mtk",
+      "summary": "DeepSeek V4.1 Flashの新しい版（1214）が出たので、1つ前の版（1017）と同じ問題を解かせて比べてみた。思考オフと思考オン（high）の両方で測っている。 試したのは次の4種類。 動くアプリ作り: 落ち物パズル、太陽…"
     },
     {
-      "id": "cda62bf0c5a8",
-      "title": "Claude Codeに公開・削除・価格変更を勝手にさせない承認ゲートの作り方",
-      "url": "https://zenn.dev/rusubankobo/articles/7cd149217f0517",
-      "publishedAt": "2027-01-01T23:54:40.000Z",
-      "publisher": "留守番工房",
-      "summary": "Claude Codeに作業を任せると、速い。記事の下書き、調査、コード修正、数字の集計まで進む。だが、速さと引き換えに怖くなる場面がある。 「このまま公開してよいのか」 「古いファイルを消してよいのか」 「価格を変えてよいのか」 「外部…"
+      "id": "170baf1adc8a",
+      "title": "AI時代のOSS開発について思うこと（２）",
+      "url": "https://zenn.dev/wave1008/articles/d7c2d0f720b25f",
+      "publishedAt": "2027-01-02T12:49:07.000Z",
+      "publisher": "wave1008",
+      "summary": "2027年になった。帰省からの帰りのフライトが大幅遅延して暇なので、空港のロビーでポエムの2回目を書いてみる。 AIコーディングを体験し、今や日常的に使うのが当たり前になってしまった。AI時代はソフトウェアとの向き合い方をこれまでとは変え…"
     },
     {
-      "id": "c3fd4e88944a",
-      "title": "Claude Codeに毎朝の見守りを任せると、スマホに通知が来ないことがあるのはなぜか",
-      "url": "https://zenn.dev/hochikisu/articles/ca90cc15726057",
-      "publishedAt": "2027-01-01T23:36:28.000Z",
-      "publisher": "ほちきす",
-      "summary": "毎朝の見守りは、実行の記録では21回とも成功していたのに、スマホへの通知は1回も送られていなかった。 毎朝7時半すぎに、Claude Codeに決まった確かめごとをさせ、気にすべきことがある日だけスマホに知らせるよう、予約したとしよう。 …"
+      "id": "a938df862660",
+      "title": "Codex にレビューさせたら Claude の正解が 91% から 83% に落ちたという論文がある",
+      "url": "https://zenn.dev/cypher256/articles/0e18c10b24391c",
+      "publishedAt": "2027-01-02T12:34:09.000Z",
+      "publisher": "Shinji Kashihara",
+      "summary": "Claude Code が書いたものを、Codex にもレビューさせる。よく勧められるやり方です。私も毎回やっています。 ところが、やったら悪くなった、という論文があります。 Cross-Model LLM Code Review: Sh…"
     }
   ],
-  "fetchedAt": "2027-01-02T07:44:26.971Z",
+  "fetchedAt": "2027-01-02T14:51:29.817Z",
   "stale": false,
   "error": null
 }
