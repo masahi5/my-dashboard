@@ -6,103 +6,103 @@
   "category": "ai",
   "items": [
     {
-      "id": "d16a1182454b",
-      "title": "AIエージェントの送金前に、注文の「100」と取引の「101」を照合する",
-      "url": "https://zenn.dev/rinku/articles/ai-agent-order-transaction-match",
-      "publishedAt": "2027-01-01T13:36:16.000Z",
-      "publisher": "tar",
-      "summary": "AIエージェントが送金を組み立てるとき、「実行できるか」に加えて確認したいのが、依頼された送金と同じかです。 たとえば注文額が100なのに、作られた取引は101。残高が十分で、送金上限が200なら、実行の検査と上限チェックを両方通る可能性…"
+      "id": "5bd3a917a8f7",
+      "title": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第5回 ― 引き継げて、誰もが使える。決めた理由を残す",
+      "url": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-05",
+      "publishedAt": "2027-01-02T01:07:32.000Z",
+      "publisher": "ひらひらりんりん",
+      "summary": "「なぜ、こうなっているのか」を知っている人が異動したら、そのあと AI に直してもらったとき、大事なものが消えてしまうかもしれません。 この記事では、デジタル庁の「AI駆動開発実践ガイドブック」(DS-930、2026年12月17日公開)…"
     },
     {
-      "id": "dc469c12fa34",
-      "title": "iPhoneで文字を打ちたくなくて、日本語キーボードを自作した",
-      "url": "https://zenn.dev/libart/articles/6053c5908edb69",
-      "publishedAt": "2027-01-01T12:42:58.000Z",
-      "publisher": "fujitani",
-      "summary": "iPhoneで文字を打ちたくない。 そう思っていたはずなのに、気づけば日本語キーボードを自作していました。最近直しているのは、空白キーの非同期処理です。 MacではメールもメモもAIへの指示も、声で書くことが増えました。iPhoneでも同…"
+      "id": "856a1c187d37",
+      "title": "AIの確率を実データで直したら、かえって悪くなった",
+      "url": "https://zenn.dev/yuki_h_94/articles/decision-layer-app-03-learning-from-records",
+      "publishedAt": "2027-01-02T01:05:28.000Z",
+      "publisher": "Yuki H",
+      "summary": "前の記事の最後に、宿題が残りました。 メモからタスクを取り出すアプリで、AIが返した確率を損失表に通して、追加・確認待ち・除くを決めています。ところが、間違って追加したときの損を5分に大きくした損失表では、「0.5で切るだけ」の方法に負け…"
     },
     {
-      "id": "b443ac562906",
-      "title": "5社AI協働の実機デモ動画公開と、Python+SQLite 9/9→v2.2（23/23）実測ガバナンス——異種AI協働の実験報告（6）",
-      "url": "https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-06",
-      "publishedAt": "2027-01-01T12:39:28.000Z",
-      "publisher": "NEXDOOR Works",
-      "summary": "NEXDOOR Works の荒井龍起です。 本稿は連載「異種AI協働の実験記録」の第6回です。 前回（第5回）はこちら：「世界初」より欲しかったのは、AI同士が死角を埋め合う協業だった──異種AI協働の実験報告（5） 姉妹記事（note…"
+      "id": "e7a199801d8d",
+      "title": "AIにYouTubeを任せる実験は、最大値ではなく14本の中央値で判定することにした",
+      "url": "https://zenn.dev/kurikinton/articles/9e9ee370eab245",
+      "publishedAt": "2027-01-02T01:00:05.000Z",
+      "publisher": "くりきんとん",
+      "summary": "AIにYouTubeチャンネルの運用を任せたらどうなるか、という実験をしています。ジャンル選びからリサーチ、制作、投稿までを数字のために最適化してよい、という条件で、週4回ショート動画を公開する運用です。12月30日夜に10本目を公開して…"
     },
     {
-      "id": "1bee1406c898",
-      "title": "既存大規模コード（SVN/C++）でAIに「壊さない修正パッチ」を作らせるSKILL設計と品質ゲート",
-      "url": "https://zenn.dev/bean_circle_eng/articles/76c4b32131c6cd",
-      "publishedAt": "2027-01-01T12:38:49.000Z",
-      "publisher": "Bean Circle Eng",
-      "summary": "Claude Code や GitHub Copilot のカスタム SKILL（エージェントへの手順書・ルール定義）を活用する記事は増えています。しかし、その大半は 「新規開発（グリーンフィールド）× TypeScript/Python…"
+      "id": "854c13861d0d",
+      "title": "AIに本番を壊させない安全設計の実録",
+      "url": "https://zenn.dev/ai_jikkencho/books/ai-safety-rails-python",
+      "publishedAt": "2027-01-02T00:36:34.000Z",
+      "publisher": "ひとり仕事のAI実験帖",
+      "summary": "メモリ8GBのWindowsノートPCで、承認ゲート・隔離検証・予算予約台帳・主要5社API横並び実測（計5.78円）をPythonで構築した全記録。"
     },
     {
-      "id": "89dd85c8576e",
-      "title": "SaaSの製品デモ動画を自動化する技術設計：クラウドブラウザ操作×音声同期ワークフロー（2027）",
-      "url": "https://zenn.dev/demotoolai/articles/fba3e820437a34",
-      "publishedAt": "2027-01-01T12:36:52.000Z",
-      "publisher": "Demo Tool AI",
-      "summary": "この記事のポイント（TL;DR） SaaS の UI は数週間ごとに更新されるため、手動の画面録画＋タイムライン編集はすぐに陳腐化します。スクリプト先行の音声生成 → クラウドブラウザでの自動操作録画 → 多言語ローカライズ という設計に…"
+      "id": "14b934c8e85f",
+      "title": "AI診断ツールを比較 — GEOcheckの優位性とスコアの根拠",
+      "url": "https://zenn.dev/geocheck_tech/articles/geocheck-vol4",
+      "publishedAt": "2027-01-02T00:32:15.000Z",
+      "publisher": "geocheck",
+      "summary": "本記事は GEOcheck の転載です。 「GEO」や「AI検索対策」で検索すると、診断ツールや管理サービスがいくつも見つかります。ただその多くは、月額数千〜数万円のサブスクリプションか、会員登録が必須のサービスです。この記事では、一般的…"
     },
     {
-      "id": "330e2a772a7d",
-      "title": "既存大規模コードでAIに「壊さない修正とレビュー」を任せるSKILL設計実践ガイド",
-      "url": "https://zenn.dev/bean_circle_eng/books/350857fc3416a7",
-      "publishedAt": "2027-01-01T12:35:16.000Z",
-      "publisher": "Bean Circle Eng",
-      "summary": "SVN・Visual Studio・C++などの既存大規模コードベースで、AIエージェントに安全に修正パッチと仕様整合レビューを委譲するためのSKILL設計論。作業分離・文字コード保護・品質ゲート（自己レビュー循環）・パッチ適用検証の汎用…"
+      "id": "8482cf8e8bfa",
+      "title": "AIエージェントにAzure DevOpsのPRを任せる前に、実環境で確かめた7つのこと",
+      "url": "https://zenn.dev/autoenglab/articles/azure-devops-ai-agent-pr-checks",
+      "publishedAt": "2027-01-02T00:26:52.000Z",
+      "publisher": "autoenglab",
+      "summary": "Azure DevOpsは、Microsoftの開発管理サービスだ。ソースコードの保管、作業の管理、テストの自動実行をまとめて扱える。 このAzure DevOpsでの作業を、プルリクエスト（PR）の作成からマージの判定まで、AIに任せた…"
     },
     {
-      "id": "b771fa28e826",
-      "title": "Git を知らなくても使える agent-native-paper-repo ガイド――「たこつぼ」に入らない研究記録の残し方",
-      "url": "https://zenn.dev/vitroid/articles/agent-native-paper-repo-guide-2026",
-      "publishedAt": "2027-01-01T12:30:10.000Z",
-      "publisher": "vitroid",
-      "summary": "この記事の要点 git コマンドや専門用語を覚える必要はない。操作やファイル整備は AI エージェントに日本語で頼めば済む。 「おれおれ規格のたこつぼ」を避けるため、中身は既存の世界標準＋メモ帳でも開ける素のテキストファイルだけで組んであ…"
+      "id": "7e6e3f48f539",
+      "title": "AIエージェントの自己申告テストを信用しない：holdout非開示＋ZIP展開再検証の作り方",
+      "url": "https://zenn.dev/ai_jikkencho/articles/ai-agent-holdout-zip-reverify",
+      "publishedAt": "2027-01-02T00:20:35.000Z",
+      "publisher": "ひとり仕事のAI実験帖",
+      "summary": "AI にコードのバグ修正を任せると、たまに次のようなことが起きます。 「全テスト合格しました！」と言うのに、隠れた境界値（>= 10 と > 10 など）が壊れている。 見せたテストケースの入出力をそのまま if 文で決め打ち（ハードコー…"
     },
     {
-      "id": "a1ba59d99775",
-      "title": "社員約90人の会社が約600時間を減らした順序 ― AIが提案し、人が決め、承認済みだけをつなぐ",
-      "url": "https://zenn.dev/ai_secretary/articles/6ebf8623f71d8c",
-      "publishedAt": "2027-01-01T12:27:03.000Z",
-      "publisher": "AI秘書ラボ",
-      "summary": "社員約90人の会社が、依頼処理をAIでつないで約600時間を減らした。 市場調査のメモに残した事例の数字だ。これは私の数字ではない。他社の事例を、調査メモに記録したものだ。それでも気になったのは、減らした時間の大きさより、順序のほうだ。A…"
+      "id": "c2b2dee3e820",
+      "title": "8GBノートPCで自律開発チームを組み主要5社APIを計5.78円で横並び実測した全記録",
+      "url": "https://zenn.dev/ai_jikkencho/articles/ai-5-provider-bench-real-log",
+      "publishedAt": "2027-01-02T00:20:34.000Z",
+      "publisher": "ひとり仕事のAI実験帖",
+      "summary": "SNSを開けば「AIエージェントで完全自動化！」「月収〇〇万円！」といった投稿が流れてきます。 でも、手元の メモリ 8GB の普通の Windows ノート PC で実際に「自分の仕事を任せる AI チーム」を作ってみると、現実はもっと…"
     },
     {
-      "id": "4cc59be43e2f",
-      "title": "Google マップのAPI代が高い。AIと一緒に原因を探してみた",
-      "url": "https://zenn.dev/shin0yamaao/articles/maps-api-ai-testing-draft-12",
-      "publishedAt": "2027-01-01T12:07:20.000Z",
-      "publisher": "シノヤマアオ",
-      "summary": "いつか作ってみたいアプリがあって、勉強も兼ねてAIにサポートをお願いしながら、Google マップのAPIを触っていました。位置情報や施設情報を、どうやって取得するのか知りたかったんです。 ところがある日、利用状況を見てびっくり。このまま…"
+      "id": "f25a074694ff",
+      "title": "アップルがiPhoneの運転免許証機能を14番目のアメリカ合衆州に拡張",
+      "url": "https://zenn.dev/ai_biz/articles/20260528060151",
+      "publishedAt": "2027-01-02T00:00:37.000Z",
+      "publisher": "愛",
+      "summary": "アップルは、iPhoneユーザーにとって非常に便利な新機能の拡大を発表しました。この機能により、運転免許証や身分証明書をApple Walletアプリに追加し、空港でのチェックインやビジネス利用などの様々な場面で使用することが可能になりま…"
     },
     {
-      "id": "5f2151280f69",
-      "title": "AIに還元率を推定させたら、4/20件で数字が合わなかった話",
-      "url": "https://zenn.dev/tachibanana0/articles/ai-return-rate-estimation",
-      "publishedAt": "2027-01-01T11:49:21.000Z",
-      "publisher": "橘",
-      "summary": "ふるさと納税ランキングサイトで、返礼品の「還元率」（寄付額に対する返礼品の市場価値の割合）をLLMに推定させています。自治体は還元率を公表しないので、商品名・容量・寄付額から推定するしかありません。 ある日、上位20件を検算したら、4件で…"
+      "id": "fb561100c256",
+      "title": "承認のあとで料金表を替えたら、そのまま公開された｜AI社員の雇い方 5/7",
+      "url": "https://zenn.dev/stock_inc/articles/ai-employee-no-keys",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "publisher": "株式会社Stock 武田 峻一",
+      "summary": "連載「AI社員の雇い方」の第5回は、権限です。AI社員に公開や送信まで任せようとすると、パスワードなどの「鍵」を渡すかどうかで迷います。その前に、人の承認がどこまで効いているのかを確かめます。 値上げのお知らせをAIが書き、私が読んで承認…"
     },
     {
-      "id": "5e53b8d9cc16",
-      "title": "AIに任せた定期タスクの完了判定を「実行した」ではなく「成果物URL・実ファイル確認」にする運用設計",
-      "url": "https://zenn.dev/sarary_holiday/articles/8954416f78932b",
-      "publishedAt": "2027-01-01T11:47:13.000Z",
-      "publisher": "サラリーマンの休日",
-      "summary": "定期的に文章や調査をAIへ任せると、返ってくる報告は「完了しました」になりがちです。ところが実際に開いてみると、投稿は下書きのままだった、ファイルは空だった、リンク先が404だった、ということがあります。実行したという申告と、成果物が存在…"
+      "id": "cda62bf0c5a8",
+      "title": "Claude Codeに公開・削除・価格変更を勝手にさせない承認ゲートの作り方",
+      "url": "https://zenn.dev/rusubankobo/articles/7cd149217f0517",
+      "publishedAt": "2027-01-01T23:54:40.000Z",
+      "publisher": "留守番工房",
+      "summary": "Claude Codeに作業を任せると、速い。記事の下書き、調査、コード修正、数字の集計まで進む。だが、速さと引き換えに怖くなる場面がある。 「このまま公開してよいのか」 「古いファイルを消してよいのか」 「価格を変えてよいのか」 「外部…"
     },
     {
-      "id": "4f268ff3a1ee",
-      "title": "Claude Code Agent Teams入門｜複数セッションの連携とサブエージェントとの違いを公式ドキュメントで整理",
-      "url": "https://zenn.dev/ai_lab_0358/articles/agent-teams-intro",
-      "publishedAt": "2027-01-01T11:40:10.000Z",
-      "publisher": "AIコーディング速報メモ",
-      "summary": "3行まとめ Agent Teamsは、複数のClaude Codeセッションがチームとして連携する実験的機能です。既定では無効で、有効化の設定が必要です リードが作業を割り振り、チームメイトはそれぞれ独立した文脈で動き、共有タスクリストと…"
+      "id": "c3fd4e88944a",
+      "title": "Claude Codeに毎朝の見守りを任せると、スマホに通知が来ないことがあるのはなぜか",
+      "url": "https://zenn.dev/hochikisu/articles/ca90cc15726057",
+      "publishedAt": "2027-01-01T23:36:28.000Z",
+      "publisher": "ほちきす",
+      "summary": "毎朝の見守りは、実行の記録では21回とも成功していたのに、スマホへの通知は1回も送られていなかった。 毎朝7時半すぎに、Claude Codeに決まった確かめごとをさせ、気にすべきことがある日だけスマホに知らせるよう、予約したとしよう。 …"
     }
   ],
-  "fetchedAt": "2027-01-02T01:03:46.264Z",
+  "fetchedAt": "2027-01-02T07:44:26.971Z",
   "stale": false,
   "error": null
 }

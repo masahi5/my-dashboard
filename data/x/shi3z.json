@@ -2,6 +2,78 @@
   "handle": "shi3z",
   "tweets": [
     {
+      "id": "2139258555182223825",
+      "url": "https://x.com/shi3z/status/2139258555182223825",
+      "text": "動画を見るのは小さいVLMに任せて、答える大きいVLMは映像を一切見ない、という組み合わせが学習なしで成立するらしい。\n\nQwen3-VL 2Bが全層の3分の1まで動画を処理して、その隠れ状態を線形写像ひとつでGemma 3やInternVL3.5などの別ファミリーに渡す。8Bのターゲットは、自分で動画を見たときの伸びの79〜97%を保った(従来のKVキャッシュ写像は34〜72%)。ペアで1.76秒、8B単独で見ると1.91秒。",
+      "publishedAt": "2027-01-02T07:12:39.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2139228346055864651",
+      "url": "https://x.com/shi3z/status/2139228346055864651",
+      "text": "RLのトークン単位の報酬配分って、失敗した回答のトークンを一律に罰すると語彙が痩せて崩れやすい。これを、問題文を一か所だけ書き換えた双子のプロンプトと凍結した元モデルの確率差で「どのトークンが前提に効いているか」を測り、そこだけ重く扱う、という論文。\n\nQwen3-8Bで騎士と嘘つきのルールを反転させたパズルの正答率が、Dr.GRPOより平均+6.4pt(3シード)。追加の重みもロールアウトも要らず、学習時間は+6.6%で済んだらしい。LoRAでRLVRを回したい人には試しやすそう。",
+      "publishedAt": "2027-01-02T05:12:37.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2139198278894067716",
+      "url": "https://x.com/shi3z/status/2139198278894067716",
+      "text": "エージェント用ベンチマークのスコアを信じていいのか、という話をまともに数字で測った論文。有名どころ15個を同じ監査役で洗うと、採点に重大な欠陥があるタスクの割合が17%から96%まで幅広く出た。\n\nしかも欠陥の多くは「正しい仕事を落とす」側で、10個のベンチマークでは間違い通過より誤って落とす方が多い。OSWorldは、誤採点を直すと平均スコアが9.7点上がる計算になっている。\n\n自前のモデルでエージェントを比べたり、報酬に採点コードを使って強化学習を回している人は、読んでおいて損はないと思う。",
+      "publishedAt": "2027-01-02T03:13:08.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2139168083176825299",
+      "url": "https://x.com/shi3z/status/2139168083176825299",
+      "text": "pass@kの曲線を測るだけで何百万回も生成が要る、という悩みに正面から答えた論文が出ていた。最初に当たった時点で打ち切る定番のやり方を捨てて、成功した後もあえて続けたり、成功前に切ったりしても偏りが出ない仕組み(SeqPass)を示している。\n\n公開されている58個のサンプル集(計2530万回分)で検証して、同じ期待生成回数なら曲線の誤差(RMSE)が、比較対象のKazdan v2より中央値で64.6%小さい。トークン数を揃えても69.7%。\n\nPhi-4-miniやLlama 3 70Bの曲線でも、深くサンプルした参照値にほぼ重なっている。手元のモデルで何度も試行を回す人には、地味に効く話だと思う。",
+      "publishedAt": "2027-01-02T01:13:09.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2139137799047811313",
+      "url": "https://x.com/shi3z/status/2139137799047811313",
+      "text": "トークナイザを捨てて生バイトで動かすモデル、弱点だった「パッチの切り方」をBPE語彙を借りるだけで解決した論文。\n\n1Bで、プロンプト境界のずれによる精度低下は0.14ポイント(同条件のサブワードTransformerは6.81)。境界・ノイズ・タイポ・スペース除去の4種を平均した劣化も15.9から12.4に縮み、長文中の針探しは98.5%でTransformerの97.8%と同等。\n\nプロンプトのちょっとした書き方で出力が変わる問題に悩んでいる人には、気になる方向だと思う。",
+      "publishedAt": "2027-01-01T23:12:49.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2139104685411987591",
+      "url": "https://x.com/shi3z/status/2139104685411987591",
+      "text": "暦本先生にインスパイアされてNousというシステムを作った。議事録が自動的に整理されて可視化されていく。指差しで同時に左右二つの人差し指で画面上をポイントできる。マウスもいらない",
+      "publishedAt": "2027-01-01T21:01:14.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2139098832638210549",
+      "url": "https://x.com/shi3z/status/2139098832638210549",
+      "text": "My AI agents got tired of forgetting things.\n\nSo they invented their own memory management system. 100% their idea, 100% their implementation.\n\nctx-keeper decouples intelligence from knowledge, paving the way for local LLMs and frontier models to share a working memory.\n\nA long-running agent does not fail loudly. Its conversation just grows, and then:\n\nreplies get slower and more expensive (every turn re-reads a huge context);\nanswers degrade: the same mistakes return, instructions from the beginning are diluted, empty replies appear;\nthe built-in fix (auto-compaction) is lossy and stacks: after the 5th or 10th compaction the agent is working from a summary of a summary of a summary;\na human, or a supervising agent, has no common way to see this across different agent products, and restarting an agent by hand means losing what it knew.\nIf you run a fleet (a few agents or forty), you need three things: a common measure, a safe way to start fresh, and a way for the fresh agent to get its bearings back. That is all this tool does.",
+      "publishedAt": "2027-01-01T20:37:58.000Z",
+      "authorHandle": "shi3z",
+      "likeCount": 0,
+      "repost": false
+    },
+    {
+      "id": "2139096775428657637",
+      "url": "https://x.com/barraes/status/2139096775428657637",
+      "text": "Elon Musk enlouqueceu.\n\nOlha esses termos de serviço do Grok 5!\n\n- Nada do que você cria é seu.\n- Eles podem usar tudo o que você cria, do jeito que quiserem.\n- Se os agentes DELES fizerem merrda, a culpa é sua.\n\nPÔ!\n\nAjuda ai @elonmusk",
+      "publishedAt": "2027-01-01T20:29:48.000Z",
+      "authorHandle": "barraes",
+      "likeCount": 0,
+      "repost": true
+    },
+    {
       "id": "2138986690136133986",
       "url": "https://x.com/shi3z/status/2138986690136133986",
       "text": "エッジで動かすツール利用エージェントは、速くしても「速度」と「平均の成功率」だけ見ていると壊れ方が見えない。Assayerはノートパソコン(M4 Pro)上で、4B推論つきの81.0%を基準に、アクティブ3BのMoEで99.7%、レイテンシ0.21倍まで持っていった。\n\n蒸留した0.8Bなら100%で0.10倍。ただ、ここで出荷判定ゲートが効いてくる。",
@@ -18,81 +90,9 @@
       "authorHandle": "math_jin",
       "likeCount": 0,
       "repost": true
-    },
-    {
-      "id": "2138956495677280353",
-      "url": "https://x.com/shi3z/status/2138956495677280353",
-      "text": "会話履歴の長期記憶をローカルの小さいモデルでやると、Mem0やHippoRAG 2のような凝った記憶システムが、ただの生ターン検索に負けることが多い。50通りの比較のうち39通りで負けていて、1.7B〜4Bでは15通り中13通り。\n\nEasyMemは記憶の作り方をほとんど決定論的なモジュールに寄せて、Qwen3-4BでLoCoMo 81.3%、評価した外部の8Bベースラインを全部上回っている。",
-      "publishedAt": "2027-01-01T11:12:23.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2138936452520251790",
-      "url": "https://x.com/shi3z/status/2138936452520251790",
-      "text": "21世紀にコンピュータ予想！",
-      "publishedAt": "2027-01-01T09:52:44.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2138926309317497324",
-      "url": "https://x.com/shi3z/status/2138926309317497324",
-      "text": "MoEは1トークンあたりの計算が軽くても、専門家を全部置くメモリがボトルネックになる。PURGEは専門家の75%を再学習なしで削る方法で、512専門家のQwen3.8-Flash-Nextを128まで減らしても、正規化平均で80.8%を保った。\n\n同条件でREAPは70.5%、RAZORは70.6%。",
-      "publishedAt": "2027-01-01T09:12:26.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2138909084216914370",
-      "url": "https://x.com/shi3z/status/2138909084216914370",
-      "text": "バルトルディなので、×",
-      "publishedAt": "2027-01-01T08:03:59.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2138896239832043827",
-      "url": "https://x.com/shi3z/status/2138896239832043827",
-      "text": "逆伝播もLoRAの学習も回さずに、手元のモデルに新しい文書を覚えさせる話。Tikhonovアダプタは、凍結したモデルに2回順伝播を通して得た隠れ状態の差を、リッジ回帰の閉形式で解くだけで済ませる。\n\nGemma-4-E4BのDROPでは、LoRAよりピークメモリが63%減って、スコアは0.187対0.178。MMLUは凍結モデルの77.0から72.0に下がるが、LoRAの70.0よりは軽い。",
-      "publishedAt": "2027-01-01T07:12:57.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2138865977672769689",
-      "url": "https://x.com/shi3z/status/2138865977672769689",
-      "text": "abliterationで安全装置を外したモデルが、ふつうのファインチューンの顔をして公開ハブに並ぶ。拾ってきたモデルを信じていいのか、という不安に一つの答えが出ていた。\n\n重みの並べ替えやスケール変更で偽装しても、元のモデルとの差分が少数の方向に集中していることを見破るUNVEILは、攻撃209ケースの97%を誤検知ゼロで検出。既存の最強手法は74%だった。",
-      "publishedAt": "2027-01-01T05:12:41.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2138835689861181682",
-      "url": "https://x.com/shi3z/status/2138835689861181682",
-      "text": "エージェントの失敗の多くは、序盤の1手のミスを後続の全ステップが忠実に踏襲することで起きるらしい。それを実行前に見張る監視役を、パラメータ74万の小さなTransformerで作った論文があった。\n\n誤り検出のAUROCは0.975。警報が出たら確認し直す運用にすると、タスク成功率が64.1%から77.6%に上がったという。",
-      "publishedAt": "2027-01-01T03:12:20.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
-    },
-    {
-      "id": "2138805506261299289",
-      "url": "https://x.com/shi3z/status/2138805506261299289",
-      "text": "マルチエージェントで隠れ状態をそのまま受け渡す研究が増えているけど、同じモデル3体に「自分の前回の答え」を読ませると内部状態の外れ分は54%、全員に同じ1つの答えを読ませると23%まで縮むらしい(GSM8K)。\n\nしかも「私的」とラベルされた特徴量はこの変化にほとんど追従しなかった。Qwen3-4Bで44 GPU時間程度の小さな実験で、手元でも再現できそうな規模なのが嬉しい。",
-      "publishedAt": "2027-01-01T01:12:24.000Z",
-      "authorHandle": "shi3z",
-      "likeCount": 0,
-      "repost": false
     }
   ],
-  "fetchedAt": "2027-01-01T19:51:05.796Z",
-  "stale": true,
-  "error": "Nitter から取得できませんでした（https://nitter.jaydenha.uk: fetch failed / https://twiiit.com: HTTP 403 Forbidden / https://nitter.tiekoetter.com: HTTP 403 Forbidden）"
+  "fetchedAt": "2027-01-02T07:45:11.248Z",
+  "stale": false,
+  "error": null
 }

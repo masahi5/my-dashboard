@@ -2,13 +2,22 @@
   "handle": "hardmaru",
   "tweets": [
     {
-      "id": "2138991708218229142",
-      "url": "https://x.com/SakanaAILabs/status/2138991708218229142",
-      "text": "",
-      "publishedAt": "2027-01-01T13:32:18.000Z",
-      "authorHandle": "SakanaAILabs",
+      "id": "2139216412560507281",
+      "url": "https://x.com/benjedwards/status/2139216412560507281",
+      "text": "I believe that with enough intelligence, almost any interactive experience can be compressed to a less capable platform with resolution loss (in semantic detail). I'd call it ludocompression, or game compression. Demakes already do a version of this. BX3D is a step toward this",
+      "publishedAt": "2027-01-02T04:25:12.000Z",
+      "authorHandle": "benjedwards",
       "likeCount": 0,
       "repost": true
+    },
+    {
+      "id": "2139189650032095395",
+      "url": "https://x.com/hardmaru/status/2139189650032095395",
+      "text": "“Everyone cares about scaling up, but scaling down is really fun too.”\n\nGreat post. Over the next few years, we are likely to see today’s frontier AI capabilities compressed by a factor of 100,000, moving us away from a concentration of power.\n\nWhat stands out is how this ~100,000x training compute reduction on 9x9 AlphaGo Zero happened: not from one silver bullet, but from 150+ agents running 5,000+ experiments to stack dozens of small wins across data, MoE/local architecture, Muon, and Q-value search targets (1.1^121 ≈ 100,000).\n\nWhat took a decade after AlphaGo Zero can now be compressed into a few years with RSI. Really excited for a world where capable models aren’t locked inside a few centralized megaclusters, but can be trained and deployed anywhere.\n\nI’m so amazed that we can now play 19x19 Go right inside a local browser session against a 1.3M-parameter neural net trained in under two hours on a single GPU (I lost badly).\n\nTry it: wenhaochai.com/blogs/go-up-a…",
+      "publishedAt": "2027-01-02T02:38:51.000Z",
+      "authorHandle": "hardmaru",
+      "likeCount": 0,
+      "repost": false
     },
     {
       "id": "2138898663246344547",
@@ -81,18 +90,9 @@
       "authorHandle": "hardmaru",
       "likeCount": 0,
       "repost": false
-    },
-    {
-      "id": "2132653434994331760",
-      "url": "https://x.com/SakanaAILabs/status/2132653434994331760",
-      "text": "Sakana CodeとFugu Max v2を公開しました 🐡\n\nオープンソース（Apache 2.0）のコーディングエージェント「Sakana Code」と、圧倒的なコスト効率の最新オーケストレーションモデル「Fugu Max v2」を提供開始します。\n\nSakana Code：sakana.ai/code/\nSakana Fugu：sakana.ai/fugu/\n\n■ Sakana Code（macOSデスクトップアプリ／macOS・Linux向けCLI）\n・プロンプトからコードやファイルを分析して差分を提案し、承認のもとコマンドを実行\n・コーディングだけでなく、資料やスプレッドシート、個別選択したGoogle Driveファイル（ドライブ全体への権限付与は不要）から出典付きレポートやグラフも作成可能\n・コアエンジンとCLIをGitHub（Apache 2.0）で公開。システムプロンプトの確認・書き換えや、プラグイン／WebAssemblyミドルウェアによる拡張に対応\n\n■ Fugu Max v2（デフォルト搭載・APIでも提供）\n・多様なオープン／クローズド／独自モデルを束ねて最適なモデルへ割り振り、障害時には応答途中でも別モデルへ自動切り替え\n・Terminal-Bench 4.0、DeepSWE、SWE-Atlas-QnAなどでGPT-6.2 Astra、Gemini 4 Neon、Claude Fable 5.2を上回るスコアを、最大1桁低いコストで達成\n\nハーネスでの実行シグナルでモデルを鍛え、進化したモデルでハーネス自体を改良していく「モデルとハーネスの共進化」に向けた第一歩です。\n\n2027年1月31日までの期間限定で、10ドル分のクレジットを無償で提供いたします（予定数に達し次第終了。詳細はクレジット補足規約をご覧ください）。ぜひお試しください！\n\n詳細ブログ： sakana.ai/sakana-code-releas…\nクレジット補足規約： console.sakana.ai/terms-of-s… 🐟",
-      "publishedAt": "2026-12-15T01:46:16.000Z",
-      "authorHandle": "SakanaAILabs",
-      "likeCount": 0,
-      "repost": true
     }
   ],
-  "fetchedAt": "2027-01-02T01:07:29.164Z",
+  "fetchedAt": "2027-01-02T07:45:19.127Z",
   "stale": false,
   "error": null
 }

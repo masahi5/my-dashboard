@@ -11,7 +11,15 @@
       "url": "https://huggingface.co/papers/2612.39189",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited t…",
-      "score": 27
+      "score": 47
+    },
+    {
+      "id": "d25dfc20a907",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remai…",
+      "score": 35
     },
     {
       "id": "f518f107dfd1",
@@ -19,7 +27,7 @@
       "url": "https://huggingface.co/papers/2612.49973",
       "publishedAt": "2026-12-31T00:00:00.000Z",
       "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decision…",
-      "score": 21
+      "score": 28
     },
     {
       "id": "d9b46f543bd2",
@@ -27,7 +35,7 @@
       "url": "https://huggingface.co/papers/2612.51119",
       "publishedAt": "2026-12-31T00:00:00.000Z",
       "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. …",
-      "score": 20
+      "score": 22
     },
     {
       "id": "4c44641a4015",
@@ -35,7 +43,7 @@
       "url": "https://huggingface.co/papers/2612.47860",
       "publishedAt": "2026-12-30T00:00:00.000Z",
       "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain set…",
-      "score": 3
+      "score": 5
     },
     {
       "id": "ade9e3bac0cf",
@@ -54,14 +62,6 @@
       "score": 2
     },
     {
-      "id": "a4173661b278",
-      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
-      "url": "https://huggingface.co/papers/2612.50249",
-      "publishedAt": "2026-12-31T00:00:00.000Z",
-      "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implic…",
-      "score": 2
-    },
-    {
       "id": "9aa9ff8f65a7",
       "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
       "url": "https://huggingface.co/papers/2612.49288",
@@ -70,11 +70,11 @@
       "score": 1
     },
     {
-      "id": "d25dfc20a907",
-      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
-      "url": "https://huggingface.co/papers/2612.48539",
+      "id": "c53150364c4c",
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "url": "https://huggingface.co/papers/2612.48018",
       "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remai…",
+      "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The mo…",
       "score": 1
     },
     {
@@ -86,23 +86,23 @@
       "score": 1
     },
     {
+      "id": "2379e956d821",
+      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+      "url": "https://huggingface.co/papers/2612.36489",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object beco…",
+      "score": 0
+    },
+    {
       "id": "1d67017dfcbc",
       "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
       "url": "https://huggingface.co/papers/2612.41929",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critica…",
       "score": 0
-    },
-    {
-      "id": "c53150364c4c",
-      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
-      "url": "https://huggingface.co/papers/2612.48018",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The mo…",
-      "score": 0
     }
   ],
-  "fetchedAt": "2027-01-02T01:03:46.168Z",
+  "fetchedAt": "2027-01-02T07:44:26.814Z",
   "stale": false,
   "error": null
 }
